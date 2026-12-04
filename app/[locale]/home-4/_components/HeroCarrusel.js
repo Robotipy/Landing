@@ -21,10 +21,10 @@ const SLIDES = [
   {
     key: "desayuno",
     kicker: { cat: "Evento", name: "Desayuno presencial", sub: "Rocketbot x Robotipy" },
-    title: "Tu equipo trabaja 40 horas. La automatización hace las otras 5",
-    text: "Cómo las áreas de administración y finanzas recuperan esas horas sin contratar.",
-    detail: "27 noviembre · 9:00 AM · Las Condes, Santiago",
-    cta: { label: "Reserva tu cupo", href: "https://luma.com/aktyvwyt", external: true },
+    title: "Cierra el mes sin desvelos",
+    text: "Agentes de IA que concilian por tu equipo. Un desayuno ejecutivo sobre IA en finanzas.",
+    detail: "23 diciembre · 9:00 AM · Las Condes, Santiago",
+    cta: { label: "Reserva tu cupo", href: "https://luma.com/zd7vbhja", external: true },
     media: "desayuno",
   },
   {
@@ -58,17 +58,17 @@ const SLIDES = [
 
 function DesayunoCard() {
   const speakers = [
-    team.find((t) => t.name === "Danilo Toro"),
     { name: "Jorge Gallardo", role: "Partner Account Manager · Rocketbot", image: "/landing-team/jorge-gallardo.png" },
-    { name: "Carolina Vera Tapia", role: "BP Hotelería · Jefe de Proyectos TI · Promet", image: "/landing-team/carolina-vera-tapia.png" },
+    { name: "Fernando Urbano", role: "Director de Innovación · Rocketbot", image: "/landing-team/fernando-urbano.png" },
+    { name: "Danilo Toro", role: "Gerente de Tecnología · Robotipy", image: team.find((t) => t.name === "Danilo Toro").image },
   ];
   return (
     <div className="w-full max-w-md rounded-2xl bg-white/10 p-8 ring-1 ring-white/20 backdrop-blur-md">
-      <span className="rounded-full bg-[#039695] px-3 py-1 text-xs font-semibold text-[#00182B]">Presencial · Cupos limitados</span>
+      <span className="rounded-full bg-[#039695] px-3 py-1 text-xs font-semibold text-[#00182B]">Presencial · Gratis</span>
       <div className="mt-8 flex items-end gap-5">
-        <span className="text-7xl font-light leading-none">27</span>
+        <span className="text-7xl font-light leading-none">23</span>
         <div className="pb-1">
-          <p className="text-2xl font-light">noviembre</p>
+          <p className="text-2xl font-light">diciembre</p>
           <p className="text-white/70">9:00 AM · Las Condes, Santiago</p>
         </div>
       </div>
