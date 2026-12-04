@@ -3,7 +3,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
-import { team } from "@/libs/landingFacts";
 
 const DURATION = 7000;
 
@@ -60,7 +59,7 @@ function DesayunoCard() {
   const speakers = [
     { name: "Jorge Gallardo", role: "Partner Account Manager · Rocketbot", image: "/landing-team/jorge-gallardo.png" },
     { name: "Fernando Urbano", role: "Director de Innovación · Rocketbot", image: "/landing-team/fernando-urbano.png" },
-    { name: "Danilo Toro", role: "Gerente de Tecnología · Robotipy", image: team.find((t) => t.name === "Danilo Toro").image },
+    { name: "Danilo Toro", role: "Gerente de Tecnología · Robotipy", image: "/landing-team/danilo-toro-fondo-blanco.png" },
   ];
   return (
     <div className="w-full max-w-md rounded-2xl bg-white/10 p-8 ring-1 ring-white/20 backdrop-blur-md">
