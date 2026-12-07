@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { sendLeadNotification } from "@/libs/resend";
 import { escapeHtml } from "@/libs/escapeHtml";
+import { sendMetaLead } from "@/libs/metaCapi";
 
 // This route is used to send client information via email
 // The API call is initiated by the ClientForm component
@@ -21,6 +22,30 @@ export async function POST(req) {
       ? (body.canInvest === 'yes' ? '✅ Sí, puede invertir' : '❌ No puede invertir')
       : null;
 
+    // Origen del lead (UTM / gclid / fbclid) para saber qué campaña lo trajo
+    const attr = body.attribution || {};
+    const touch = attr.last || attr.first || null;
+    const fmtTouch = (t) =>
+      t
+        ? [t.utm_source, t.utm_medium, t.utm_campaign, t.utm_content]
+            .filter(Boolean)
+            .join(" / ") + (t.gclid ? " (gclid)" : "") + (t.fbclid ? " (fbclid)" : "")
+        : "";
+    const origenText = touch ? fmtTouch(touch) : "Directo / orgánico (sin parámetros de campaña)";
+    const primerToque = attr.first && attr.last && attr.first.at !== attr.last.at ? fmtTouch(attr.first) : "";
+
+    // Conversions API de Meta (solo si META_CAPI_TOKEN está configurado)
+    await sendMetaLead({
+      eventId: body.eventId,
+      email: body.email,
+      phone: body.phone,
+      name: body.name,
+      interest: body.interest,
+      attribution: attr,
+      ip: (req.headers.get("x-forwarded-for") || "").split(",")[0].trim(),
+      userAgent: req.headers.get("user-agent") || "",
+    });
+
     // Send notification email to all recipients in LEADS_FORWARD
     await sendLeadNotification({
       subject: `Nuevo Lead${body.companyName ? ` - ${escapeHtml(body.companyName)}` : ''}${body.interest ? ` (${escapeHtml(body.interest)})` : ''}${body.canInvest === 'no' ? ' ⚠️ Sin presupuesto' : ''}`,
@@ -40,6 +65,8 @@ export async function POST(req) {
             <p><strong>Sitio Web:</strong> ${escapeHtml(body.website) || 'No proporcionado'}</p>
             <p><strong>Información Adicional:</strong> ${escapeHtml(body.additionalInfo) || 'No proporcionado'}</p>
             ${canInvestText ? `<p><strong>Capacidad de Inversión ($5,500 - $11,000 USD):</strong> ${canInvestText}</p>` : ''}
+            <p><strong>Origen:</strong> ${escapeHtml(origenText)}</p>
+            ${primerToque ? `<p><strong>Primer contacto:</strong> ${escapeHtml(primerToque)}</p>` : ''}
             <p><strong>Fecha:</strong> ${new Date().toLocaleString('es-CL', { timeZone: 'America/Santiago' })}</p>
           </div>
         </div>

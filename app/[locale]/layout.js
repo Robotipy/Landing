@@ -10,6 +10,8 @@ import { routing } from "@/i18n/routing";
 import "../globals.css";
 import GoogleTagManager from "@/components/scripts/GoogleTagManager";
 import MetaPixel, { MetaPixelNoScript } from "@/components/scripts/MetaPixel";
+import TrackingRouteListener from "@/components/scripts/TrackingRouteListener";
+import { Suspense } from "react";
 import ZohoSalesIQ from "@/components/scripts/ZohoSalesIQ";
 import MicrosoftClarity from "@/components/scripts/MicrosoftClarity";
 
@@ -150,6 +152,9 @@ export default async function RootLayout({ children, params }) {
           ></iframe>
         </noscript>
         <MetaPixelNoScript />
+        <Suspense fallback={null}>
+          <TrackingRouteListener />
+        </Suspense>
         <ZohoSalesIQ />
         <script
           dangerouslySetInnerHTML={{
