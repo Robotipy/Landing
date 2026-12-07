@@ -6,19 +6,24 @@ import { useTranslations } from "next-intl";
 import { toast } from "react-hot-toast";
 import apiClient from "@/libs/api";
 import config from "@/config";
+import { getAttribution } from "@/libs/attribution";
 
 const CALENDAR_REDIRECT_URL = "https://calendar.app.google/KE5eYDUF4qy11yVz9";
 
-/** Meta Pixel CompleteRegistration — id matches partner snippet (DOM / GTM). */
-function trackContactCompleteRegistration() {
+/** Meta Pixel: Lead (evento estándar que optimiza Meta) + CompleteRegistration
+ *  (se mantiene por compatibilidad). El eventID es el mismo que se envía por
+ *  Conversions API desde el servidor, así Meta no cuenta el lead dos veces. */
+function trackMetaLead(eventId, interest) {
   if (typeof window !== "undefined" && typeof window.fbq === "function") {
-    window.fbq("track", "CompleteRegistration");
+    window.fbq("track", "Lead", { content_name: interest || "contacto" }, { eventID: eventId });
+    window.fbq("track", "CompleteRegistration", {}, { eventID: `${eventId}-cr` });
   }
 }
 
-/** Google Ads: conversión "Enviar formulario de clientes potenciales".
+/** Google Ads: conversión "Enviar formulario de clientes potenciales", con
+ *  datos del usuario para conversiones avanzadas (Google los hashea).
  *  Si gtag aún no cargó (lazyOnload), se encola en dataLayer y se envía al cargar. */
-function trackGoogleAdsLead() {
+function trackGoogleAdsLead(email, phone) {
   if (typeof window === "undefined") return;
   window.dataLayer = window.dataLayer || [];
   if (typeof window.gtag !== "function") {
@@ -26,11 +31,26 @@ function trackGoogleAdsLead() {
       window.dataLayer.push(arguments);
     };
   }
+  const userData = {};
+  if (email) userData.email = email.trim().toLowerCase();
+  if (phone) {
+    const digits = phone.replace(/[^\d+]/g, "");
+    if (digits.startsWith("+")) userData.phone_number = digits;
+  }
+  if (Object.keys(userData).length) window.gtag("set", "user_data", userData);
   window.gtag("event", "conversion", {
     send_to: "AW-18581299087/_JhVCLGMsrodEI-_oJxF",
     value: 1.0,
     currency: "CLP",
   });
+}
+
+function newEventId() {
+  try {
+    return crypto.randomUUID();
+  } catch {
+    return `lead-${Date.now()}-${Math.round(Math.random() * 1e9)}`;
+  }
 }
 
 // Solo 3 campos obligatorios: menos fricción para leads que llegan de anuncios.
@@ -159,16 +179,19 @@ const ClientForm = ({ extraStyle, initialValues = {} }) => {
       ? t(`interestOptions.${formData.interest}`)
       : "";
 
+    const eventId = newEventId();
     const payload = {
       ...formData,
       website: normalizedWebsite,
       interest: interestLabel,
+      eventId,
+      attribution: getAttribution(),
     };
 
     try {
       await apiClient.post("/client", payload);
-      trackContactCompleteRegistration();
-      trackGoogleAdsLead();
+      trackMetaLead(eventId, interestLabel);
+      trackGoogleAdsLead(formData.email, formData.phone);
 
       if (showInvestmentField && formData.canInvest === "no") {
         toast.success(t("toast.cannotInvest"));
