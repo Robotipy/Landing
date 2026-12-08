@@ -61,11 +61,12 @@ const slug = "como-automatizar-el-cierre-contable-mensual";
 export const post = {
   slug,
   locale: "es",
-  title: "Cómo automatizar el cierre contable mensual",
+  title: "Cómo automatizar el cierre contable y financiero mensual con RPA",
   description:
-    "Cómo automatizar el cierre contable mensual con RPA: qué tareas pasarle a un robot y por qué eso no acorta los días que pierdes esperando datos.",
+    "Automatización del cierre contable y financiero con RPA: qué tareas del cierre mensual pasarle a un robot y por qué eso solo no acorta los días que pierdes esperando datos.",
   keywords: [
     "cómo automatizar el cierre contable mensual",
+    "automatización de cierre financiero",
     "automatizar cierre contable",
     "RPA contabilidad",
     "automatización de conciliaciones",
