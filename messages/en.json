@@ -287,7 +287,7 @@
       "timeLabel": "processing time",
       "errorsValue": "0",
       "errorsLabel": "data-entry errors",
-      "projectsValue": "+70",
+      "projectsValue": "+80",
       "projectsLabel": "projects delivered",
       "countriesValue": "8",
       "countriesLabel": "countries"
@@ -423,7 +423,7 @@
     "hero": {
       "eyebrow": "About Robotipy",
       "title": "Automating finance and operations processes since 2023",
-      "subtitle": "Robotipy is a process automation company founded in 2023, with teams in Chile and Argentina and clients in Colombia and Spain as well. We have delivered more than 70 projects using RPA, artificial intelligence and custom software, and we are a Rocketbot Platinum Partner."
+      "subtitle": "Robotipy is a process automation company founded in 2023, with teams in Chile and Argentina and clients in Colombia and Spain as well. We have delivered more than 80 projects using RPA, artificial intelligence and custom software, and we are a Rocketbot Platinum Partner."
     },
     "facts": {
       "founded": {
@@ -431,7 +431,7 @@
         "label": "Founded"
       },
       "projects": {
-        "value": "70+",
+        "value": "80+",
         "label": "Projects delivered"
       },
       "countries": {
@@ -897,7 +897,7 @@
       },
       "about": {
         "title": "About Robotipy | Process automation since 2023",
-        "description": "Robotipy is a process automation company founded in 2023, with more than 70 projects delivered in Chile, Argentina, Colombia and Spain. Meet the team and how we work."
+        "description": "Robotipy is a process automation company founded in 2023, with more than 80 projects delivered in Chile, Argentina, Colombia and Spain. Meet the team and how we work."
       },
       "capacitaciones": {
         "title": "AI and Automation Training | Robotipy",

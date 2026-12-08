@@ -45,6 +45,25 @@ function trackGoogleAdsLead(email, phone) {
   });
 }
 
+/** GA4 (G-BL178EBQYH): eventos propios del formulario. generate_lead es el
+ *  evento clave que cuenta leads; contact_form_step mide en qué paso se cae
+ *  la gente. Si gtag aún no cargó, se encola en dataLayer. */
+const GA4_ID = "G-BL178EBQYH";
+function trackGa4(eventName, params = {}) {
+  if (typeof window === "undefined") return;
+  window.dataLayer = window.dataLayer || [];
+  if (typeof window.gtag !== "function") {
+    window.gtag = function gtag() {
+      window.dataLayer.push(arguments);
+    };
+  }
+  window.gtag("event", eventName, {
+    send_to: GA4_ID,
+    page_path: window.location.pathname,
+    ...params,
+  });
+}
+
 function newEventId() {
   try {
     return crypto.randomUUID();
@@ -127,6 +146,7 @@ const ClientForm = ({ extraStyle, initialValues = {} }) => {
     }
     setFormError("");
     setFieldErrors({});
+    trackGa4("contact_form_step", { form_step: step + 2 });
     setStep((s) => Math.min(TOTAL_STEPS - 1, s + 1));
   };
 
@@ -192,6 +212,13 @@ const ClientForm = ({ extraStyle, initialValues = {} }) => {
       await apiClient.post("/client", payload);
       trackMetaLead(eventId, interestLabel);
       trackGoogleAdsLead(formData.email, formData.phone);
+      trackGa4("generate_lead", {
+        lead_source: "contact_form",
+        interest: formData.interest || "sin_elegir",
+        value: 1,
+        currency: "CLP",
+        transport_type: "beacon",
+      });
 
       if (showInvestmentField && formData.canInvest === "no") {
         toast.success(t("toast.cannotInvest"));

@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "¿Quién implementa Rocketbot en Chile?",
-    a: "Robotipy implementa Rocketbot en Chile como Platinum Partner del fabricante, el tier más alto de certificación, con más de 70 proyectos en la región. Su fundador, Danilo Toro, fue desarrollador de Rocketbot durante 6 años.",
+    a: "Robotipy implementa Rocketbot en Chile como Platinum Partner del fabricante, el tier más alto de certificación, con más de 80 proyectos en la región. Su fundador, Danilo Toro, fue desarrollador de Rocketbot durante 6 años.",
   },
   {
     q: "¿Cuánto cuesta implementar Rocketbot?",
@@ -145,7 +145,7 @@ export const post = {
         <p className={styles.p}>
           Rocketbot se implementa a través de su red de partners. Robotipy es{" "}
           <IntLink href="/rocketbot">Platinum Partner de Rocketbot</IntLink>, el
-          nivel más alto del programa, con más de 70 proyectos de automatización
+          nivel más alto del programa, con más de 80 proyectos de automatización
           en la región. Danilo Toro, nuestro fundador, fue desarrollador de
           Rocketbot durante 6 años, así que conocemos la plataforma por dentro.
         </p>

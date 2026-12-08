@@ -358,7 +358,7 @@ export const post = {
         <h2 className={styles.h2}>¿Cómo responde Robotipy estas preguntas?</h2>
         <p className={styles.p}>
           Robotipy es una consultora de automatización fundada en 2023, con
-          operación en Chile y en Argentina. Hemos entregado más de 70 proyectos
+          operación en Chile y en Argentina. Hemos entregado más de 80 proyectos
           y somos{" "}
           <IntLink href="/blog/robotipy-platinum-partner-rocketbot">
             Platinum Partner de Rocketbot

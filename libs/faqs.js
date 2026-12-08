@@ -155,7 +155,7 @@ export const bankingFaqs = [
 export const casosFaqs = [
   {
     q: "¿Qué resultados ha logrado Robotipy con sus clientes?",
-    a: "Robotipy ha entregado más de 70 proyectos desde 2023. Entre los casos publicados: una conciliación multibanco que pasó de horas a minutos, cartolas y factoring diarios automatizados en una viña, órdenes de compra en SAP sin intervención manual en una siderúrgica y reportes de costos mineros con un agente de IA.",
+    a: "Robotipy ha entregado más de 80 proyectos desde 2023. Entre los casos publicados: una conciliación multibanco que pasó de horas a minutos, cartolas y factoring diarios automatizados en una viña, órdenes de compra en SAP sin intervención manual en una siderúrgica y reportes de costos mineros con un agente de IA.",
   },
   {
     q: "¿En qué industrias tiene casos de automatización Robotipy?",
@@ -181,7 +181,7 @@ export const faqHub = [
     faqs: [
       {
         q: "¿Qué es Robotipy y qué servicios ofrece?",
-        a: "Robotipy es una empresa de automatización de procesos fundada en 2023, con equipo en Chile y en Argentina. Diseña, construye y mantiene robots RPA, agentes de IA, chatbots y software a medida para áreas de finanzas y operaciones, y capacita a equipos internos. Ha entregado más de 70 proyectos y es Platinum Partner de Rocketbot.",
+        a: "Robotipy es una empresa de automatización de procesos fundada en 2023, con equipo en Chile y en Argentina. Diseña, construye y mantiene robots RPA, agentes de IA, chatbots y software a medida para áreas de finanzas y operaciones, y capacita a equipos internos. Ha entregado más de 80 proyectos y es Platinum Partner de Rocketbot.",
         link: { href: "/es/about", label: "Conoce al equipo" },
       },
       {
@@ -200,7 +200,7 @@ export const faqHub = [
       },
       {
         q: "¿Cuántos proyectos de automatización ha entregado Robotipy?",
-        a: "Más de 70 proyectos desde 2023, en industrias como minería, siderurgia, agroindustria, vitivinicultura, servicios financieros, logística y retail. Varios están publicados como casos de éxito, con el proceso y los resultados.",
+        a: "Más de 80 proyectos desde 2023, en industrias como minería, siderurgia, agroindustria, vitivinicultura, servicios financieros, logística y retail. Varios están publicados como casos de éxito, con el proceso y los resultados.",
         link: { href: "/blog/category/casos-de-exito", label: "Casos de éxito" },
       },
     ],

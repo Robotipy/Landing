@@ -4,7 +4,7 @@
 
 export const facts = {
   founded: 2023,
-  projects: "+70",
+  projects: "+80",
   projectsNumber: 70,
   team: "Chile y Argentina",
   clientCountries: ["Chile", "Argentina", "Colombia", "España"],
