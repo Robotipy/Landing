@@ -39,10 +39,12 @@ const slug = "lectura-de-patentes-chile";
 export const post = {
   slug,
   locale: "es",
-  title: "Lectura de patentes en Chile: cómo funciona y qué exige la Ley 21.719",
+  title: "Lector de patentes en Chile: cómo funciona, qué cámara usar y Ley 21.719",
   description:
-    "Cómo funciona la lectura automática de patentes, qué cámara necesitas, para qué la usan empresas, condominios y municipios en Chile, y qué cuidar con la nueva Ley 21.719 de datos personales.",
+    "Cómo funciona un lector de patentes, qué cámara lectora necesitas, para qué lo usan empresas, condominios y municipios en Chile, y qué exige la Ley 21.719 de datos personales.",
   keywords: [
+    "lector de patentes chile",
+    "cámaras lectoras de patentes",
     "lectura de patentes chile",
     "software lectura de patentes",
     "cámara lectura de patentes",

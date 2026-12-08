@@ -14,6 +14,10 @@ const IntLink = ({ href, children }) => (
 
 const faqs = [
   {
+    q: "¿Cómo seleccionar los procesos adecuados para automatizar?",
+    a: "Parte por un inventario con cuatro datos por proceso: quién lo hace, con qué frecuencia se ejecuta, cuántas horas consume a la semana y qué sistemas toca. Luego puntúa cada candidato de 1 a 5 en cinco preguntas: horas semanales, si se hace siempre igual, cuántos sistemas toca, cuántas excepciones reales tiene y qué tan estable es. Los mejores candidatos son los de alto impacto y baja complejidad que comparten sistemas con otros procesos de la lista.",
+  },
+  {
     q: "¿Cuánto tarda un assessment de procesos?",
     a: "Entre una y tres semanas para un inventario de diez a quince procesos. La mayor parte de ese tiempo lo pone la empresa, en entrevistas con quienes ejecutan las tareas. Puntuar y ordenar se resuelve en un par de reuniones, una vez que los datos están sobre la mesa.",
   },
@@ -43,10 +47,11 @@ const slug = "como-priorizar-que-procesos-automatizar";
 export const post = {
   slug,
   locale: "es",
-  title: "Cómo priorizar qué procesos automatizar primero",
+  title: "Cómo seleccionar y priorizar qué procesos automatizar primero",
   description:
-    "Cómo priorizar qué procesos automatizar cuando hay diez candidatos y presupuesto para dos: inventario, puntaje de cinco preguntas y orden de los proyectos.",
+    "Cómo seleccionar los procesos adecuados para automatizar cuando hay diez candidatos y presupuesto para dos: inventario, puntaje de cinco preguntas y orden de los proyectos.",
   keywords: [
+    "cómo seleccionar procesos para automatizar",
     "cómo priorizar qué procesos automatizar",
     "assessment de automatización",
     "matriz de priorización RPA",
