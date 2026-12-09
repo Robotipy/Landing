@@ -14,6 +14,14 @@ const IntLink = ({ href, children }) => (
 
 const faqs = [
   {
+    q: "¿Se puede automatizar la cotización de seguros?",
+    a: "Sí, sobre todo el traspaso entre la cotización aprobada y la póliza. El robot toma la cotización, aplica la matriz de reglas de suscripción (sumas aseguradas máximas, exclusiones, edades límite y documentación mínima) y la ingresa en el sistema de pólizas campo por campo. Las que no cumplen alguna regla pasan a un reporte con el motivo exacto para que las revise un suscriptor.",
+  },
+  {
+    q: "¿Cuánto cuesta automatizar un proceso de una aseguradora?",
+    a: "Con Robotipy, USD 6.000 en promedio por proceso, con la marcha blanca incluida. La licencia de Rocketbot, de USD 2.500, solo se suma si tu empresa no tiene una propia, y el soporte mensual es opcional, desde USD 300.",
+  },
+  {
     q: "¿El robot decide si un siniestro se paga o no?",
     a: "No. Arma el expediente, valida que esté completo y lo compara con los límites de la póliza. Cuando algo no cuadra lo detiene, y en ningún caso resuelve a favor del pago por su cuenta. La decisión de cobertura, sobre todo en casos límite, la toma una persona con la formación y la responsabilidad legal para hacerlo.",
   },
@@ -43,9 +51,9 @@ const slug = "automatizacion-en-seguros-polizas-y-siniestros";
 export const post = {
   slug,
   locale: "es",
-  title: "Automatización en seguros: pólizas y siniestros",
+  title: "Automatización en seguros con RPA: cotizaciones, pólizas y siniestros",
   description:
-    "Automatización en seguros con RPA: qué rinde en emisión de pólizas, documentos de siniestros y por qué el robot nunca decide si un siniestro se paga.",
+    "Cómo automatizar cotizaciones, emisión de pólizas y siniestros con RPA, cuánto cuesta (USD 6.000 en promedio) y por qué el robot nunca decide si un siniestro se paga.",
   keywords: [
     "automatización en seguros",
     "RPA en seguros",
@@ -53,6 +61,8 @@ export const post = {
     "automatizar siniestros",
     "RPA para aseguradoras",
     "automatización de siniestros",
+    "automatización de cotizaciones de seguros",
+    "software de automatización de seguros precio",
   ],
   categories: [
     categories.find((category) => category.slug === categorySlugs.fintech),
@@ -107,7 +117,9 @@ export const post = {
       </section>
 
       <section className="space-y-3">
-        <h2 className={styles.h2}>Emisión y renovación de pólizas</h2>
+        <h2 className={styles.h2}>
+          Automatización de cotizaciones, emisión y renovación de pólizas
+        </h2>
         <p className={styles.p}>
           Entre la cotización y la póliza emitida casi siempre hay una
           reescritura manual. El sistema de cotización captura los datos del

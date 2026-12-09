@@ -108,9 +108,9 @@ const slug = "como-automatizar-defontana";
 export const post = {
   slug,
   locale: "es",
-  title: "Cómo automatizar Defontana en Chile con API, RPA o ambos",
+  title: "API de Defontana: qué cubre, cómo pedir acceso y cuándo usar RPA",
   description:
-    "Guía para elegir entre la API de Defontana, un robot RPA sobre su interfaz web o una combinación de ambos, con los procesos que se pueden automatizar, sus riesgos y sus límites.",
+    "Qué servicios tiene la API de Defontana, cómo se pide el acceso y cuándo conviene un robot RPA sobre su interfaz web. Procesos que se pueden automatizar, riesgos y límites.",
   keywords: [
     "cómo automatizar Defontana",
     "API de Defontana",

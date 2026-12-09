@@ -13,6 +13,10 @@ const IntLink = ({ href, children }) => (
 
 const faqs = [
   {
+    q: "¿Qué es la automatización de cuentas por pagar?",
+    a: "Es dejar que un robot haga la parte mecánica del proceso de cuentas por pagar (o cuentas a pagar): revisar la casilla o el portal del proveedor, descargar la factura, extraer número, fecha, RUT o CUIT, neto, impuesto y total con IA, validarla contra la orden de compra y la recepción, y cargarla en el ERP. Lo que no calza se escala a una persona, y la aprobación del pago sigue en manos de tu equipo o de las reglas de aprobación del ERP.",
+  },
+  {
     q: "¿Necesito que todos mis proveedores envíen la factura en el mismo formato?",
     a: "No. El procesamiento inteligente de documentos está pensado justamente para leer facturas de formatos distintos. Cada proveedor puede mantener su diseño; la capa de IA extrae los mismos campos sin importar dónde estén ubicados en la página.",
   },
@@ -42,11 +46,13 @@ const slug = "como-automatizar-cuentas-por-pagar-y-carga-de-facturas";
 export const post = {
   slug,
   locale: "es",
-  title: "Cómo automatizar cuentas por pagar y la carga de facturas",
+  title: "Automatización de cuentas por pagar: cómo automatizar la carga de facturas",
   description:
-    "Te contamos cómo automatizar cuentas por pagar y la carga de facturas: por dónde empezar, cuándo el robot rinde de verdad y cómo sacar la cuenta del ROI",
+    "Qué es la automatización de cuentas por pagar, qué etapas conviene automatizar primero (recepción, lectura, validación y carga de facturas en el ERP) y cómo estimar el ROI.",
   keywords: [
     "automatizar cuentas por pagar",
+    "automatización de cuentas por pagar",
+    "automatización de cuentas a pagar",
     "automatización de facturas",
     "RPA cuentas por pagar",
     "carga de facturas automática",
@@ -87,10 +93,9 @@ export const post = {
           duplicado, un proveedor molesto o una conciliación que no cierra.
         </p>
         <p className={styles.p}>
-          Automatizar cuentas por pagar no significa reemplazar al equipo de
-          finanzas. Significa sacarle de encima la parte mecánica (descargar,
-          leer, tipear, validar) para que las personas se queden con lo que de
-          verdad requiere criterio: aprobar excepciones, negociar con
+          Automatizar cuentas por pagar le saca al equipo de finanzas la parte
+          mecánica (descargar, leer, tipear, validar), y las personas se quedan
+          con lo que de verdad requiere criterio: aprobar excepciones, negociar con
           proveedores y revisar lo que no calza. En este artículo verás cómo
           funciona esa automatización, qué partes del proceso conviene atacar
           primero y cómo estimar si el número cierra para tu empresa.
