@@ -37,6 +37,10 @@ const faqs = [
     q: "¿Robotipy trabaja con IA agéntica o solo con RPA?",
     a: "Trabajamos con ambos. Nuestros proyectos más recientes combinan bots de RPA con agentes de IA para lograr lo mejor de ambos mundos: la precisión y velocidad del RPA con la inteligencia y adaptabilidad de la IA. Puedes ver ejemplos concretos en nuestros casos de éxito.",
   },
+  {
+    q: "¿Cómo migrar de RPA a automatización agéntica?",
+    a: "Sin apagar los bots que ya funcionan. Pasa cada proceso por las 5 preguntas de esta guía: lo que sigue reglas fijas, tiene alto volumen o no tolera errores se queda en RPA. A la IA agéntica migra lo que hoy frena al bot, como leer correos o documentos sin formato fijo, resolver excepciones y adaptarse a interfaces que cambian. El orden habitual es sumar primero un agente que prepara los datos y maneja las excepciones, y dejar que el bot siga ejecutando en el ERP.",
+  },
 ];
 
 // FAQs con links inline (renderizado JSX). El texto plano del array faqs[] se
@@ -161,7 +165,7 @@ export const post = {
   title:
     "RPA vs IA Agéntica: ¿Vale la Pena Pagar $100/mes por un Agente IA en Lugar de un Bot RPA?",
   description:
-    "Comparamos RPA tradicional vs IA agéntica (Claude, GPT) para automatización web. Costos, confiabilidad, casos reales y cuándo usar cada uno. Guía con datos 2026.",
+    "RPA vs IA agéntica (Claude, GPT): costos, confiabilidad, casos reales, cuándo usar cada uno y cómo migrar de RPA a automatización agéntica sin botar tus bots.",
   categories: [
     categories.find((category) => category.slug === categorySlugs.rpa),
   ],

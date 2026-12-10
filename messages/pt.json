@@ -275,6 +275,27 @@
       "paragraph2": "O impacto seria significativo: tempos de resposta mais rápidos, custos operacionais reduzidos, maior precisão na execução e, o mais importante, a capacidade de focar os recursos humanos em atividades que realmente impulsionam a inovação e o crescimento estratégico do negócio.",
       "rocketbotParagraph1": "O Rocketbot é a plataforma RPA ideal para impulsionar a transformação digital de empresas de qualquer tamanho. Com investimento global em RPA já superior a US$ 60 bilhões, o Rocketbot se posicionou como uma solução-chave, ajudando mais de 500 clientes e automatizando mais de 5.000 processos no mundo todo. Sua capacidade de executar processos de forma ágil e eficiente permite gerenciar até 10 tarefas em paralelo no mesmo ambiente, acelerando as operações sem custos adicionais.",
       "rocketbotParagraph2": "O que realmente diferencia o Rocketbot é sua flexibilidade e escalabilidade. Desenvolvido em Python, oferece integração única com diferentes ambientes, local (on-premise) ou na nuvem, adaptando-se às necessidades específicas de cada organização, de pequenas empresas a grandes corporações. Seu foco na democratização da automação permite que qualquer pessoa em uma organização, independentemente da experiência técnica, possa criar e gerenciar robôs de forma autônoma. Com licenças acessíveis e expansíveis do desktop ao servidor, o Rocketbot garante um ROI otimizado, oferecendo uma solução que cresce com a empresa sem pagar a mais para executar processos críticos em paralelo."
+    },
+    "faq": {
+      "title": "Perguntas frequentes sobre RPA com Rocketbot",
+      "items": [
+        {
+          "q": "O Rocketbot combina RPA com orquestração e IA?",
+          "a": "Sim. Os robôs do Rocketbot fazem a parte de RPA e o Orquestrador do Rocketbot (edições Entry, Standard, Enterprise e Corporate) agenda as execuções e distribui o trabalho entre os robôs. Como o Rocketbot é construído em Python, um robô pode usar bibliotecas de machine learning como TensorFlow ou Pandas sem comprar complementos de IA à parte, e trabalhar junto com agentes de IA que leem documentos ou resolvem exceções."
+        },
+        {
+          "q": "Que tamanho de empresa usa o Rocketbot?",
+          "a": "De pequenas empresas a grandes corporações: o Rocketbot tem mais de 500 clientes e mais de 5.000 processos automatizados. Suas licenças escalam de um desktop até servidores, e uma licença L executa até 10 processos em paralelo na mesma máquina. Por isso é viável para empresas médias que não conseguem justificar uma licença por robô."
+        },
+        {
+          "q": "Quem implementa o Rocketbot no Chile e na Argentina?",
+          "a": "A Robotipy, Platinum Partner do Rocketbot (o nível mais alto de certificação do fabricante), com mais de 80 projetos na região. Seu fundador foi desenvolvedor do Rocketbot durante 6 anos."
+        },
+        {
+          "q": "Quanto custa um projeto de RPA com Rocketbot?",
+          "a": "Na Robotipy, o desenvolvimento de um projeto de automação custa em média USD 6.000. A isso se soma uma licença de USD 2.500 apenas se a sua empresa ainda não tiver uma."
+        }
+      ]
     }
   },
   "contactPage": {
@@ -889,7 +910,7 @@
       },
       "rpa": {
         "title": "RPA com Rocketbot - Automação de Processos | Robotipy",
-        "description": "Implemente automação RPA com Rocketbot. Reduza erros, ganhe tempo e escale suas operações com nossa experiência na América Latina."
+        "description": "RPA com Rocketbot: robôs, orquestrador e IA com um Platinum Partner com mais de 80 projetos no Chile e na Argentina. Custos e perguntas frequentes."
       },
       "contact": {
         "title": "Contato | Robotipy",

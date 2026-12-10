@@ -7,6 +7,7 @@ import { getSEOTags } from "@/libs/seo";
 import HeroRPA from "./components/HeroRPA";
 import WhatIsRpa from "./components/WhatIsRpa";
 import RelatedReading from "@/components/RelatedReading";
+import FaqSection from "@/components/FaqSection";
 
 const rpaRelatedLinks = [
   {
@@ -40,7 +41,12 @@ export async function generateMetadata({ params }) {
   });
 }
 
-export default function Rpa() {
+export default async function Rpa({ params }) {
+  const { locale } = await params;
+  // Preguntas que Google ya muestra para la página (incluidas las de
+  // asistentes de IA en inglés sobre orquestación y tamaño de empresa).
+  const tFaq = await getTranslations({ locale, namespace: "rpa.faq" });
+  const faqs = tFaq.raw("items");
   return (
     <>
       <Suspense>
@@ -49,6 +55,7 @@ export default function Rpa() {
       <main id="main-content">
         <HeroRPA />
         <WhatIsRpa />
+        <FaqSection faqs={faqs} title={tFaq("title")} />
         <RelatedReading
           title="Aprende más sobre RPA"
           links={rpaRelatedLinks}
