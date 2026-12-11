@@ -58,9 +58,11 @@ import { post as camarasConInteligenciaArtificial } from "./posts/camaras-con-in
 import { post as lecturaDePatentesChile } from "./posts/lectura-de-patentes-chile.js";
 import { post as contadorDePersonas } from "./posts/contador-de-personas.js";
 import { post as deteccionDeEppConIa } from "./posts/deteccion-de-epp-con-ia.js";
+import { post as rocketbotVsUipath } from "./posts/rocketbot-vs-uipath.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
+  rocketbotVsUipath,
   deteccionDeEppConIa,
   contadorDePersonas,
   lecturaDePatentesChile,

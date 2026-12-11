@@ -77,7 +77,7 @@ export const post = {
         Si llevas tiempo en el mundo de la automatización, seguramente te has topado con la "paradoja de la escalabilidad": empiezas automatizando un par de procesos con resultados increíbles, pero cuando quieres escalar a toda la empresa, los costos de licencias e infraestructura se disparan, comiéndose tu ROI.
         </p>
         <p className={styles.p}>
-        Aquí es donde entra <strong>Rocketbot</strong>. No es solo otra herramienta de RPA; es una reingeniería completa de cómo pensamos la automatización. Mientras los gigantes como UiPath o Automation Anywhere te cobran por cada robot, Rocketbot te cobra por productividad.
+        Aquí es donde entra <strong>Rocketbot</strong>. No es solo otra herramienta de RPA; es una reingeniería completa de cómo pensamos la automatización. Mientras los gigantes como UiPath o Automation Anywhere te cobran por cada robot, Rocketbot te cobra por productividad. Si estás decidiendo entre las dos plataformas más pedidas, revisa nuestra comparativa <IntLink href="/blog/rocketbot-vs-uipath">Rocketbot vs UiPath</IntLink>.
         </p>
       </section>
 
