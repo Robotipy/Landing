@@ -12,7 +12,7 @@ const SLIDES = [
     kicker: { cat: "Caso de éxito", name: "Promet", sub: "Grupo Cintac" },
     title: "Así automatizamos el censo diario de sus hoteles",
     text: "Un robot cruza housekeeping, recepción y reservas todos los días. Lo que tomaba horas hoy toma 10 minutos para los tres hoteles.",
-    cta: { label: "Ver el video", href: "https://www.youtube.com/watch?v=NPCkavbRaZM", external: true, youtube: true },
+    cta: { label: "Ver el video", href: "https://www.youtube.com/watch?v=hWDNOALF8tY", external: true, youtube: true },
     full: true,
     video: "/home-4/promet-hotel-loop.mp4",
     image: "/home-4/promet-hotel-loop.jpg",
