@@ -212,21 +212,34 @@ const ClientForm = ({ extraStyle, initialValues = {} }) => {
       await apiClient.post("/client", payload);
       trackMetaLead(eventId, interestLabel);
       trackGoogleAdsLead(formData.email, formData.phone);
-      trackGa4("generate_lead", {
-        lead_source: "contact_form",
-        interest: formData.interest || "sin_elegir",
-        value: 1,
-        currency: "CLP",
-        transport_type: "beacon",
+      const leadSent = new Promise((resolve) => {
+        trackGa4("generate_lead", {
+          lead_source: "contact_form",
+          interest: formData.interest || "sin_elegir",
+          value: 1,
+          currency: "CLP",
+          transport_type: "beacon",
+          event_callback: resolve,
+          event_timeout: 3500,
+        });
       });
 
       if (showInvestmentField && formData.canInvest === "no") {
         toast.success(t("toast.cannotInvest"));
       } else {
         toast.success(t("toast.redirecting"));
-        setTimeout(() => {
+        // gtag agrupa los eventos antes de enviarlos: si redirigimos al
+        // calendario a los 1,5 s, generate_lead se pierde (prueba del
+        // 11-12-2026). Esperamos el aviso de GA4, con un máximo de 4 s.
+        let redirected = false;
+        const redirect = () => {
+          if (redirected) return;
+          redirected = true;
           window.location.href = CALENDAR_REDIRECT_URL;
-        }, 1500);
+        };
+        const minDelay = new Promise((r) => setTimeout(r, 1500));
+        Promise.all([minDelay, leadSent]).then(redirect);
+        setTimeout(redirect, 4000);
       }
 
       setFormData({
