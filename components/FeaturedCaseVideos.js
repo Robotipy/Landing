@@ -28,8 +28,8 @@ const videos = [
     },
   },
   {
-    youtubeId: "NPCkavbRaZM",
-    poster: "https://i.ytimg.com/vi/NPCkavbRaZM/maxresdefault.jpg",
+    youtubeId: "hWDNOALF8tY",
+    poster: "https://i.ytimg.com/vi/hWDNOALF8tY/maxresdefault.jpg",
     text: {
       es: {
         label: "Hotelería · Chile",
