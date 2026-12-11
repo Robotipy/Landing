@@ -141,3 +141,38 @@ progress::-webkit-progress-value {
   background-position: 10px 100px;
 }
 
+
+/* Blog en modo claro (11-12-2026). Los posts se escribieron para fondo oscuro
+   con clases fijas (text-white, bg-white/5...): en vez de reescribir cada post,
+   .blog-light las traduce a la paleta clara. Los bloques con fondo oscuro
+   propio (botones, encabezados de tabla, CTA) conservan el texto blanco. */
+.blog-light { --bl-ink: #0b1f2e; --bl-line: #dbe3ea; color: var(--bl-ink); }
+.blog-light .text-white { color: var(--bl-ink); }
+.blog-light .text-white\/90 { color: #1d3242; }
+.blog-light .text-white\/85 { color: #26394a; }
+.blog-light .text-white\/80 { color: #33475a; }
+.blog-light .text-white\/70 { color: #475b6c; }
+.blog-light .text-white\/60, .blog-light .text-white\/50 { color: #5b6d7d; }
+.blog-light .hover\:text-white\/70:hover { color: #475b6c; }
+.blog-light .bg-white\/5, .blog-light .bg-secondary { background-color: #ffffff; }
+.blog-light .bg-white\/10 { background-color: #e9eff4; }
+.blog-light .bg-white\/30 { background-color: #b9c6d1; }
+.blog-light .bg-secondary\/30 { background-color: #e9eff4; }
+.blog-light .border-white\/10, .blog-light .border-white\/\[0\.07\] { border-color: var(--bl-line); }
+.blog-light .border-white\/20, .blog-light .border-white { border-color: #c9d4de; }
+.blog-light .text-accent, .blog-light .hover\:text-accent:hover { color: #027473; }
+.blog-light .text-accent\/80, .blog-light .text-accent\/60, .blog-light .text-accent\/50 { color: #2b8786; }
+.blog-light .text-success { color: #047857; }
+.blog-light .text-warning { color: #b45309; }
+.blog-light .text-cyan-400 { color: #0e7490; }
+.blog-light .text-purple-300, .blog-light .text-purple-400 { color: #7e22ce; }
+.blog-light .text-purple-400\/60 { color: #9d6ad6; }
+.blog-light .fill-white { fill: var(--bl-ink); }
+
+/* Islas oscuras: fondo propio oscuro, texto claro como antes. */
+.blog-light :is(.bg-primary, .bg-accent, .bg-purple-500, .bg-black, .bg-gray-900, .bg-\[\#00182B\], .bg-\[\#2D3648\], .btn),
+.blog-light :is(.bg-primary, .bg-accent, .bg-purple-500, .bg-black, .bg-gray-900, .bg-\[\#00182B\], .bg-\[\#2D3648\]) :is(.text-white, p, h2, h3, h4, li, span, td) { color: #ffffff; }
+.blog-light :is(.bg-primary, .bg-\[\#00182B\], .bg-\[\#2D3648\]) :is(.text-white\/90, .text-white\/85, .text-white\/80) { color: rgba(255, 255, 255, 0.85); }
+.blog-light :is(.bg-primary, .bg-\[\#00182B\], .bg-\[\#2D3648\]) :is(.text-white\/70, .text-white\/60, .text-white\/50) { color: rgba(255, 255, 255, 0.7); }
+.blog-light :is(.bg-primary, .bg-\[\#00182B\], .bg-\[\#2D3648\]) .text-accent { color: rgb(3, 150, 149); }
+.blog-light :is(.bg-primary, .bg-\[\#00182B\], .bg-\[\#2D3648\]) .text-success { color: #22c55e; }

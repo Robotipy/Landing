@@ -105,7 +105,7 @@ const ui = {
   cite: "block mt-3 not-italic text-sm text-white/70 font-semibold",
 
   diagramWrap:
-    "rounded-xl border border-white/10 bg-white/5 p-5 my-8 overflow-x-auto",
+    "rounded-xl border border-white/10 bg-primary p-5 my-8 overflow-x-auto",
   figcaption:
     "text-center text-xs italic text-white/60 mt-3",
 

@@ -154,7 +154,7 @@ export default async function Article({ params }) {
   const readMore = [...relatedPosts.map(toCard), ...EVERGREEN].slice(0, 3);
 
   return (
-    <div className="relative overflow-hidden bg-[#00182B]">
+    <div className="relative overflow-hidden">
       {/* SCHEMA JSON-LD MARKUP FOR GOOGLE */}
       <script
         type="application/ld+json"

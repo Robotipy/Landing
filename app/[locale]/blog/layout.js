@@ -9,7 +9,7 @@ export default async function LayoutBlog({ children }) {
         <HeaderBlog />
       </Suspense>
 
-      <main className="min-h-screen">{children}</main>
+      <main className="blog-light min-h-screen bg-[#F2F5F8]">{children}</main>
 
       <Footer />
     </div>
