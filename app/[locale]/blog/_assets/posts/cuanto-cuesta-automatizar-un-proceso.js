@@ -17,7 +17,7 @@ const Lead = ({ children }) => (
 const faqs = [
   {
     q: "¿Cuánto cuesta en promedio automatizar un proceso con RPA?",
-    a: "En Robotipy, el desarrollo de un proyecto de automatización cuesta en promedio USD 6.000, e incluye un mes de trabajo y la marcha blanca sin costo aparte. A eso se suma una licencia de USD 2.500 solo si el cliente todavía no tiene una propia, y el soporte mensual posterior, si se contrata, arranca en USD 300 y no es obligatorio. El diagnóstico previo para decidir qué automatizar no se cobra.",
+    a: "En Robotipy, el desarrollo de un proyecto de automatización cuesta en promedio USD 6.000, e incluye un mes de trabajo y la marcha blanca sin costo aparte. A eso se suma una licencia de USD 2.640 solo si el cliente todavía no tiene una propia, y el soporte mensual posterior, si se contrata, arranca en USD 300 y no es obligatorio. El diagnóstico previo para decidir qué automatizar no se cobra.",
   },
   {
     q: "¿El diagnóstico o consultoría inicial tiene costo?",
@@ -59,7 +59,7 @@ export const post = {
   locale: "es",
   title: "Cuánto cuesta automatizar un proceso (y cómo se cobra)",
   description:
-    "Cuánto cuesta un proyecto de RPA en Chile y Argentina: en promedio USD 6.000 de desarrollo, cuándo se suma la licencia de USD 2.500 y cómo funciona el soporte.",
+    "Cuánto cuesta un proyecto de RPA en Chile y Argentina: en promedio USD 6.000 de desarrollo, cuándo se suma la licencia de USD 2.640 y cómo funciona el soporte.",
   keywords: [
     "cuánto cuesta automatizar un proceso",
     "precio de RPA",
@@ -97,7 +97,7 @@ export const post = {
           proceso manual para validar que todo cuadre antes de apagar el proceso
           viejo) incluida sin costo aparte. Si el cliente todavía no tiene su
           propia licencia de la plataforma de RPA, se suma una licencia de USD
-          2.500. El soporte mensual después de la entrega, si se contrata,
+          2.640. El soporte mensual después de la entrega, si se contrata,
           arranca en USD 300 y no es obligatorio: hay clientes que se quedan
           operando el robot solos.
         </p>
@@ -195,7 +195,7 @@ export const post = {
           licencia vigente (porque la compró antes, porque la trae de otro
           proyecto, o porque la gestiona directamente con el proveedor de la
           plataforma) ese costo no existe en la cotización. Es una de las
-          confusiones más comunes que vemos: pensar que los USD 2.500 son parte
+          confusiones más comunes que vemos: pensar que los USD 2.640 son parte
           fija de cualquier proyecto, cuando en realidad dependen de un solo dato
           puntual, si el cliente ya tiene licencia o no. Si trabajas sobre{" "}
           <IntLink href="/rocketbot">Rocketbot</IntLink>, ese punto lo resolvemos

@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta automatizar un proceso en Defontana con Robotipy?",
-    a: "USD 6.000 en promedio por proyecto (Robotipy, 2026), con un mes de desarrollo y la marcha blanca incluidos. La licencia de Rocketbot, de USD 2.500, solo se suma si tu empresa no tiene una propia. El soporte mensual es opcional y cuesta desde USD 300. El diagnóstico inicial, en el que decidimos entre la API, un robot o ambos, no tiene costo.",
+    a: "USD 6.000 en promedio por proyecto (Robotipy, 2026), con un mes de desarrollo y la marcha blanca incluidos. La licencia de Rocketbot, de USD 2.640, solo se suma si tu empresa no tiene una propia. El soporte mensual es opcional y cuesta desde USD 300. El diagnóstico inicial, en el que decidimos entre la API, un robot o ambos, no tiene costo.",
   },
   {
     q: "¿Qué usuario y permisos necesita un robot que trabaja en Defontana?",

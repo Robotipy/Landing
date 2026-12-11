@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta automatizar un proceso de una aseguradora?",
-    a: "Con Robotipy, USD 6.000 en promedio por proceso, con la marcha blanca incluida. La licencia de Rocketbot, de USD 2.500, solo se suma si tu empresa no tiene una propia, y el soporte mensual es opcional, desde USD 300.",
+    a: "Con Robotipy, USD 6.000 en promedio por proceso, con la marcha blanca incluida. La licencia de Rocketbot, de USD 2.640, solo se suma si tu empresa no tiene una propia, y el soporte mensual es opcional, desde USD 300.",
   },
   {
     q: "¿El robot decide si un siniestro se paga o no?",

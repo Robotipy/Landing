@@ -89,7 +89,7 @@ export const prices = {
   rpaAverage: "USD 6.000",
   rpaAverageNote:
     "Promedio por proceso. Incluye un mes de trabajo y la marcha blanca. Hay proyectos de menor valor.",
-  license: "USD 2.500",
+  license: "USD 2.640",
   licenseNote: "Solo si tu empresa no tiene licencia de Rocketbot.",
   support: "Desde USD 300 al mes",
   supportNote: "Opcional. Monitoreo de ejecuciones y ajustes cuando cambia un sistema.",

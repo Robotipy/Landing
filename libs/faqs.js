@@ -12,7 +12,7 @@ export const rpaFaqs = [
   },
   {
     q: "¿Cuánto cuesta un proyecto de RPA con Robotipy?",
-    a: "Un proyecto de RPA con Robotipy cuesta en promedio USD 6.000 e incluye un mes de trabajo y la marcha blanca. Si tu empresa no tiene licencia de Rocketbot, se suma una licencia de USD 2.500. El soporte mensual es opcional y parte en USD 300, y el diagnóstico inicial no se cobra.",
+    a: "Un proyecto de RPA con Robotipy cuesta en promedio USD 6.000 e incluye un mes de trabajo y la marcha blanca. Si tu empresa no tiene licencia de Rocketbot, se suma una licencia de USD 2.640. El soporte mensual es opcional y parte en USD 300, y el diagnóstico inicial no se cobra.",
   },
   {
     q: "¿Cuánto demora implementar un robot RPA?",
@@ -55,7 +55,7 @@ export const automationFaqs = [
   },
   {
     q: "¿Cuánto cuesta automatizar un proceso con Robotipy?",
-    a: "El desarrollo de un proyecto de RPA cuesta en promedio USD 6.000, con un mes de trabajo y la marcha blanca incluidos. La licencia de Rocketbot (USD 2.500) solo se suma si tu empresa no tiene una, y el soporte mensual es opcional desde USD 300.",
+    a: "El desarrollo de un proyecto de RPA cuesta en promedio USD 6.000, con un mes de trabajo y la marcha blanca incluidos. La licencia de Rocketbot (USD 2.640) solo se suma si tu empresa no tiene una, y el soporte mensual es opcional desde USD 300.",
   },
   {
     q: "¿Se necesita un equipo de TI interno para mantener los robots?",
@@ -216,7 +216,7 @@ export const faqHub = [
       },
       {
         q: "¿Hay que pagar una licencia de RPA además del desarrollo?",
-        a: "Solo si tu empresa no tiene licencia propia. En ese caso se suma una licencia de Rocketbot de USD 2.500. Si tu empresa ya tiene licencia, ese ítem no aparece en la cotización.",
+        a: "Solo si tu empresa no tiene licencia propia. En ese caso se suma una licencia de Rocketbot de USD 2.640. Si tu empresa ya tiene licencia, ese ítem no aparece en la cotización.",
       },
       {
         q: "¿Cuánto cuesta el soporte de un robot RPA después de la entrega?",

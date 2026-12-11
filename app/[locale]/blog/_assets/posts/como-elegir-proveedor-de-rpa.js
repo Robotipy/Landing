@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta un proyecto de RPA con Robotipy?",
-    a: "En 2026, el desarrollo cuesta en promedio USD 6.000 por proyecto e incluye un mes de trabajo y la marcha blanca. La licencia de Rocketbot cuesta USD 2.500 y solo se cobra si tu empresa no tiene una propia. El soporte mensual es opcional, desde USD 300. El diagnóstico inicial no tiene costo.",
+    a: "En 2026, el desarrollo cuesta en promedio USD 6.000 por proyecto e incluye un mes de trabajo y la marcha blanca. La licencia de Rocketbot cuesta USD 2.640 y solo se cobra si tu empresa no tiene una propia. El soporte mensual es opcional, desde USD 300. El diagnóstico inicial no tiene costo.",
   },
   {
     q: "¿Robotipy trabaja solo con Rocketbot?",
@@ -371,7 +371,7 @@ export const post = {
         </p>
         <p className={styles.p}>
           El desarrollo cuesta en promedio USD 6.000 e incluye un mes de trabajo
-          y la marcha blanca. La licencia de Rocketbot, de USD 2.500, se cobra
+          y la marcha blanca. La licencia de Rocketbot, de USD 2.640, se cobra
           solo si no tienes una propia. El soporte mensual es opcional y cuesta
           desde USD 300. Monitoreamos los robots con{" "}
           <IntLink href="/monitor">Robotipy Monitor</IntLink>. El diagnóstico

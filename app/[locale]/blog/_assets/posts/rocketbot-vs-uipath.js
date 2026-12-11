@@ -19,7 +19,7 @@ const ExtLink = ({ href, children }) => (
 const faqs = [
   {
     q: "¿Rocketbot es más barato que UiPath?",
-    a: "Depende de cuántos procesos vas a correr y de qué plan de UiPath compares. UiPath publica un plan Basic desde US$25 al mes con un límite de 2 robots, y los planes Standard y Enterprise se cotizan con su equipo de ventas. Con Rocketbot, una licencia On-Premise L permite ejecutar hasta 10 procesos en paralelo en una misma máquina, y en Robotipy la licencia cuesta USD 2.500. Para comparar en serio, pide a ambos una cotización por el mismo número de procesos simultáneos y suma la implementación y el soporte.",
+    a: "Para operar varios robots en producción, sí suele serlo, porque Rocketbot no cobra por robot. Su plan Entry cuesta USD 7.990 al año e incluye 5 automatizaciones en paralelo, 2 licencias de desarrollo, el orquestador y la IA: si cada robot tarda una hora, son hasta 120 ejecuciones al día. El plan Basic de UiPath, desde US$25 al mes, permite como máximo 2 robots y un número limitado de usuarios, y los planes Standard y Enterprise no tienen precio publicado. Para comparar en serio, pide a UiPath una cotización por la misma cantidad de robots en paralelo, con orquestador e IA incluidos.",
   },
   {
     q: "¿Puedo migrar mis robots de UiPath a Rocketbot?",
@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "¿Cuál es mejor para una empresa mediana en Chile o Argentina?",
-    a: "Si tu equipo trabaja en español, necesita soporte en tu zona horaria y quiere escalar procesos sin sumar una máquina por robot, Rocketbot suele calzar mejor. Si tu casa matriz ya estandarizó UiPath o necesitas su suite de pruebas automatizadas, lo razonable es seguir con UiPath. Robotipy ha trabajado con ambas.",
+    a: "Si tu equipo trabaja en español, necesita soporte en tu zona horaria y quiere escalar procesos sin pagar por cada robot, Rocketbot suele calzar mejor. Si tu casa matriz ya estandarizó UiPath o necesitas su suite de pruebas automatizadas, lo razonable es seguir con UiPath. Robotipy ha trabajado con ambas.",
   },
   {
     q: "¿Quién implementa Rocketbot en Chile y Argentina?",
@@ -50,13 +50,18 @@ const ui = {
 const rows = [
   [
     "Modelo de licencia",
-    "Por licencia de máquina; la On-Premise L ejecuta hasta 10 procesos en paralelo en un mismo equipo",
+    "Por plan anual según cuántas automatizaciones corren en paralelo, no por robot",
     "Por usuario y por robot, según el plan",
   ],
   [
     "Precio publicado",
-    "Licencia de USD 2.500 cotizada por Robotipy (partner)",
+    "Entry USD 7.990 al año (5 en paralelo); Standard USD 14.990 (20); Enterprise USD 24.990 (50); Corporate USD 49.990 (200)",
     "Community gratis; Basic desde US$25 al mes (hasta 2 robots); Standard y Enterprise a cotizar",
+  ],
+  [
+    "Qué incluye el plan",
+    "RPA Studio, orquestador, IA (AI Studio), Saturn Studio, Xperience y Nexus en todos los planes; Entry trae 2 licencias de desarrollo",
+    "Varía según el plan; Basic limita usuarios y robots",
   ],
   [
     "Lenguaje de base",
@@ -65,12 +70,12 @@ const rows = [
   ],
   [
     "Orquestación",
-    "Orquestador de Rocketbot en planes Entry, Standard, Enterprise y Corporate",
+    "Orquestador incluido en todos los planes; RPA Studio corre en tus servidores",
     "Orchestrator en la nube de UiPath; instalación propia en Standard y Enterprise",
   ],
   [
     "Soporte y partners",
-    "Fabricante latinoamericano, soporte en español y en tu zona horaria",
+    "Fabricante latinoamericano; soporte por Slack con respuesta en 60 min (Entry) a 15 min (Corporate)",
     "Fabricante global con red de partners en la región",
   ],
 ];
@@ -135,8 +140,12 @@ export const post = {
           <ExtLink href="https://www.uipath.com/pricing">
             página de precios
           </ExtLink>{" "}
-          (consultada el 11 de diciembre de 2026). Los de Rocketbot, de nuestra
-          experiencia como partner.
+          y los de Rocketbot, de su{" "}
+          <ExtLink href="https://www.rocketbot.com/planes/">
+            página de planes y precios
+          </ExtLink>
+          , ambas consultadas el 11 de diciembre de 2026. Los precios son
+          anuales en dólares y no incluyen impuestos.
         </p>
         <div className="overflow-x-auto rounded-xl border border-white/10">
           <table className={ui.table}>
@@ -169,25 +178,31 @@ export const post = {
           tres licencias y tres equipos.
         </p>
         <p className={styles.p}>
-          Rocketbot permite ejecutar hasta 10 procesos en paralelo en una misma
-          máquina con una licencia On-Premise L. Para una empresa mediana con
-          varios procesos de volumen bajo o medio, eso significa menos
-          servidores y menos licencias que administrar.
+          Rocketbot no cobra por robot. Sus planes se miden por cuántas
+          automatizaciones pueden correr al mismo tiempo, y un mismo cupo se
+          reutiliza durante todo el día. El plan Entry, de USD 7.990 al año,
+          permite 5 automatizaciones en paralelo: si cada robot tarda una hora,
+          son hasta 120 ejecuciones diarias (5 por 24 horas) sin pagar más. El
+          plan incluye además 2 licencias de desarrollo, el orquestador y los
+          créditos de IA.
         </p>
         <p className={styles.p}>
-          UiPath publica un plan Community gratuito, un plan Basic desde US$25
-          al mes con un máximo de 2 robots, y planes Standard y Enterprise sin
-          precio publicado (se cotizan con su equipo de ventas). Su licencia se
-          organiza por usuarios y robots. Para comparar en serio, pide a los dos
-          una cotización por el mismo número de procesos corriendo al mismo
-          tiempo.
+          En UiPath, el precio que aparece primero es el plan Basic, desde US$25
+          al mes. Parece más barato, pero ese plan permite como máximo 2 robots
+          y un número limitado de usuarios, y UiPath avisa en la misma página
+          que lo va a reemplazar por una oferta nueva. Para operar robots en
+          producción a mayor escala están los planes Standard y Enterprise, que
+          no tienen precio publicado: se cotizan con su equipo de ventas. Para
+          comparar en serio, pide a UiPath una cotización por la misma cantidad
+          de robots en paralelo, con orquestador e IA incluidos, y ponla al
+          lado del plan de Rocketbot que te corresponda.
         </p>
         <div className={ui.callout}>
           <p className={ui.calloutTitle}>Lo que cuesta un proyecto con Robotipy</p>
           <p className={styles.p}>
             Un proyecto de automatización con Rocketbot cuesta en promedio USD
-            6.000 e incluye un mes de trabajo y la marcha blanca. La licencia de
-            USD 2.500 solo se suma si tu empresa no tiene una propia, y el
+            6.000 e incluye un mes de trabajo y la marcha blanca. La licencia
+            de Rocketbot solo se suma si tu empresa no tiene una propia, y el
             soporte mensual es opcional, desde USD 300. El desglose completo
             está en{" "}
             <IntLink href="/blog/cuanto-cuesta-automatizar-un-proceso">
@@ -218,15 +233,16 @@ export const post = {
         <h2 className={styles.h2}>3. Orquestación e IA</h2>
         <p className={styles.p}>
           Las dos plataformas tienen un orquestador para programar robots,
-          repartir la carga y revisar ejecuciones. El de Rocketbot se ofrece en
-          planes Entry, Standard, Enterprise y Corporate. UiPath ofrece su
+          repartir la carga y revisar ejecuciones. El de Rocketbot viene incluido
+          en todos sus planes, junto con AI Studio para la IA. UiPath ofrece su
           Orchestrator en su nube y, en los planes Standard y Enterprise,
           también instalado en tus propios servidores.
         </p>
         <p className={styles.p}>
-          En IA, UiPath empaqueta varias capacidades dentro de su plataforma.
-          En Rocketbot la IA entra por Python y por módulos que se conectan a
-          modelos externos. Si quieres ver cómo se combinan robots y agentes en
+          En IA, cada plan de Rocketbot trae un total de créditos de AI Studio
+          al año (25 millones en Entry), y desde Standard puedes conectar tu
+          propio modelo externo. UiPath también integra capacidades de IA en
+          su plataforma, según el plan que contrates. Si quieres ver cómo se combinan robots y agentes en
           la práctica, lo explicamos en{" "}
           <IntLink href="/blog/rpa-vs-ia-agentica">RPA vs IA agéntica</IntLink>.
         </p>
@@ -274,7 +290,7 @@ export const post = {
         <h2 className={styles.h2}>Cuándo elegir Rocketbot</h2>
         <ul className={styles.ul}>
           <li className={styles.li}>
-            Quieres correr varios procesos en paralelo sin sumar una máquina por
+            Quieres correr varios procesos en paralelo sin pagar por cada
             robot.
           </li>
           <li className={styles.li}>

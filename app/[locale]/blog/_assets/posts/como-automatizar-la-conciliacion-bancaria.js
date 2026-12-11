@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta automatizar la conciliación bancaria con Robotipy?",
-    a: "El desarrollo de un proyecto RPA en Robotipy cuesta en promedio USD 6.000 (2026) e incluye un mes de trabajo y la marcha blanca. La licencia de Rocketbot, de USD 2.500, solo se cobra si la empresa no tiene una propia, y el soporte mensual es opcional desde USD 300. En una conciliación, el precio depende de cuántos bancos participan, del canal que use cada uno y de la complejidad de las reglas de calce. El diagnóstico inicial no se cobra.",
+    a: "El desarrollo de un proyecto RPA en Robotipy cuesta en promedio USD 6.000 (2026) e incluye un mes de trabajo y la marcha blanca. La licencia de Rocketbot, de USD 2.640, solo se cobra si la empresa no tiene una propia, y el soporte mensual es opcional desde USD 300. En una conciliación, el precio depende de cuántos bancos participan, del canal que use cada uno y de la complejidad de las reglas de calce. El diagnóstico inicial no se cobra.",
   },
   {
     q: "¿El Sistema de Finanzas Abiertas de Chile reemplaza a un robot de conciliación bancaria?",
@@ -473,7 +473,7 @@ export const post = {
         <p className={styles.p}>
           Como referencia, el desarrollo de un proyecto RPA en Robotipy cuesta en
           promedio USD 6.000, con un mes de trabajo y la marcha blanca
-          incluidos. La licencia de Rocketbot (USD 2.500) solo se cobra si no
+          incluidos. La licencia de Rocketbot (USD 2.640) solo se cobra si no
           tienes una, y el soporte mensual es opcional desde USD 300. El detalle
           está en{" "}
           <IntLink href="/blog/cuanto-cuesta-automatizar-un-proceso">

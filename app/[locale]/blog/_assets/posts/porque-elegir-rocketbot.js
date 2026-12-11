@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta implementar Rocketbot?",
-    a: "En Robotipy, el desarrollo de un proyecto de automatización cuesta en promedio USD 6.000. A eso se suma una licencia de USD 2.500 solo si tu empresa todavía no tiene una propia.",
+    a: "En Robotipy, el desarrollo de un proyecto de automatización cuesta en promedio USD 6.000. A eso se suma una licencia de USD 2.640 solo si tu empresa todavía no tiene una propia.",
   },
 ];
 
