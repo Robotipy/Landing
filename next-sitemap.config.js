@@ -6,6 +6,9 @@ const siteUrl = process.env.SITE_URL || "https://www.robotipy.com";
 // sirve app/blog-sitemap.xml/route.js, que se regenera cada hora y respeta las
 // fechas de publicacion programadas. Aqui solo se enlaza desde el indice.
 const blogSitemapUrl = `${siteUrl}/blog-sitemap.xml`;
+// Las páginas de servicio programadas (libs/schedule.js) tampoco van aquí: las
+// lista app/pages-sitemap.xml/route.js cuando llega su fecha.
+const pagesSitemapUrl = `${siteUrl}/pages-sitemap.xml`;
 
 // Paginas que solo existen en espanol: el middleware redirige sus variantes
 // /en y /pt a /es, asi que no se declaran alternativas de idioma.
@@ -57,6 +60,11 @@ module.exports = {
     "/sitemap-*.xml",
     "/llms.txt",
     "/blog-sitemap.xml",
+    "/pages-sitemap.xml",
+    // Páginas programadas: las publica pages-sitemap.xml en su fecha.
+    "/*/desarrollo-software/chile",
+    "/*/desarrollo-software/argentina",
+    "/*/integracion-erp",
     "/api/*",
     // Propuestas de rediseño: noindex y fuera del sitemap.
     "/*/home-*",
@@ -71,7 +79,7 @@ module.exports = {
     "/*/blog/*",
   ],
   robotsTxtOptions: {
-    additionalSitemaps: [blogSitemapUrl],
+    additionalSitemaps: [blogSitemapUrl, pagesSitemapUrl],
   },
   transform: async (config, p) => {
     const localeMatch = p.match(/^\/([a-z]{2})(\/|$)/);

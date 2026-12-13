@@ -58,10 +58,18 @@ import { post as camarasConInteligenciaArtificial } from "./posts/camaras-con-in
 import { post as lecturaDePatentesChile } from "./posts/lectura-de-patentes-chile.js";
 import { post as contadorDePersonas } from "./posts/contador-de-personas.js";
 import { post as deteccionDeEppConIa } from "./posts/deteccion-de-epp-con-ia.js";
+import { post as softwareAMedidaOSaas } from "./posts/software-a-medida-o-saas.js";
+import { post as comoIntegrarTuErpPorApi } from "./posts/como-integrar-tu-erp-por-api.js";
+import { post as comoElegirUnaConsultoraDeSoftware } from "./posts/como-elegir-una-consultora-de-software.js";
+import { post as cuantoCuestaUnSoftwareAMedida } from "./posts/cuanto-cuesta-un-software-a-medida.js";
 import { post as rocketbotVsUipath } from "./posts/rocketbot-vs-uipath.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
+  cuantoCuestaUnSoftwareAMedida,
+  comoElegirUnaConsultoraDeSoftware,
+  comoIntegrarTuErpPorApi,
+  softwareAMedidaOSaas,
   rocketbotVsUipath,
   deteccionDeEppConIa,
   contadorDePersonas,
@@ -132,9 +140,8 @@ const allArticles = rawArticles.filter(Boolean);
 // se programan publicaciones sin redeploy.
 // BLOG_TODAY=YYYY-MM-DD permite previsualizar en local cómo se verá el blog en
 // otra fecha. En producción no se define.
-export const todayInChile = () =>
-  process.env.BLOG_TODAY ||
-  new Intl.DateTimeFormat("en-CA", { timeZone: "America/Santiago" }).format(new Date());
+import { todayInChile } from "@/libs/schedule";
+export { todayInChile };
 
 export const isPublished = (article, today = todayInChile()) =>
   !article.publishedAt || article.publishedAt <= today;

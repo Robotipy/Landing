@@ -13,6 +13,11 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import RelatedReading from "@/components/RelatedReading";
 import { getSEOTags } from "@/libs/seo";
 import config from "@/config";
+import { isPageLive } from "@/libs/schedule";
+
+// Revalida cada hora para que los enlaces a páginas programadas aparezcan el
+// día que se publican.
+export const revalidate = 3600;
 
 const softwareRelatedLinks = [
   {
@@ -26,6 +31,27 @@ const softwareRelatedLinks = [
     title: "Automatización RPA con Rocketbot",
     description:
       "Casos donde RPA acelera la automatización antes de invertir en desarrollo de software a medida.",
+  },
+];
+
+const scheduledSoftwareLinks = [
+  {
+    href: "/desarrollo-software/chile",
+    title: "Desarrollo de software a medida en Chile",
+    description:
+      "Sistemas web, portales, apps e integraciones con SAP y Defontana para empresas chilenas.",
+  },
+  {
+    href: "/desarrollo-software/argentina",
+    title: "Desarrollo de software a medida en Argentina",
+    description:
+      "Sistemas de gestión, Odoo adaptado e integraciones con ARCA y Finnegans.",
+  },
+  {
+    href: "/integracion-erp",
+    title: "Integración de ERP por API",
+    description:
+      "Conecta tu ERP con CRM, bancos, SII o ARCA, por API o con RPA cuando no hay API.",
   },
 ];
 
@@ -136,7 +162,10 @@ const DesarrolloSoftwarePage = async ({ params }) => {
         <SoftwareTechStack />
         <RelatedReading
           title="Recursos relacionados"
-          links={softwareRelatedLinks}
+          links={[
+            ...scheduledSoftwareLinks.filter((l) => isPageLive(l.href)),
+            ...softwareRelatedLinks,
+          ]}
         />
         <SoftwareCTA />
         <SoftwareFAQ />

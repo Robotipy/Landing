@@ -57,6 +57,16 @@ export default function middleware(request) {
     return NextResponse.redirect(url, 301);
   }
 
+  // Páginas de servicio nuevas que solo existen en español.
+  const esOnlyPages = pathname.match(
+    /^\/(?:en|pt)\/(desarrollo-software\/(?:chile|argentina)|integracion-erp)\/?$/
+  );
+  if (esOnlyPages) {
+    const url = request.nextUrl.clone();
+    url.pathname = `/es/${esOnlyPages[1]}`;
+    return NextResponse.redirect(url, 301);
+  }
+
   // El blog es de un solo idioma y vive en /blog (sin prefijo de locale).
   // 1) Redirigimos las variantes con prefijo (/es|/en|/pt/blog...) a /blog...
   const localizedBlog = pathname.match(/^\/(?:es|en|pt)\/blog(\/.*)?$/);
