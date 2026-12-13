@@ -7,7 +7,7 @@ const features = [
   {
     title: "Gestión Hídrica Inteligente (IoT)",
     description:
-      "Monitoree la humedad del suelo y controle el riego de forma remota y automatizada. Integramos sensores IoT con plataformas de gestión para optimizar cada gota de agua.",
+      "Monitorea la humedad del suelo y controle el riego de forma remota y automatizada. Integramos sensores IoT con plataformas de gestión para optimizar cada gota de agua.",
     type: "image",
     path: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
     alt: "Riego Inteligente",
@@ -20,7 +20,7 @@ const features = [
   {
     title: "Trazabilidad de Exportación",
     description:
-      "Asegure la calidad y el origen de sus productos desde el campo hasta el puerto. Nuestros sistemas automatizan la generación de cuadernos de campo y certificaciones digitales.",
+      "Asegura la calidad y el origen de tus productos desde el campo hasta el puerto. Nuestros sistemas automatizan la generación de cuadernos de campo y certificaciones digitales.",
     type: "image",
     path: "https://images.unsplash.com/photo-1615811361269-669f46be1d2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
     alt: "Trazabilidad Fruta",
@@ -33,7 +33,7 @@ const features = [
   {
     title: "Drones y Visión Computarizada",
     description:
-      "Detecte plagas y enfermedades antes de que se propaguen. Utilizamos análisis de imágenes aéreas con IA para identificar problemas en cultivos extensivos.",
+      "Detecta plagas y enfermedades antes de que se propaguen. Utilizamos análisis de imágenes aéreas con IA para identificar problemas en cultivos extensivos.",
     type: "image",
     path: "https://images.unsplash.com/photo-1508614589041-895b8c9d7b9d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
     alt: "Drones Agricultura",

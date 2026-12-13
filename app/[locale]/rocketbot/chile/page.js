@@ -89,9 +89,9 @@ export async function generateMetadata() {
     locale: "es",
     availableLocales: ["es"],
     ogLocale: "es_LA",
-    title: "Implementación de Rocketbot en Chile | Robotipy, Platinum Partner",
+    title: "Partner de Rocketbot en Chile: implementación RPA | Robotipy",
     description:
-      "Robotipy implementa Rocketbot en Chile: automatización de procesos en SAP, conciliaciones, minería y retail. Platinum Partner, fundador con 6 años desarrollando Rocketbot.",
+      "Robotipy es Platinum Partner de Rocketbot en Chile: implementamos automatizaciones en SAP, conciliaciones, minería y retail. Su fundador desarrolló Rocketbot durante 6 años.",
     canonicalUrlRelative: "/rocketbot/chile",
   });
 }
