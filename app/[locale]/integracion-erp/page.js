@@ -12,7 +12,7 @@ const siteOrigin = `https://www.${config.domainName.replace(/^www\./, "")}`;
 const faqs = [
   {
     q: "¿Qué ERP integran?",
-    a: "SAP, Defontana, Finnegans, Softland y Odoo, entre otros, con CRM como HubSpot, portales bancarios, el SII o ARCA y sistemas propios de tu empresa.",
+    a: "SAP, Defontana, Finnegans, Softland y Odoo, entre otros, con CRM como HubSpot, sistemas de bodega (WMS) y de transporte (TMS), portales bancarios y de couriers, el SII o ARCA y sistemas propios de tu empresa.",
   },
   {
     q: "¿Qué pasa si mi ERP no tiene API o no tengo acceso a ella?",
@@ -78,7 +78,7 @@ export async function generateMetadata() {
     ogLocale: "es_LA",
     title: "Integración de ERP por API: SAP, Defontana, Finnegans | Robotipy",
     description:
-      "Integramos tu ERP con CRM, bancos, SII o ARCA por API, y con RPA cuando no hay API. SAP, Defontana, Finnegans, Softland y Odoo. Discovery gratis.",
+      "Integramos tu ERP con CRM, WMS, TMS, bancos, SII o ARCA por API, y con RPA cuando no hay API. SAP, Defontana, Finnegans, Softland y Odoo. Discovery gratis.",
     canonicalUrlRelative: path,
   });
 }
@@ -127,6 +127,17 @@ export default function IntegracionErpPage() {
               <p>
                 <strong>ERP con el SII o ARCA</strong>: documentos tributarios que
                 se leen y se registran en el sistema contable.
+              </p>
+              <p>
+                <strong>ERP con WMS y TMS</strong>: pedidos, stock y despachos que
+                viajan entre el ERP, el sistema de bodega y el de transporte o los
+                portales de los couriers. En un caso de logística, un robot genera
+                las etiquetas de envío en los portales de los couriers a partir de
+                los pedidos; lo contamos en{" "}
+                <PageLink href="/blog/caso-exito-logistica">
+                  logística y retail: 3 robots, cero errores
+                </PageLink>
+                .
               </p>
               <p>
                 <strong>ERP con sistemas propios</strong>: portales, apps y bases
@@ -194,7 +205,7 @@ export default function IntegracionErpPage() {
         serviceType: "ERP Integration",
         area: ["Chile", "Argentina"],
         description:
-          "Integración de ERP (SAP, Defontana, Finnegans, Softland, Odoo) con CRM, bancos, SII, ARCA y sistemas propios, por API o con RPA.",
+          "Integración de ERP (SAP, Defontana, Finnegans, Softland, Odoo) con CRM, WMS, TMS, bancos, SII, ARCA y sistemas propios, por API o con RPA.",
         crumbs,
         faqs,
       })}

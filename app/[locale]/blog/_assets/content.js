@@ -63,12 +63,16 @@ import { post as comoIntegrarTuErpPorApi } from "./posts/como-integrar-tu-erp-po
 import { post as comoElegirUnaConsultoraDeSoftware } from "./posts/como-elegir-una-consultora-de-software.js";
 import { post as cuantoCuestaUnSoftwareAMedida } from "./posts/cuanto-cuesta-un-software-a-medida.js";
 import { post as rocketbotVsUipath } from "./posts/rocketbot-vs-uipath.js";
+import { post as automatizarProcesosConIaN8nRpaOAMedida } from "./posts/automatizar-procesos-con-ia-n8n-rpa-o-a-medida.js";
+import { post as comoAutomatizarFacturasArca } from "./posts/como-automatizar-facturas-arca.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
   cuantoCuestaUnSoftwareAMedida,
   comoElegirUnaConsultoraDeSoftware,
   comoIntegrarTuErpPorApi,
+  comoAutomatizarFacturasArca,
+  automatizarProcesosConIaN8nRpaOAMedida,
   softwareAMedidaOSaas,
   rocketbotVsUipath,
   deteccionDeEppConIa,
