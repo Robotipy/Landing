@@ -154,6 +154,42 @@ export const post = {
       </section>
 
       <section className="space-y-3">
+        <h2 className={styles.h2}>
+          Lector de patentes para portones, apps y cámaras Dahua o Hikvision
+        </h2>
+        <p className={styles.p}>
+          Son las tres dudas que más se repiten antes de comprar:
+        </p>
+        <ul className={styles.ul}>
+          <li className={styles.li}>
+            <strong className={styles.strong}>Para un portón o una barrera:</strong>{" "}
+            la lectura tiene que ocurrir en vivo y el sistema debe conectarse al
+            controlador del portón, que abre solo si la patente está en la
+            lista de autorizados. Define también qué pasa con las visitas y con
+            las patentes que no se leen bien, porque siempre habrá alguna sucia
+            o tapada.
+          </li>
+          <li className={styles.li}>
+            <strong className={styles.strong}>Apps de celular:</strong> leen una
+            patente desde una foto y sirven para una consulta puntual. No
+            reemplazan a una cámara fija que registra cada vehículo durante
+            todo el día.
+          </li>
+          <li className={styles.li}>
+            <strong className={styles.strong}>Cámaras Dahua o Hikvision:</strong>{" "}
+            ambos fabricantes tienen modelos con lectura de patentes
+            incorporada. Antes de comprar una, revisa que quede instalada en el
+            punto de paso y con los requisitos de la sección anterior. Si ya
+            tienes cámaras de esas marcas, en{" "}
+            <IntLink href="/blog/analitica-de-video-hikvision-dahua">
+              analítica de video en Hikvision y Dahua
+            </IntLink>{" "}
+            explicamos qué puedes sacar de ellas sin cambiarlas.
+          </li>
+        </ul>
+      </section>
+
+      <section className="space-y-3">
         <h2 className={styles.h2}>Lectura de patentes con YOAO</h2>
         <p className={styles.p}>
           YOAO lee patentes sobre video grabado. Sirve para medir estadías en

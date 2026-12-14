@@ -2,6 +2,7 @@ import Link from "next/link";
 import { categories, categorySlugs } from "../categories.js";
 import { authors, authorSlugs } from "../authors.js";
 import { styles } from "../styles";
+import PostLink from "../components/PostLink";
 import thumbnail from "@/public/blog/rocketbot-vs-uipath/header.jpeg";
 
 const linkCls = "text-accent underline-offset-2 hover:underline";
@@ -20,6 +21,10 @@ const faqs = [
   {
     q: "¿Rocketbot es más barato que UiPath?",
     a: "Para operar varios robots en producción, sí suele serlo, porque Rocketbot no cobra por robot. Su plan Entry cuesta USD 7.990 al año e incluye 5 automatizaciones en paralelo, 2 licencias de desarrollo, el orquestador y la IA: si cada robot tarda una hora, son hasta 120 ejecuciones al día. El plan Basic de UiPath, desde US$25 al mes, permite como máximo 2 robots y un número limitado de usuarios, y los planes Standard y Enterprise no tienen precio publicado. Para comparar en serio, pide a UiPath una cotización por la misma cantidad de robots en paralelo, con orquestador e IA incluidos.",
+  },
+  {
+    q: "¿Qué alternativas más baratas a UiPath hay en Latinoamérica?",
+    a: "Las más evaluadas son Rocketbot, que cobra por automatizaciones en paralelo y no por robot (plan Entry de USD 7.990 al año con 5 en paralelo); Microsoft Power Automate, con robots desatendidos a USD 150 por robot al mes en pago anual; y herramientas de código abierto como Robot Framework, con licencia gratis pero orquestación y soporte a tu cargo. Para procesos entre aplicaciones con API, n8n o Make pueden bastar sin RPA.",
   },
   {
     q: "¿Puedo migrar mis robots de UiPath a Rocketbot?",
@@ -87,7 +92,7 @@ export const post = {
   locale: "es",
   title: "Rocketbot vs UiPath: licencias, costos y cuál conviene en Chile y Argentina",
   description:
-    "Comparamos Rocketbot y UiPath en modelo de licencia, precio publicado, lenguaje, orquestación y soporte, con criterios para decidir cuál conviene a tu empresa.",
+    "Comparamos Rocketbot y UiPath en licencia, precio publicado, lenguaje, orquestación y soporte, y otras alternativas más baratas como Power Automate y el código abierto.",
   keywords: [
     "rocketbot vs uipath",
     "uipath vs rocketbot",
@@ -265,6 +270,54 @@ export const post = {
             cómo elegir un partner de RPA en LatAm
           </IntLink>
           .
+        </p>
+      </section>
+
+      <section className="space-y-3">
+        <h2 className={styles.h2}>
+          Otras alternativas a UiPath y Automation Anywhere
+        </h2>
+        <p className={styles.p}>
+          Si buscas algo más barato que UiPath o Automation Anywhere, Rocketbot
+          no es la única opción. Estas son las otras que más se evalúan en la
+          región:
+        </p>
+        <ul className={styles.ul}>
+          <li className={styles.li}>
+            <strong className={styles.strong}>Microsoft Power Automate:</strong>{" "}
+            el plan Premium cuesta USD 15 por usuario al mes e incluye robots de
+            escritorio en modo asistido; para robots desatendidos, el plan
+            Process cuesta USD 150 por robot al mes, ambos con pago anual
+            (según la{" "}
+            <ExtLink href="https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing">
+              página de precios de Microsoft
+            </ExtLink>
+            ). Calza si tu empresa ya trabaja en Microsoft 365 y tienes pocos
+            procesos. Como referencia, 5 robots desatendidos suman USD 9.000 al
+            año, y el plan Entry de Rocketbot, con 5 automatizaciones en
+            paralelo, cuesta USD 7.990.
+          </li>
+          <li className={styles.li}>
+            <strong className={styles.strong}>Robot Framework y otras herramientas de código abierto:</strong>{" "}
+            la licencia es gratis, pero el orquestador, el monitoreo y el
+            soporte los armas y los mantienes tú. Sirven si tienes un equipo de
+            desarrollo propio con tiempo para eso.
+          </li>
+          <li className={styles.li}>
+            <strong className={styles.strong}>n8n o Make:</strong> conectan
+            aplicaciones que tienen API, pero no operan pantallas como un robot
+            de RPA. Lo comparamos en{" "}
+            <PostLink slug="automatizar-procesos-con-ia-n8n-rpa-o-a-medida">
+              automatizar procesos con IA: n8n, RPA o desarrollo a medida
+            </PostLink>
+            .
+          </li>
+        </ul>
+        <p className={styles.p}>
+          La licencia es solo una parte del costo. Suma el desarrollo, la
+          puesta en producción y quién mantiene los robots cuando cambia una
+          pantalla, y compara las alternativas con la misma cantidad de
+          procesos.
         </p>
       </section>
 
