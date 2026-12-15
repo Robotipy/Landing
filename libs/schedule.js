@@ -7,7 +7,9 @@ export const todayInChile = () =>
 
 // Páginas de servicio que se publican solas en su fecha, sin redeploy. Antes
 // de esa fecha responden 404 y no salen en pages-sitemap.xml. Cada página
-// declara `export const revalidate = 3600` y llama a `assertPageLive`.
+// declara `export const revalidate = 3600`, llama a `setRequestLocale(locale)` y
+// responde `notFound()` si `isPageLive` es falso. Sin setRequestLocale la
+// revalidación falla (DYNAMIC_SERVER_USAGE) y el 404 queda en caché.
 // Si agregas una, súmala también a `exclude` en next-sitemap.config.js.
 export const scheduledPages = [
   { path: "/desarrollo-software/chile", publishedAt: "2026-12-15" },

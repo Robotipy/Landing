@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { setRequestLocale } from "next-intl/server";
 import SoftwareServicePage, { PageLink, buildServiceJsonLd } from "@/components/SoftwareServicePage";
 import { getSEOTags } from "@/libs/seo";
 import { isPageLive } from "@/libs/schedule";
@@ -90,7 +91,9 @@ export async function generateMetadata() {
   });
 }
 
-export default function DesarrolloSoftwareChilePage() {
+export default async function DesarrolloSoftwareChilePage({ params }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   if (!isPageLive(path)) notFound();
 
   return (
