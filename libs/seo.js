@@ -5,6 +5,12 @@ const siteOrigin =
   process.env.SITE_URL ||
   `https://www.${config.domainName.replace(/^www\./, "")}`;
 
+// Secciones que solo existen en español: middleware.js redirige sus variantes
+// /en y /pt a /es, así que no se declaran como alternativas de idioma. Mantener
+// igual a la lista de middleware.js.
+const ES_ONLY_PATHS =
+  /^\/(ai-info|automation|calculadora-vision-artificial|casos-exito|chatbot|evaluador-automatizacion|industries|portafolio|preguntas-frecuentes|privacy-policy|services|success-cases|tos)(\/|$)/;
+
 const buildAlternates = (
   locale,
   canonicalUrlRelative,
@@ -27,7 +33,9 @@ const buildAlternates = (
   const locales =
     Array.isArray(availableLocales) && availableLocales.length
       ? availableLocales.filter((l) => routing.locales.includes(l))
-      : routing.locales;
+      : ES_ONLY_PATHS.test(path)
+        ? ["es"]
+        : routing.locales;
   const xDefaultLocale = locales.includes(routing.defaultLocale)
     ? routing.defaultLocale
     : locales[0];

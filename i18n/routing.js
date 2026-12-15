@@ -6,6 +6,9 @@ export const routing = defineRouting({
   defaultLocale: "es",
   localePrefix: "always",
   localeDetection: true,
+  // El hreflang sale de las etiquetas HTML (libs/seo.js). La cabecera Link
+  // automática declaraba /en y /pt en páginas que solo existen en español.
+  alternateLinks: false,
   localeCookie: {
     name: "NEXT_LOCALE",
     maxAge: 60 * 60 * 24 * 365,
