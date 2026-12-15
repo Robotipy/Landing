@@ -65,6 +65,7 @@ module.exports = {
     "/*/desarrollo-software/chile",
     "/*/desarrollo-software/argentina",
     "/*/integracion-erp",
+    "/*/automatizacion-de-procesos",
     "/api/*",
     // Propuestas de rediseño: noindex y fuera del sitemap.
     "/*/home-*",

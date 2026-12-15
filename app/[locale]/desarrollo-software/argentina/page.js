@@ -67,9 +67,9 @@ export async function generateMetadata() {
     locale: "es",
     availableLocales: ["es"],
     ogLocale: "es_LA",
-    title: "Desarrollo de software a medida en Argentina | Robotipy",
+    title: "Consultora de software en Argentina: desarrollo a medida | Robotipy",
     description:
-      "Desarrollo de software a medida en Argentina: sistemas de gestión, Odoo adaptado, intranets e integraciones con ARCA y Finnegans. Discovery gratis.",
+      "Consultora de software a medida en Argentina: sistemas de gestión, Odoo adaptado, intranets e integraciones con ARCA y Finnegans. Discovery gratis.",
     canonicalUrlRelative: path,
   });
 }
@@ -93,8 +93,8 @@ export default async function DesarrolloSoftwareArgentinaPage({ params }) {
             construimos lo que falta.
           </p>
           <p>
-            Robotipy trabaja con equipos en Chile y Argentina y tiene más de 80
-            proyectos de software y automatización. Conocemos los sistemas que
+            Robotipy es una consultora de software y automatización con equipos en
+            Chile y Argentina y más de 80 proyectos. Conocemos los sistemas que
             usa tu empresa: Finnegans, ARCA, los portales de bancos argentinos y
             Odoo.
           </p>

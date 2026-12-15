@@ -59,7 +59,7 @@ export default function middleware(request) {
 
   // Páginas de servicio nuevas que solo existen en español.
   const esOnlyPages = pathname.match(
-    /^\/(?:en|pt)\/(desarrollo-software\/(?:chile|argentina)|integracion-erp)\/?$/
+    /^\/(?:en|pt)\/(desarrollo-software\/(?:chile|argentina)|integracion-erp|automatizacion-de-procesos)\/?$/
   );
   if (esOnlyPages) {
     const url = request.nextUrl.clone();

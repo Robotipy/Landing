@@ -1,13 +1,27 @@
 import { Suspense } from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Header from "@/components/Header";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
 import { getSEOTags } from "@/libs/seo";
+import { isPageLive } from "@/libs/schedule";
 import HeroRPA from "./components/HeroRPA";
 import WhatIsRpa from "./components/WhatIsRpa";
 import RelatedReading from "@/components/RelatedReading";
 import FaqSection from "@/components/FaqSection";
+
+// Revalida cada hora para que el enlace a la página programada de Chile
+// aparezca el día que se publica.
+export const revalidate = 3600;
+
+const scheduledRpaLinks = [
+  {
+    href: "/automatizacion-de-procesos",
+    title: "Automatización de procesos en Chile",
+    description:
+      "Qué procesos automatizamos, cuánto cuesta y casos de empresas chilenas.",
+  },
+];
 
 const rpaRelatedLinks = [
   {
@@ -43,6 +57,7 @@ export async function generateMetadata({ params }) {
 
 export default async function Rpa({ params }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   // Preguntas que Google ya muestra para la página (incluidas las de
   // asistentes de IA en inglés sobre orquestación y tamaño de empresa).
   const tFaq = await getTranslations({ locale, namespace: "rpa.faq" });
@@ -58,7 +73,10 @@ export default async function Rpa({ params }) {
         <FaqSection faqs={faqs} title={tFaq("title")} />
         <RelatedReading
           title="Aprende más sobre RPA"
-          links={rpaRelatedLinks}
+          links={[
+            ...scheduledRpaLinks.filter((l) => locale === "es" && isPageLive(l.href)),
+            ...rpaRelatedLinks,
+          ]}
         />
         <CTA />
       </main>

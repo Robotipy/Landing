@@ -1,19 +1,26 @@
 import { Suspense } from "react";
+import NextLink from "next/link";
 import { Link } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ButtonMain from "@/components/ButtonMain";
 
 // Plantilla de las páginas de servicio de software por intención y país
-// (desarrollo-software/chile, desarrollo-software/argentina, integracion-erp).
+// (desarrollo-software/chile, desarrollo-software/argentina, integracion-erp,
+// automatizacion-de-procesos).
 // Las FAQ y el JSON-LD salen del mismo array `faqs`.
 const linkCls = "text-accent hover:underline";
 
-export const PageLink = ({ href, children }) => (
-  <Link href={href} className={linkCls}>
-    {children}
-  </Link>
-);
+// El blog vive en /blog sin prefijo de idioma: con el Link de next-intl el
+// enlace saldría a /es/blog y pasaría por una redirección.
+export const PageLink = ({ href, children }) => {
+  const Component = href.startsWith("/blog") ? NextLink : Link;
+  return (
+    <Component href={href} className={linkCls}>
+      {children}
+    </Component>
+  );
+};
 
 const SoftwareServicePage = ({
   breadcrumb,
@@ -27,6 +34,7 @@ const SoftwareServicePage = ({
   ctaTitle,
   ctaText,
   jsonLd,
+  secondaryLink = { href: "/desarrollo-software", text: "Ver cómo trabajamos" },
 }) => (
   <>
     <Suspense>
@@ -63,10 +71,10 @@ const SoftwareServicePage = ({
         <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
           <ButtonMain link="/contact-us" text="Cotizar mi proyecto" type="primary" rounded noblank />
           <Link
-            href="/desarrollo-software"
+            href={secondaryLink.href}
             className="text-[15px] font-semibold text-accent underline-offset-4 hover:underline"
           >
-            Ver cómo trabajamos
+            {secondaryLink.text}
           </Link>
         </div>
       </section>
