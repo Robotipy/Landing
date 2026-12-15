@@ -106,6 +106,15 @@ export const post = {
 
       <section className="space-y-3">
         <p className={styles.p}>
+          ¿Quieres hacer lo mismo en tu empresa? En la guía explicamos{" "}
+          <a href="/blog/como-automatizar-la-conciliacion-bancaria" className="text-cyan-400 hover:underline font-semibold">cómo automatizar la conciliación bancaria</a>{" "}
+          y cómo{" "}
+          <a href="/blog/como-automatizar-la-conciliacion-bancaria#conciliacion-de-tarjetas" className="text-cyan-400 hover:underline font-semibold">integrar la conciliación de Getnet y otras tarjetas con el ERP</a>.
+        </p>
+      </section>
+
+      <section className="space-y-3">
+        <p className={styles.p}>
           Coordinar proyectos multi-entidad como este es más fácil con las herramientas correctas. Descubre <a href="/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> para gestionar tus proyectos de automatización.
         </p>
       </section>

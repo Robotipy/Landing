@@ -25,6 +25,10 @@ const faqs = [
     a: "Sí. Según su sitio oficial, a octubre de 2026 Interbanking conecta a empresas con 58 bancos argentinos, y sus planes incluyen consulta de extractos, movimientos y saldos consolidados, con acceso a APIs en los planes superiores. Con eso se obtienen los movimientos de varios bancos por un solo canal. Finnegans también documenta una integración que trae a diario los movimientos desde Interbanking a su módulo de conciliación bancaria.",
   },
   {
+    q: "¿Se puede integrar la conciliación de Getnet con el ERP en Argentina?",
+    a: "Sí. El Getnet Portal permite programar el reporte de transacciones en Excel o CSV y descargar el resumen de liquidaciones en Excel. Un robot toma los dos archivos, cruza cada venta con la factura o el ticket del ERP, cruza cada liquidación con el depósito en el banco y registra por separado el arancel, el IVA del arancel y la retención de Ingresos Brutos.",
+  },
+  {
     q: "¿Un robot de conciliación bancaria contabiliza en el ERP sin revisión humana?",
     a: "Solo registra lo que calza con reglas acordadas de antemano. Marca como conciliados los movimientos que tienen un calce único por monto, referencia, fecha, RUT o CUIT, y contabiliza partidas repetitivas, como comisiones e impuestos bancarios, según reglas que aprueba contabilidad. Los movimientos ambiguos o sin contraparte quedan como excepción para que los revise una persona, con el motivo anotado y un registro de cada acción del robot.",
   },
@@ -122,6 +126,36 @@ const canales = [
   },
 ];
 
+const ventas = [
+  {
+    medio: "Getnet (Argentina)",
+    reporte:
+      "Mis transacciones (venta por venta) y Resumen de liquidaciones, con bruto, costos, impuestos y neto.",
+    formato:
+      "Excel o PDF. El de transacciones se puede programar a diario, semanal o mensual en Excel o CSV.",
+    clave: "Código de autorización, fecha y monto bruto.",
+  },
+  {
+    medio: "Mercado Pago (Argentina)",
+    reporte:
+      "Reporte de liquidaciones, con monto bruto, comisión, impuestos y neto acreditado de cada operación.",
+    formato: "CSV o Excel, desde el panel o por API.",
+    clave: "ID de la operación y la referencia externa que envía tu sistema.",
+  },
+  {
+    medio: "Transbank (Chile)",
+    reporte: "Informes de ventas y de depósitos del portal de clientes.",
+    formato: "Excel, CSV o PDF.",
+    clave: "Fecha del abono, código de local y monto.",
+  },
+];
+
+const ExtLink = ({ href, children }) => (
+  <a href={href} className={linkCls} target="_blank" rel="noopener noreferrer">
+    {children}
+  </a>
+);
+
 const ui = {
   faqItem: "group rounded-xl border border-white/10 bg-white/5 mb-3 overflow-hidden",
   faqQ:
@@ -139,7 +173,7 @@ export const post = {
   locale: "es",
   title: "Cómo automatizar la conciliación bancaria en Chile y Argentina",
   description:
-    "Cómo funciona un robot que cruza las cartolas y extractos de bancos de Chile y Argentina con SAP, Defontana o Finnegans, y cómo maneja tokens y excepciones.",
+    "Cómo un robot cruza cartolas, extractos y liquidaciones de tarjetas (Getnet, Mercado Pago, Transbank) con SAP, Defontana o Finnegans, y deja solo las excepciones.",
   keywords: [
     "automatizar conciliación bancaria",
     "conciliación bancaria automática Chile",
@@ -147,6 +181,7 @@ export const post = {
     "robot de conciliación bancaria",
     "automatizar cartolas bancarias",
     "RPA conciliación bancaria ERP",
+    "conciliación de tarjetas Getnet ERP",
   ],
   categories: [
     categories.find((category) => category.slug === categorySlugs.fintech),
@@ -154,7 +189,7 @@ export const post = {
   ],
   author: authors.find((author) => author.slug === authorSlugs.DaniloToro),
   publishedAt: "2026-10-09",
-  updatedAt: "2026-10-09",
+  updatedAt: "2026-12-15",
   image: {
     src: thumbnail,
     urlRelative: "/blog/como-automatizar-la-conciliacion-bancaria/header.jpeg",
@@ -333,6 +368,85 @@ export const post = {
           banco, aunque cada vez que el banco rediseña la pantalla de ingreso el
           robot se detiene. Conviene usarlo para empezar y migrar a archivo o API
           cuando el banco lo permita.
+        </p>
+      </section>
+
+      <section className="space-y-3" id="conciliacion-de-tarjetas">
+        <h2 className={styles.h2}>
+          ¿Cómo se concilian las ventas con tarjeta y QR (Getnet, Mercado Pago,
+          Transbank) con el ERP?
+        </h2>
+        <p className={styles.p}>
+          Con un cruce de tres puntas: la venta en el ERP, la liquidación del
+          procesador de pagos y el depósito en el banco. El banco solo muestra un
+          abono neto que agrupa muchas ventas, así que calzar cartola contra
+          facturas no alcanza. El reporte de liquidaciones es el que explica cómo
+          se llega de las ventas brutas a ese abono.
+        </p>
+        <div className="overflow-x-auto">
+          <table className={ui.table}>
+            <thead>
+              <tr>
+                <th className={ui.th}>Medio de pago</th>
+                <th className={ui.th}>Qué reporte usar</th>
+                <th className={ui.th}>Formato</th>
+                <th className={ui.th}>Dato para calzar</th>
+              </tr>
+            </thead>
+            <tbody>
+              {ventas.map((v) => (
+                <tr key={v.medio}>
+                  <td className={`${ui.td} font-semibold text-white`}>
+                    {v.medio}
+                  </td>
+                  <td className={ui.td}>{v.reporte}</td>
+                  <td className={ui.td}>{v.formato}</td>
+                  <td className={ui.td}>{v.clave}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className={styles.p}>
+          Los formatos salen de la ayuda oficial de{" "}
+          <ExtLink href="https://www.getnet.net/ar/ayuda/getnet-portal/conciliaciones-de-ventas">
+            Getnet
+          </ExtLink>
+          ,{" "}
+          <ExtLink href="https://www.mercadopago.com.ar/developers/es/docs/reports/released-money/generate">
+            Mercado Pago
+          </ExtLink>{" "}
+          y{" "}
+          <ExtLink href="https://ayuda.transbank.cl/revisar-depositos-transbank">
+            Transbank
+          </ExtLink>
+          , consultada en diciembre de 2026.
+        </p>
+        <p className={styles.p}>
+          El robot hace dos calces. Primero empareja cada venta del ERP con su
+          transacción, y deja como excepción las ventas sin cobro y los cobros sin
+          factura. Después suma las transacciones de cada liquidación, resta
+          costos e impuestos y compara el resultado con el depósito del banco. Si
+          el neto cuadra, registra la comisión y los impuestos en sus cuentas y
+          cierra las facturas.
+        </p>
+        <p className={styles.p}>
+          En Argentina conviene revisar las reglas de impuestos. La{" "}
+          <ExtLink href="https://biblioteca.afip.gob.ar/dcp/REAG01005554_2024_08_20">
+            Resolución General 5554/2024
+          </ExtLink>{" "}
+          eliminó las retenciones de IVA y Ganancias sobre cobros electrónicos
+          desde el 1 de septiembre de 2024, mientras que Ingresos Brutos sigue
+          apareciendo en las liquidaciones. Una planilla anterior a esa fecha
+          puede estar buscando descuentos que ya no existen. Ojo también con los
+          pagos QR con dinero en cuenta, porque Getnet los muestra en una sección
+          distinta a la de tarjetas y es fácil dejarlos fuera.
+        </p>
+        <p className={styles.p}>
+          Si vendes por un solo medio y en pocas sucursales, prueba antes con el
+          conector de tu ERP o con un conciliador de tarjetas estándar. El robot
+          tiene sentido cuando hay varios procesadores, muchas sucursales o un ERP
+          sin conector.
         </p>
       </section>
 
