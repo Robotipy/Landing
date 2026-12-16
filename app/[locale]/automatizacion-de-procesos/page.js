@@ -12,6 +12,10 @@ const siteOrigin = `https://www.${config.domainName.replace(/^www\./, "")}`;
 
 const faqs = [
   {
+    q: "¿En qué se diferencian de una agencia de automatización con IA?",
+    a: "Muchas agencias arman flujos de ventas y WhatsApp con herramientas como n8n o Make. Nosotros automatizamos procesos internos de finanzas, compras y operaciones que pasan por un ERP, un banco o un sistema antiguo, y usamos IA donde hay que leer documentos o interpretar texto. Si lo tuyo se resuelve con un flujo simple, te lo decimos.",
+  },
+  {
     q: "¿Cuánto cuesta automatizar un proceso?",
     a: "El desarrollo de un proyecto RPA en Robotipy cuesta en promedio USD 6.000 (2026) e incluye un mes de trabajo y la marcha blanca. La licencia de Rocketbot, de USD 2.640, solo se cobra si tu empresa no tiene una, y el soporte mensual es opcional desde USD 300.",
   },
@@ -73,9 +77,9 @@ export async function generateMetadata() {
     locale: "es",
     availableLocales: ["es"],
     ogLocale: "es_LA",
-    title: "Empresa de automatización de procesos en Chile | Robotipy",
+    title: "Automatización de procesos con IA y RPA en Chile | Robotipy",
     description:
-      "Automatizamos procesos de finanzas, compras y operaciones en Chile con RPA e IA, sobre SAP, Defontana y bancos. Proyectos de USD 6.000 en promedio, en torno a un mes.",
+      "Empresa de automatización con IA y RPA en Chile para finanzas, compras y operaciones, sobre SAP, Defontana y bancos. USD 6.000 en promedio, en torno a un mes.",
     canonicalUrlRelative: path,
   });
 }
