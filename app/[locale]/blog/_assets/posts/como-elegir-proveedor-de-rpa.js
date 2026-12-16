@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "¿Un proveedor de RPA que accede a datos personales debe cumplir la Ley 21.719 en Chile?",
-    a: "Sí. Cuando un proveedor trata datos personales por cuenta de tu empresa, la Ley 21.719 exige un contrato que fije el objeto del encargo, su duración, la finalidad, el tipo de datos y las obligaciones de cada parte. La ley comienza a regir el 1 de diciembre de 2026. A octubre de 2026, el Senado tramita un proyecto para postergarla un año.",
+    a: "Sí. Cuando un proveedor trata datos personales por cuenta de tu empresa, la Ley 21.719 exigirá un contrato que fije el objeto del encargo, su duración, la finalidad, el tipo de datos y las obligaciones de cada parte. La ley comienza a regir el 15 de octubre de 2027, porque la Ley 21.855 postergó la fecha original del 1 de diciembre de 2026. Conviene firmarlo desde ya, porque los proyectos que partan hoy seguirán activos en esa fecha.",
   },
   {
     q: "¿Cuánto cuesta un proyecto de RPA con Robotipy?",
@@ -137,7 +137,7 @@ export const post = {
   ],
   author: authors.find((author) => author.slug === authorSlugs.DaniloToro),
   publishedAt: "2026-10-09",
-  updatedAt: "2026-10-09",
+  updatedAt: "2026-12-16",
   image: {
     src: thumbnail,
     urlRelative: "/blog/como-elegir-proveedor-de-rpa/header.jpeg",
@@ -342,15 +342,22 @@ export const post = {
         </p>
         <p className={styles.p}>
           Si el proveedor tendrá acceso a datos personales de clientes,
-          trabajadores o proveedores, aplica la Ley 21.719, que comienza a regir
-          el 1 de diciembre de 2026. Quien trata datos por cuenta de tu empresa
-          debe firmar contigo un contrato que fije el objeto del encargo, su
+          trabajadores o proveedores, prepárate para la Ley 21.719, que comienza a
+          regir el 15 de octubre de 2027. Quien trate datos por cuenta de tu
+          empresa deberá firmar contigo un contrato que fije el objeto del encargo, su
           duración, la finalidad, el tipo de datos y las obligaciones de cada
-          parte. Además, el tercero no puede delegar el
-          encargo sin tu autorización escrita. A octubre de 2026, el Senado
-          tramita un proyecto del Ejecutivo (boletín 18.623-07) que propone
-          mover la vigencia al 1 de diciembre de 2027. Mientras ese cambio no se
-          publique, rige la fecha de 2026.
+          parte. Además, el tercero no podrá delegar el
+          encargo sin tu autorización escrita. La fecha original era el 1 de
+          diciembre de 2026 y la cambió la{" "}
+          <a
+            href="https://www.bcn.cl/leychile/navegar?idNorma=1230520"
+            className="text-accent underline-offset-2 hover:underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ley 21.855
+          </a>
+          , publicada el 23 de noviembre de 2026.
         </p>
       </section>
 

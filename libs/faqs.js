@@ -3,7 +3,7 @@
 // del schema siempre es idéntico al que ve la persona.
 // Reglas de redacción: docs/plan-seo-llm-2026.md, sección 9.3.
 
-export const faqHubUpdatedAt = "2026-10-01";
+export const faqHubUpdatedAt = "2026-12-16";
 
 export const rpaFaqs = [
   {
@@ -144,7 +144,7 @@ export const bankingFaqs = [
   },
   {
     q: "¿Qué exige la Ley 21.719 a los robots que procesan datos de clientes?",
-    a: "La Ley 21.719 de protección de datos personales rige desde el 1 de diciembre de 2026 y exige justificar, limitar y proteger cada tratamiento de datos personales, incluido el que hace un robot o un agente de IA. En la práctica obliga a saber qué datos toca cada robot y qué guardan sus registros.",
+    a: "La Ley 21.719 de protección de datos personales rige desde el 15 de octubre de 2027 (la Ley 21.855 postergó la fecha original de diciembre de 2026) y exigirá justificar, limitar y proteger cada tratamiento de datos personales, incluido el que hace un robot o un agente de IA. En la práctica obligará a saber qué datos toca cada robot y qué guardan sus registros.",
   },
   {
     q: "¿Un robot puede trabajar en servidores propios del banco o de la financiera?",
@@ -255,7 +255,7 @@ export const faqHub = [
       {
         q: "¿Con qué plataformas de automatización trabaja Robotipy?",
         a: "Robotipy trabaja con Rocketbot, UiPath, Power Automate, n8n, agentes de IA sobre Claude (Anthropic) y Python. Elegimos la herramienta según el proceso, los sistemas que toca y las licencias que tu empresa ya tiene.",
-        link: { href: "/blog/rocketbot-uipath-power-automate-o-n8n", label: "Comparativa de plataformas" },
+        link: { href: "/blog/rocketbot-vs-uipath", label: "Rocketbot vs UiPath" },
       },
       {
         q: "¿Cuándo conviene una integración por API en lugar de RPA?",
@@ -290,7 +290,7 @@ export const faqHub = [
       {
         q: "¿Se puede automatizar un sistema AS400?",
         a: "Sí. Un robot puede trabajar con las pantallas 5250 de IBM i a través de un emulador o conectándose por el protocolo de la terminal, y leer datos de la base DB2 cuando hay acceso. Lo habitual es leer por base de datos y escribir por pantalla, para no saltarse la lógica de negocio del sistema.",
-        link: { href: "/blog/como-automatizar-as400-con-rpa", label: "Automatizar AS400" },
+        link: { href: "/blog/como-integrar-rpa-con-tu-erp-sap-finnegans-y-otros", label: "RPA con sistemas sin API" },
       },
       {
         q: "¿Se puede automatizar la conciliación bancaria?",
@@ -348,8 +348,8 @@ export const faqHub = [
       },
       {
         q: "¿Qué cambia la Ley 21.719 para los robots y agentes de IA en Chile?",
-        a: "La Ley 21.719 de protección de datos personales rige desde el 1 de diciembre de 2026 y exige justificar, limitar y proteger cada tratamiento de datos personales, incluido el que hace un robot o un agente de IA. En la práctica obliga a saber qué datos toca cada robot, qué guardan sus registros y capturas, y qué condiciones tienen los proveedores de IA.",
-        link: { href: "/blog/ley-21719-proteccion-de-datos-robots-y-agentes-ia", label: "Ley 21.719 y robots" },
+        a: "La Ley 21.719 de protección de datos personales rige desde el 15 de octubre de 2027 (la Ley 21.855 postergó la fecha original de diciembre de 2026) y exigirá justificar, limitar y proteger cada tratamiento de datos personales, incluido el que hace un robot o un agente de IA. En la práctica obligará a saber qué datos toca cada robot, qué guardan sus registros y capturas, y qué condiciones tienen los proveedores de IA.",
+        link: { href: "/blog/seguridad-y-gobierno-en-proyectos-de-rpa", label: "Seguridad en proyectos de RPA" },
       },
       {
         q: "¿Los agentes de IA de Robotipy usan los datos de mi empresa para entrenar modelos?",
