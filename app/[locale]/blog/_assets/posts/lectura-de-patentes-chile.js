@@ -12,7 +12,38 @@ const IntLink = ({ href, children }) => (
   </Link>
 );
 
+const ExtLink = ({ href, children }) => (
+  <a href={href} className={linkCls} target="_blank" rel="noopener noreferrer">
+    {children}
+  </a>
+);
+
+const precios = [
+  {
+    modelo: "Hikvision iDS-2CD7A46G0/P-IZHSY",
+    precio: "$759.983",
+    tienda: "Dipel",
+    url: "https://www.dipel.cl/product/camara-lectora-de-patentes-lpr-ids-2cd7a46g0-p-izhsy-hikvision",
+  },
+  {
+    modelo: "ZKTeco BL-852Q38A-LP",
+    precio: "$937.125",
+    tienda: "Megacenter",
+    url: "https://www.megacenter.cl/camara-lpr-2mp-20km-bl-852q38a-lp-teco-zk",
+  },
+  {
+    modelo: "ZKTeco LPRS1000 para exterior",
+    precio: "$3.233.046",
+    tienda: "Megacenter",
+    url: "https://www.megacenter.cl/camara-lectora-de-patente-exterior-zkteco",
+  },
+];
+
 const faqs = [
+  {
+    q: "¿Cuánto cuesta una cámara lectora de patentes en Chile?",
+    a: "Entre unos $760.000 y $3.250.000 en las tiendas especializadas que revisamos el 16 de diciembre de 2026; en marketplaces hay modelos más baratos. A eso se suman la instalación, la barrera o el portón y el software que guarda y cruza los registros.",
+  },
   {
     q: "¿Sirve cualquier cámara para leer patentes?",
     a: "No. La lectura necesita que la patente se vea nítida, con suficiente tamaño en la imagen y sin desenfoque por movimiento. Las cámaras de seguridad generales suelen tener un ángulo demasiado abierto para eso. Para un acceso conviene una cámara dedicada o, al menos, una ubicada cerca del punto de paso y apuntando a la altura de la patente.",
@@ -31,6 +62,9 @@ const ui = {
   faqItem: "group rounded-xl border border-white/10 bg-white/5 mb-3 overflow-hidden",
   faqQ:
     "cursor-pointer list-none flex justify-between items-center px-5 py-4 text-white font-bold text-base [&::-webkit-details-marker]:hidden",
+  table: "w-full border-collapse text-[15px] text-white/85",
+  th: "border-b border-white/20 px-3 py-2 text-left font-bold text-white",
+  td: "border-b border-white/10 px-3 py-2 align-top",
   faqA: "px-5 pb-5 text-white/80 text-[15px] leading-relaxed",
 };
 
@@ -39,9 +73,9 @@ const slug = "lectura-de-patentes-chile";
 export const post = {
   slug,
   locale: "es",
-  title: "Lector de patentes en Chile: cómo funciona, qué cámara usar y Ley 21.719",
+  title: "Lector de patentes en Chile: precios, cámaras y cómo elegir",
   description:
-    "Cómo funciona un lector de patentes, qué cámara lectora necesitas, para qué lo usan empresas, condominios y municipios en Chile, y qué exige la Ley 21.719 de datos personales.",
+    "Cuánto cuesta un lector de patentes en Chile, con precios de cámaras Hikvision y ZKTeco, qué necesita un portón o un estacionamiento y qué exige la ley de datos.",
   keywords: [
     "lector de patentes chile",
     "cámaras lectoras de patentes",
@@ -56,6 +90,7 @@ export const post = {
   ],
   author: authors.find((author) => author.slug === authorSlugs.DaniloToro),
   publishedAt: "2026-11-24",
+  updatedAt: "2026-12-16",
   image: {
     src: thumbnail,
     urlRelative: "/blog/lectura-de-patentes-chile/header.jpeg",
@@ -82,8 +117,8 @@ export const post = {
           fiscalizan o controlan accesos.
         </p>
         <p className={styles.p}>
-          Aquí explicamos cómo funciona, qué cámara hace falta y qué cuidar con
-          la Ley 21.719 de protección de datos personales.
+          Aquí explicamos cómo funciona, cuánto cuesta, qué cámara hace falta y
+          qué cuidar con la Ley 21.719 de protección de datos personales.
         </p>
       </section>
 
@@ -122,6 +157,58 @@ export const post = {
       </section>
 
       <section className="space-y-3">
+        <h2 className={styles.h2}>Cuánto cuesta un lector de patentes en Chile</h2>
+        <p className={styles.p}>
+          Solo la cámara cuesta entre unos $760.000 y $3.250.000 en tiendas
+          especializadas. En marketplaces hay modelos más baratos. Estos son
+          precios publicados que revisamos el 16 de diciembre de 2026; confirma
+          el IVA y el stock antes de comprar:
+        </p>
+        <div className="overflow-x-auto">
+          <table className={ui.table}>
+            <thead>
+              <tr>
+                <th className={ui.th}>Cámara</th>
+                <th className={ui.th}>Precio</th>
+                <th className={ui.th}>Tienda</th>
+              </tr>
+            </thead>
+            <tbody>
+              {precios.map((p) => (
+                <tr key={p.modelo}>
+                  <td className={ui.td}>{p.modelo}</td>
+                  <td className={ui.td}>{p.precio}</td>
+                  <td className={ui.td}>
+                    <ExtLink href={p.url}>{p.tienda}</ExtLink>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className={styles.p}>
+          Para un portón hay que sumar el resto. Un instalador chileno estima{" "}
+          <ExtLink href="https://branner.cl/lpr-condominio-lectura-patentes-porton/">
+            entre $1.500.000 y $3.500.000 por portón típico
+          </ExtLink>
+          , según la marca, las cámaras de entrada y salida y la integración.
+          Al comparar cotizaciones, pide por separado estos ítems:
+        </p>
+        <ul className={styles.ul}>
+          <li className={styles.li}>Cámara, soporte, cableado e iluminación nocturna.</li>
+          <li className={styles.li}>Conexión con el controlador del portón o la barrera.</li>
+          <li className={styles.li}>Software: lista de autorizados, historial y reportes, con su costo mensual si lo tiene.</li>
+          <li className={styles.li}>Conexión con tus sistemas, como el de bodega, despacho o cobro de estacionamiento.</li>
+          <li className={styles.li}>Una prueba de lectura en tu acceso, de día y de noche, antes de pagar el total.</li>
+        </ul>
+        <p className={styles.p}>
+          Si solo necesitas medir estadías o revisar los accesos de algunos
+          días, quizás no tengas que comprar nada: se puede hacer sobre el video
+          que ya grabas, siempre que la patente se vea bien.
+        </p>
+      </section>
+
+      <section className="space-y-3">
         <h2 className={styles.h2}>Para qué se usa</h2>
         <ul className={styles.ul}>
           <li className={styles.li}><strong className={styles.strong}>Estacionamientos:</strong> medir cuánto dura cada estadía y cuántas veces rota cada cupo.</li>
@@ -134,10 +221,15 @@ export const post = {
       <section className="space-y-3">
         <h2 className={styles.h2}>Qué exige la Ley 21.719</h2>
         <p className={styles.p}>
-          La Ley 21.719 moderniza la protección de datos personales en Chile y
-          su entrada en vigencia está fijada para el 1 de diciembre de 2026
-          (hay un proyecto en trámite para postergarla un año). Una patente
-          puede ser un dato personal cuando permite identificar a la persona
+          La Ley 21.719 moderniza la protección de datos personales en Chile.
+          Iba a regir desde el 1 de diciembre de 2026, pero la{" "}
+          <ExtLink href="https://www.bcn.cl/leychile/navegar?idNorma=1230520">
+            Ley 21.855
+          </ExtLink>
+          , publicada el 23 de noviembre de 2026, movió la fecha al 15 de
+          octubre de 2027. Hasta entonces sigue vigente la Ley 19.628, y un
+          sistema que instales hoy va a seguir funcionando cuando llegue la
+          nueva. Una patente puede ser un dato personal cuando permite identificar a la persona
           dueña del vehículo, así que un sistema de lectura debería cumplir lo
           básico:
         </p>
