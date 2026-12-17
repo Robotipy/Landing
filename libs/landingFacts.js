@@ -93,7 +93,7 @@ export const prices = {
   licenseNote: "Solo si tu empresa no tiene licencia de Rocketbot.",
   support: "Desde USD 300 al mes",
   supportNote: "Opcional. Monitoreo de ejecuciones y ajustes cuando cambia un sistema.",
-  customSoftware: "USD 5.500 a 11.000",
+  customSoftware: "Desde USD 10.000",
   customSoftwareNote: "Aplicaciones a medida, según alcance.",
   timeline: "Un mes de desarrollo más la marcha blanca",
 };

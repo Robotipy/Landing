@@ -253,7 +253,8 @@ export const post = {
           <li className={styles.li}>Valida el primer punto con un conteo manual corto. Si la diferencia es aceptable, el método queda listo para el resto.</li>
         </ol>
         <p className={styles.p}>
-          El análisis cuesta USD 7 por hora de video. Para comparar con lo que
+          El análisis cuesta USD 7 por hora de video, o USD 14 si lo grabaste con
+          un dron a gran altura. Para comparar con lo que
           te cuesta hoy el conteo manual, usa la{" "}
           <IntLink href="/es/calculadora-aforo-vehicular">calculadora de costo de aforo vehicular</IntLink>.
           Si trabajas con un municipio, en{" "}

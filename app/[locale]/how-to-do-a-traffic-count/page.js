@@ -272,7 +272,7 @@ export default function HowToDoATrafficCountPage() {
             </li>
           </ol>
           <p className={`${p} mt-4`}>
-            Analysis costs USD 7 per hour of video. To compare that with what a manual count costs
+            Analysis costs USD 7 per hour of video (USD 14 for high-altitude drone footage). To compare that with what a manual count costs
             you, try the{" "}
             <Link href="/traffic-count-cost-calculator" className={linkCls}>
               traffic count cost calculator

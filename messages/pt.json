@@ -405,7 +405,7 @@
       "201-500": "201-500 funcionários",
       "500+": "+500 funcionários"
     },
-    "investmentDescription": "Nossos projetos de desenvolvimento de software têm uma faixa de investimento entre <strong>USD $5.500 e $11.000</strong>.",
+    "investmentDescription": "Nossos projetos de desenvolvimento de software começam em <strong>USD 10.000</strong>, conforme o escopo.",
     "investmentOptions": {
       "placeholder": "Sua empresa pode investir esse valor (à vista ou parcelado)? *",
       "yes": "Sim, podemos investir (à vista ou parcelado)",

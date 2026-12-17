@@ -52,8 +52,8 @@ export async function POST(req) {
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <h2 style="color: #039695;">Nuevo Lead Recibido</h2>
-          ${body.canInvest === 'no' ? '<p style="background-color: #fef3c7; color: #92400e; padding: 10px; border-radius: 4px;"><strong>⚠️ Este lead indicó que NO puede invertir en el rango de $5,500 - $11,000 USD</strong></p>' : ''}
-          ${body.canInvest === 'yes' ? '<p style="background-color: #d1fae5; color: #065f46; padding: 10px; border-radius: 4px;"><strong>✅ Este lead indicó que SÍ puede invertir en el rango de $5,500 - $11,000 USD</strong></p>' : ''}
+          ${body.canInvest === 'no' ? '<p style="background-color: #fef3c7; color: #92400e; padding: 10px; border-radius: 4px;"><strong>⚠️ Este lead indicó que NO puede invertir desde USD 10.000</strong></p>' : ''}
+          ${body.canInvest === 'yes' ? '<p style="background-color: #d1fae5; color: #065f46; padding: 10px; border-radius: 4px;"><strong>✅ Este lead indicó que SÍ puede invertir desde USD 10.000</strong></p>' : ''}
           <div style="background-color: #f5f5f5; padding: 20px; border-radius: 8px;">
             <p style="background-color: #e0f2f1; color: #00695c; padding: 8px 10px; border-radius: 4px;"><strong>Servicio de interés:</strong> ${escapeHtml(body.interest) || 'No especificado'}</p>
             <p><strong>Nombre:</strong> ${escapeHtml(body.name)}</p>
@@ -64,7 +64,7 @@ export async function POST(req) {
             <p><strong>Tamaño de Empresa:</strong> ${escapeHtml(body.companySize) || 'No proporcionado'}</p>
             <p><strong>Sitio Web:</strong> ${escapeHtml(body.website) || 'No proporcionado'}</p>
             <p><strong>Información Adicional:</strong> ${escapeHtml(body.additionalInfo) || 'No proporcionado'}</p>
-            ${canInvestText ? `<p><strong>Capacidad de Inversión ($5,500 - $11,000 USD):</strong> ${canInvestText}</p>` : ''}
+            ${canInvestText ? `<p><strong>Capacidad de Inversión (desde USD 10.000):</strong> ${canInvestText}</p>` : ''}
             <p><strong>Origen:</strong> ${escapeHtml(origenText)}</p>
             ${primerToque ? `<p><strong>Primer contacto:</strong> ${escapeHtml(primerToque)}</p>` : ''}
             <p><strong>Fecha:</strong> ${new Date().toLocaleString('es-CL', { timeZone: 'America/Santiago' })}</p>

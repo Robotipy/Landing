@@ -405,7 +405,7 @@
       "201-500": "201-500 empleados",
       "500+": "+500 empleados"
     },
-    "investmentDescription": "Nuestros proyectos de desarrollo de software tienen un rango de inversión entre <strong>USD $5,500 y $11,000</strong>.",
+    "investmentDescription": "Nuestros proyectos de desarrollo de software parten en <strong>USD 10.000</strong>, según el alcance.",
     "investmentOptions": {
       "placeholder": "¿Tu empresa puede invertir en este monto (total o en cuotas)? *",
       "yes": "Sí, podemos invertir (total o en cuotas)",

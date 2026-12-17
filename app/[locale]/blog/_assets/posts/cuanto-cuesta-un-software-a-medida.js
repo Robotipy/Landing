@@ -17,7 +17,7 @@ const Lead = ({ children }) => (
 const faqs = [
   {
     q: "¿Cuánto cuesta un software a medida en Robotipy?",
-    a: "Los proyectos de software a medida parten en USD 15.000 y pueden llegar a cerca de USD 100.000, según el alcance. El número exacto sale del descubrimiento, que es gratuito y termina con un presupuesto detallado y un plan de sprints.",
+    a: "Los proyectos de software a medida parten en USD 10.000 y pueden llegar a cerca de USD 100.000, según el alcance. El número exacto sale del descubrimiento, que es gratuito y termina con un presupuesto detallado y un plan de sprints.",
   },
   {
     q: "¿Cuánto demora desarrollar un software a medida?",
@@ -167,7 +167,7 @@ export const post = {
         <p className={styles.p}>
           En Robotipy, los proyectos de software a medida{" "}
           <strong className={styles.strong}>
-            parten en USD 15.000 y pueden llegar a cerca de USD 100.000
+            parten en USD 10.000 y pueden llegar a cerca de USD 100.000
           </strong>
           , según el alcance. Hemos hecho más de 80 proyectos de software y
           automatización en Chile y Argentina, y ese es el rango en el que caen

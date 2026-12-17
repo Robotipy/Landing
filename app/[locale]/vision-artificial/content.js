@@ -246,7 +246,7 @@ const es = {
   },
   yoao: {
     title: "¿Necesitas un estudio o una medición puntual?",
-    text: "Para aforos, filas, estacionamientos o auditorías de seguridad no hace falta un desarrollo a medida. Subes el video a YOAO, marcas las zonas en la imagen y recibes conteos, tiempos y eventos listos para tu informe. Pagas USD 7 por hora de video analizada.",
+    text: "Para aforos, filas, estacionamientos o auditorías de seguridad no hace falta un desarrollo a medida. Subes el video a YOAO, marcas las zonas en la imagen y recibes conteos, tiempos y eventos listos para tu informe. Pagas USD 7 por hora de video analizada, o USD 14 si es de dron a gran altura.",
     buttons: [
       { text: "Conocer YOAO", href: "/analysis" },
       { text: "Calcula el costo de un aforo", href: "/calculadora-aforo-vehicular" },
@@ -273,7 +273,7 @@ const es = {
     },
     {
       q: "¿Cuánto cuesta un proyecto de visión artificial?",
-      a: "Si el caso se resuelve con YOAO, pagas USD 7 por hora de video analizada, sin costo fijo. Un proyecto a medida con 1 a 4 cámaras parte en torno a USD 10.000 y puede superar los USD 40.000 en control de calidad de alta exigencia. Puedes estimar tu caso en la calculadora de costo de visión artificial.",
+      a: "Si el caso se resuelve con YOAO, pagas USD 7 por hora de video analizada (USD 14 si es de dron a gran altura), sin costo fijo. Un proyecto a medida con 1 a 4 cámaras parte en torno a USD 10.000 y puede superar los USD 40.000 en control de calidad de alta exigencia. Puedes estimar tu caso en la calculadora de costo de visión artificial.",
     },
     {
       q: "¿Cuánto demora implementar visión artificial?",
@@ -528,7 +528,7 @@ const en = {
   },
   yoao: {
     title: "Need a one-off study or measurement?",
-    text: "For traffic counts, queues, parking or safety audits you don't need custom development. Upload the video to YOAO, draw the zones on the image and get counts, times and events ready for your report. You pay USD 7 per hour of video analyzed.",
+    text: "For traffic counts, queues, parking or safety audits you don't need custom development. Upload the video to YOAO, draw the zones on the image and get counts, times and events ready for your report. You pay USD 7 per hour of video analyzed, or USD 14 for high-altitude drone footage.",
     buttons: [
       { text: "Learn about YOAO", href: "/analysis" },
       { text: "Calculate a traffic count's cost", href: "/traffic-count-cost-calculator" },
@@ -555,7 +555,7 @@ const en = {
     },
     {
       q: "How much does a computer vision project cost?",
-      a: "If YOAO covers the case, you pay USD 7 per hour of video analyzed, with no fixed fee. A custom project with 1 to 4 cameras starts at around USD 10,000 and can exceed USD 40,000 for demanding quality control.",
+      a: "If YOAO covers the case, you pay USD 7 per hour of video analyzed (USD 14 for high-altitude drone footage), with no fixed fee. A custom project with 1 to 4 cameras starts at around USD 10,000 and can exceed USD 40,000 for demanding quality control.",
     },
     {
       q: "How long does it take to implement computer vision?",

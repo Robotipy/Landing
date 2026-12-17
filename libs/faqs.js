@@ -229,7 +229,7 @@ export const faqHub = [
       },
       {
         q: "¿Cuánto cuesta un desarrollo de software a medida con Robotipy?",
-        a: "Los proyectos de desarrollo de software a medida de Robotipy tienen un rango de inversión de USD 5.500 a 11.000, según el alcance. Conviene cuando el proceso necesita una aplicación propia en vez de un robot que opere sistemas existentes.",
+        a: "Los proyectos de desarrollo de software a medida de Robotipy parten en USD 10.000 y pueden llegar a cerca de USD 100.000, según el alcance. Conviene cuando el proceso necesita una aplicación propia en vez de un robot que opere sistemas existentes.",
         link: { href: "/es/desarrollo-software", label: "Desarrollo a medida" },
       },
       {

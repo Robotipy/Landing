@@ -267,7 +267,8 @@ export const post = {
           <strong className={styles.strong}>USD 7 por hora de video</strong>,
           sin costo fijo. Un programa de 10 a 15 intersecciones al mes, con unas
           6 horas de video cada una, suma entre 60 y 90 horas, es decir, entre
-          USD 420 y USD 630 al mes.
+          USD 420 y USD 630 al mes. El video de dron a gran altura cuesta USD 14
+          por hora.
         </p>
         <p className={styles.p}>
           La comparación que importa es contra el conteo manual: varias personas
