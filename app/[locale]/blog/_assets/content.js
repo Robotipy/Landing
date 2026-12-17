@@ -65,11 +65,13 @@ import { post as cuantoCuestaUnSoftwareAMedida } from "./posts/cuanto-cuesta-un-
 import { post as rocketbotVsUipath } from "./posts/rocketbot-vs-uipath.js";
 import { post as automatizarProcesosConIaN8nRpaOAMedida } from "./posts/automatizar-procesos-con-ia-n8n-rpa-o-a-medida.js";
 import { post as visionArtificialParaControlDeCalidad } from "./posts/vision-artificial-para-control-de-calidad.js";
+import { post as comoElegirEmpresaDeVisionArtificial } from "./posts/como-elegir-empresa-de-vision-artificial.js";
 import { post as comoAutomatizarFacturasArca } from "./posts/como-automatizar-facturas-arca.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
   cuantoCuestaUnSoftwareAMedida,
+  comoElegirEmpresaDeVisionArtificial,
   comoElegirUnaConsultoraDeSoftware,
   visionArtificialParaControlDeCalidad,
   comoIntegrarTuErpPorApi,

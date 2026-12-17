@@ -1,10 +1,14 @@
 import { Suspense } from "react";
+import { setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import RelatedReading from "@/components/RelatedReading";
 import VisionCalculator from "./components/VisionCalculator";
 import { faqs } from "./data";
+import { liveVisionGuides } from "../vision-artificial/guides";
+
+export const revalidate = 3600;
 
 const costItems = [
   {
@@ -57,7 +61,9 @@ const relatedLinks = [
   },
 ];
 
-export default function CalculadoraVisionArtificialPage() {
+export default async function CalculadoraVisionArtificialPage({ params }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   return (
     <>
       <Suspense>
@@ -151,7 +157,7 @@ export default function CalculadoraVisionArtificialPage() {
           </div>
         </section>
 
-        <RelatedReading title="Sigue avanzando" links={relatedLinks} />
+        <RelatedReading title="Sigue avanzando" links={[...liveVisionGuides(), ...relatedLinks]} />
       </main>
       <Footer />
     </>
