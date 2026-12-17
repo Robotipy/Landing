@@ -14,6 +14,7 @@ export const todayInChile = () =>
 export const scheduledPages = [
   { path: "/desarrollo-software/chile", publishedAt: "2026-12-15" },
   { path: "/integracion-erp", publishedAt: "2026-12-22" },
+  { path: "/lectura-de-patentes", publishedAt: "2026-12-24" },
   { path: "/automatizacion-de-procesos", publishedAt: "2026-12-31" },
   { path: "/desarrollo-software/argentina", publishedAt: "2027-01-05" },
 ];

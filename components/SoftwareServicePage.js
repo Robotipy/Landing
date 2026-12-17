@@ -7,7 +7,7 @@ import ButtonMain from "@/components/ButtonMain";
 
 // Plantilla de las páginas de servicio de software por intención y país
 // (desarrollo-software/chile, desarrollo-software/argentina, integracion-erp,
-// automatizacion-de-procesos).
+// automatizacion-de-procesos, lectura-de-patentes).
 // Las FAQ y el JSON-LD salen del mismo array `faqs`.
 const linkCls = "text-accent hover:underline";
 
@@ -34,6 +34,8 @@ const SoftwareServicePage = ({
   ctaTitle,
   ctaText,
   jsonLd,
+  primaryCta = { href: "/contact-us", text: "Cotizar mi proyecto" },
+  ctaButton = { href: "/contact-us", text: "Agendar diagnóstico" },
   secondaryLink = { href: "/desarrollo-software", text: "Ver cómo trabajamos" },
 }) => (
   <>
@@ -69,7 +71,7 @@ const SoftwareServicePage = ({
         </div>
 
         <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-          <ButtonMain link="/contact-us" text="Cotizar mi proyecto" type="primary" rounded noblank />
+          <ButtonMain link={primaryCta.href} text={primaryCta.text} type="primary" rounded noblank />
           <Link
             href={secondaryLink.href}
             className="text-[15px] font-semibold text-accent underline-offset-4 hover:underline"
@@ -120,7 +122,7 @@ const SoftwareServicePage = ({
           <p className="mx-auto mb-7 max-w-[540px] text-[16px] leading-[1.6] text-white/80">
             {ctaText}
           </p>
-          <ButtonMain link="/contact-us" text="Agendar diagnóstico" type="primary" rounded noblank />
+          <ButtonMain link={ctaButton.href} text={ctaButton.text} type="primary" rounded noblank />
         </div>
       </section>
 

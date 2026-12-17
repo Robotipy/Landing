@@ -1,4 +1,5 @@
 import { getArticlesByLocale } from "../blog/_assets/content";
+import { isPageLive } from "@/libs/schedule";
 
 // Guías de compra del blog. Las programadas aparecen el día que se publican.
 const guides = [
@@ -16,9 +17,19 @@ const guides = [
   },
 ];
 
+const platesPage = {
+  href: "/lectura-de-patentes",
+  title: "Sistema de lectura de patentes",
+  description:
+    "Sube el video de tu acceso y recibe cada patente con su hora. USD 7 por hora de video.",
+};
+
 export const liveVisionGuides = () => {
   const live = new Set(getArticlesByLocale("es").map((a) => a.slug));
-  return guides
-    .filter((g) => live.has(g.slug))
-    .map(({ slug, ...g }) => ({ href: `/blog/${slug}`, ...g }));
+  return [
+    ...(isPageLive(platesPage.href) ? [platesPage] : []),
+    ...guides
+      .filter((g) => live.has(g.slug))
+      .map(({ slug, ...g }) => ({ href: `/blog/${slug}`, ...g })),
+  ];
 };

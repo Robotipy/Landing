@@ -3,6 +3,7 @@ import { categories, categorySlugs } from "../categories.js";
 import { authors, authorSlugs } from "../authors.js";
 import { styles } from "../styles";
 import PostLink from "../components/PostLink";
+import { isPageLive } from "@/libs/schedule";
 import thumbnail from "@/public/blog/lectura-de-patentes-chile/header.jpeg";
 
 const linkCls = "text-accent underline-offset-2 hover:underline";
@@ -17,6 +18,14 @@ const ExtLink = ({ href, children }) => (
     {children}
   </a>
 );
+
+// Texto plano hasta que la página de servicio se publica.
+const ServicioLink = ({ children }) =>
+  isPageLive("/lectura-de-patentes") ? (
+    <IntLink href="/es/lectura-de-patentes">{children}</IntLink>
+  ) : (
+    <>{children}</>
+  );
 
 const precios = [
   {
@@ -284,7 +293,9 @@ export const post = {
       <section className="space-y-3">
         <h2 className={styles.h2}>Lectura de patentes con YOAO</h2>
         <p className={styles.p}>
-          YOAO lee patentes sobre video grabado. Sirve para medir estadías en
+          YOAO, nuestro{" "}
+          <ServicioLink>sistema de lectura de patentes en video</ServicioLink>,
+          trabaja sobre grabaciones. Sirve para medir estadías en
           un estacionamiento o registrar los accesos de un día sin instalar un
           sistema completo, a USD 7 por hora de video. Abrir barreras o enviar
           alertas en el momento requiere procesar en vivo, y eso lo hacemos como
