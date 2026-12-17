@@ -23,6 +23,16 @@ const scheduledRpaLinks = [
   },
 ];
 
+// El blog solo existe en español.
+const esRpaLinks = [
+  {
+    href: "/blog/rocketbot-vs-uipath",
+    title: "Rocketbot vs UiPath: cuál elegir",
+    description:
+      "Comparativa de precios, soporte y alcance, con alternativas a UiPath y cuándo conviene cada una.",
+  },
+];
+
 const rpaRelatedLinks = [
   {
     href: "/evaluador-automatizacion",
@@ -75,6 +85,7 @@ export default async function Rpa({ params }) {
           title="Aprende más sobre RPA"
           links={[
             ...scheduledRpaLinks.filter((l) => locale === "es" && isPageLive(l.href)),
+            ...(locale === "es" ? esRpaLinks : []),
             ...rpaRelatedLinks,
           ]}
         />

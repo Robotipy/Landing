@@ -236,6 +236,10 @@ const RocketbotChilePage = () => {
             <Link href="/rocketbot" className="text-accent hover:underline">
               página de Rocketbot
             </Link>
+            . Si todavía estás comparando plataformas, revisa{" "}
+            <Link href="/blog/rocketbot-vs-uipath" className="text-accent hover:underline">
+              Rocketbot vs UiPath: precios, soporte y cuándo elegir cada una
+            </Link>
             .
           </p>
         </section>

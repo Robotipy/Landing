@@ -2,6 +2,7 @@ import Link from "next/link";
 import { categories, categorySlugs } from "../categories.js";
 import { authors, authorSlugs } from "../authors.js";
 import { styles } from "../styles";
+import PostLink from "../components/PostLink";
 import thumbnail from "@/public/blog/como-elegir-proveedor-de-rpa/header.jpeg";
 
 const linkCls = "text-accent underline-offset-2 hover:underline";
@@ -265,7 +266,10 @@ export const post = {
           todo con ella, aunque el proceso funcionara mejor con una API o un
           script en Python. Pregunta en qué casos te recomendarían
           no usar RPA. Si contestan que en ninguno, es probable que también
-          propongan RPA para tu proceso aunque no sea la mejor opción.
+          propongan RPA para tu proceso aunque no sea la mejor opción. Si la duda
+          es entre las dos plataformas más pedidas en la región, la comparativa{" "}
+          <PostLink slug="rocketbot-vs-uipath">Rocketbot vs UiPath</PostLink>{" "}
+          resume precios y límites.
         </p>
         <p className={styles.p}>
           Sobre la licencia, averigua si está incluida, cada cuánto se renueva,

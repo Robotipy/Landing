@@ -2,6 +2,7 @@ import Link from "next/link";
 import { categories, categorySlugs } from "../categories.js";
 import { authors, authorSlugs } from "../authors.js";
 import { styles } from "../styles";
+import PostLink from "../components/PostLink";
 import thumbnail from "@/public/blog/rpa-vs-desarrollo-a-medida/header.jpeg";
 
 const linkCls = "text-accent underline-offset-2 hover:underline";
@@ -173,6 +174,19 @@ export const post = {
           cualquier consultor externo puede abrir y replicar. Ese tipo de lógica
           suele merecer código propio, versionado, con pruebas automatizadas
           detrás.
+        </p>
+        <p className={styles.p}>
+          Antes de encargarlo, descarta que exista un producto que ya lo
+          resuelva: en{" "}
+          <PostLink slug="software-a-medida-o-saas">
+            software a medida o SaaS
+          </PostLink>{" "}
+          comparamos el costo a tres años y la dependencia del proveedor. Si
+          decides construir, así trabajamos el{" "}
+          <IntLink href="/es/desarrollo-software/chile">
+            desarrollo de software a medida en Chile
+          </IntLink>
+          .
         </p>
       </section>
 
