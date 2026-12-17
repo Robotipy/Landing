@@ -1,3 +1,5 @@
+import { createElement } from "react";
+import NextLink from "next/link";
 import { defineRouting } from "next-intl/routing";
 import { createNavigation } from "next-intl/navigation";
 
@@ -33,5 +35,15 @@ export const htmlLangMap = {
   pt: "pt-BR",
 };
 
-export const { Link, redirect, usePathname, useRouter, getPathname } =
-  createNavigation(routing);
+const navigation = createNavigation(routing);
+export const { redirect, usePathname, useRouter, getPathname } = navigation;
+
+// El blog vive en /blog, sin prefijo de idioma. El Link de next-intl lo
+// enlazaba como /es/blog/..., que responde con una redirección 308.
+const isBlogHref = (href) =>
+  typeof href === "string" && /^\/blog(?:[/?#]|$)/.test(href);
+
+export const Link = ({ locale, ...props }) =>
+  isBlogHref(props.href)
+    ? createElement(NextLink, props)
+    : createElement(navigation.Link, locale === undefined ? props : { ...props, locale });

@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { categories } from "../../_assets/categories";
 import { getArticlesByLocale } from "../../_assets/content";
 import CardArticle from "../../_assets/components/CardArticle";
@@ -8,6 +9,7 @@ import config from "@/config";
 export async function generateMetadata({ params }) {
   const { categoryId, locale } = await params;
   const category = categories.find((category) => category.slug === categoryId);
+  if (!category) notFound();
 
   return getSEOTags({
     locale,
@@ -21,6 +23,7 @@ export async function generateMetadata({ params }) {
 export default async function Category({ params }) {
   const { categoryId, locale } = await params;
   const category = categories.find((category) => category.slug === categoryId);
+  if (!category) notFound();
   const articlesInCategory = getArticlesByLocale(locale)
     .filter((article) =>
       article.categories.map((c) => c.slug).includes(category.slug)

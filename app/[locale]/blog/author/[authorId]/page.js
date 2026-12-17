@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import Image from "next/image";
 import { authors } from "../../_assets/authors";
 import { getArticlesByLocale } from "../../_assets/content";
@@ -8,6 +9,7 @@ import config from "@/config";
 export async function generateMetadata({ params }) {
   const { authorId, locale } = await params;
   const author = authors.find((author) => author.slug === authorId);
+  if (!author) notFound();
 
   return getSEOTags({
     locale,
@@ -21,6 +23,7 @@ export async function generateMetadata({ params }) {
 export default async function Author({ params }) {
   const { authorId, locale } = await params;
   const author = authors.find((author) => author.slug === authorId);
+  if (!author) notFound();
   const articlesByAuthor = getArticlesByLocale(locale)
     .filter((article) => article.author.slug === author.slug)
     .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
