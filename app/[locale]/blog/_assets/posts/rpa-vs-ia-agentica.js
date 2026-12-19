@@ -952,6 +952,13 @@ export const post = {
             implementación.
           </li>
           <li className={styles.li}>
+            <Link href="/blog/automatizar-procesos-con-ia-n8n-rpa-o-a-medida" className="text-accent underline hover:text-accent/80 visited:text-accent">
+              Automatizar procesos con IA: n8n, Make, RPA o a medida
+            </Link>
+            : cuándo basta un flujo en n8n o Make, cuándo hace falta un robot y cuándo conviene
+            desarrollar, con costos de cada opción.
+          </li>
+          <li className={styles.li}>
             <Link href="/chatbot" className="text-accent underline hover:text-accent/80 visited:text-accent">
               Chatbots con IA
             </Link>

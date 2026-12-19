@@ -27,6 +27,12 @@ const softwareRelatedLinks = [
       "Guía para decidir si tu proceso necesita un bot RPA, un software propio o ambos integrados.",
   },
   {
+    href: "/blog/automatizar-procesos-con-ia-n8n-rpa-o-a-medida",
+    title: "Automatizar procesos con IA: n8n, Make, RPA o desarrollo a medida",
+    description:
+      "Costos y límites de cada opción, y cuándo un proceso necesita un desarrollo propio.",
+  },
+  {
     href: "/rpa",
     title: "Automatización RPA con Rocketbot",
     description:

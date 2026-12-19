@@ -31,6 +31,12 @@ const esRpaLinks = [
     description:
       "Comparativa de precios, soporte y alcance, con alternativas a UiPath y cuándo conviene cada una.",
   },
+  {
+    href: "/blog/automatizar-procesos-con-ia-n8n-rpa-o-a-medida",
+    title: "Automatizar procesos con IA: n8n, Make, RPA o a medida",
+    description:
+      "Cuándo basta un flujo en n8n o Make, cuándo necesitas un robot RPA y cuándo conviene desarrollar.",
+  },
 ];
 
 const rpaRelatedLinks = [

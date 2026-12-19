@@ -209,6 +209,11 @@ export default async function AutomatizacionDeProcesosPage({ params }) {
               <PageLink href="/blog/cuando-no-conviene-automatizar-un-proceso">
                 cuándo no conviene automatizar un proceso
               </PageLink>
+              . Si el flujo es simple y une aplicaciones en la nube, a veces
+              basta con n8n o Make: lo comparamos en{" "}
+              <PageLink href="/blog/automatizar-procesos-con-ia-n8n-rpa-o-a-medida">
+                automatizar procesos con IA: n8n, Make, RPA o a medida
+              </PageLink>
               .
             </p>
           ),
