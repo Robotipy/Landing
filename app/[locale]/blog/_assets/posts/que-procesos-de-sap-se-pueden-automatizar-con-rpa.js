@@ -15,6 +15,10 @@ const IntLink = ({ href, children }) => (
 // El texto visible (faqsJsx) debe coincidir palabra por palabra con este array.
 const faqs = [
   {
+    q: "¿Cómo funciona RPA en SAP?",
+    a: "El robot abre SAP con su propio usuario y repite los pasos de una persona: entra a la transacción, completa los campos, graba y lee el mensaje que devuelve el sistema. En SAP GUI lo hace a través de la interfaz de scripting que SAP trae para automatizar tareas repetitivas, que el equipo Basis debe habilitar; en Fiori lo hace como en cualquier aplicación web. Toma los datos de una planilla, un correo, un PDF o un portal, y deja registro de cada documento que creó y de cada caso que derivó a una persona.",
+  },
+  {
     q: "¿RPA en SAP necesita licencias especiales de SAP?",
     a: "No para operar la interfaz como lo haría un usuario. El robot usa un usuario de SAP con sus permisos. Y un consejo que sale de proyectos reales: no uses una cuenta genérica. En empresas con auditoría seria, las cuentas compartidas o genéricas directamente no se permiten. Lo correcto es un usuario dedicado al robot, con un rol acotado a las pocas transacciones que de verdad usa (en uno de nuestros proyectos de materiales fueron alrededor de cinco). Eso mantiene el control, la trazabilidad y te evita un freno de auditoría a mitad del proyecto.",
   },
@@ -34,6 +38,7 @@ const faqs = [
 
 // Versiones con links inline. El texto debe ser idéntico al de faqs[].a.
 const faqsJsx = [
+  null,
   null,
   (
     <>
@@ -79,7 +84,7 @@ export const post = {
   locale: "es",
   title: "Qué procesos de SAP se pueden automatizar con RPA",
   description:
-    "Guía práctica de qué procesos de SAP conviene automatizar con RPA, cuáles dejar a una API y cómo calcular el ROI. Con casos reales y errores a evitar.",
+    "Qué procesos de SAP conviene automatizar con RPA, cuáles dejar a una API, cuándo sirve GUI Scripting, Power Automate o SAP Build y cómo calcular el ROI. Con casos reales.",
   keywords: [
     "automatizar SAP con RPA",
     "procesos de SAP automatizables",
@@ -93,6 +98,7 @@ export const post = {
   ],
   author: authors.find((author) => author.slug === authorSlugs.IvanCabrera),
   publishedAt: "2026-06-27",
+  updatedAt: "2026-12-20",
   image: {
     src: thumbnail,
     urlRelative:
@@ -153,6 +159,11 @@ export const post = {
           <li>
             <a href="#cuando-no" className="link link-hover">
               Cuándo NO conviene un robot (y qué usar en su lugar)
+            </a>
+          </li>
+          <li>
+            <a href="#herramientas" className="link link-hover">
+              Con qué herramienta: Excel, Power Automate, SAP Build o RPA
             </a>
           </li>
           <li>
@@ -302,6 +313,68 @@ export const post = {
           <p className={styles.p}>
             Ser honesto en esto no es perder ventas. Es lo que distingue a un partner que quiere que el
             proyecto funcione de uno que quiere vender horas.
+          </p>
+        </div>
+      </section>
+
+      {/* ── HERRAMIENTAS ── */}
+      <section id="herramientas" className="space-y-4 scroll-mt-24">
+        <h2 className={styles.h2}>Con qué herramienta: Excel, Power Automate, SAP Build o RPA</h2>
+        <p className={styles.p}>
+          Quien busca cómo automatizar SAP encuentra cuatro caminos que parecen competir entre sí.
+          Cada uno sirve para un tamaño distinto de problema, y elegir mal sale caro después.
+        </p>
+
+        <h3 className={styles.h3}>SAP GUI Scripting con Excel, VBA o Python</h3>
+        <p className={styles.p}>
+          SAP GUI para Windows trae una interfaz de scripting pensada para que un usuario grabe y
+          repita tareas, como una macro. Con una planilla y un script se pueden cargar cientos de
+          registros en una transacción. Sirve para una carga puntual que hace una persona desde su
+          equipo. Tiene tres límites: el equipo Basis debe habilitar el scripting en el servidor (y
+          muchas empresas lo tienen apagado por seguridad), corre en el computador de quien lo lanza y
+          no trae registro, reintentos ni aviso cuando algo falla. Cuando el proceso pasa a ser del
+          área y no de una persona, se queda corto.
+        </p>
+
+        <h3 className={styles.h3}>Power Automate</h3>
+        <p className={styles.p}>
+          Microsoft documenta cómo automatizar SAP GUI con Power Automate Desktop y pide para eso el
+          plan Premium o el plan Process. En la página oficial de precios de Microsoft (Estados Unidos,
+          diciembre de 2026) Premium cuesta US$15 por usuario al mes, con pago anual, y cubre robots que corren con la
+          persona presente; para que el robot trabaje solo, sin nadie frente al equipo, se necesita
+          Process, a US$150 por robot al mes, también con pago anual. Es una buena opción si tu empresa ya vive en Microsoft
+          365 y tiene quien lo mantenga.
+        </p>
+
+        <h3 className={styles.h3}>SAP Build Process Automation</h3>
+        <p className={styles.p}>
+          Es la herramienta de SAP para flujos con aprobaciones, formularios y robots, dentro de SAP
+          BTP. Encaja cuando la empresa ya usa BTP y quiere mantener el núcleo de SAP limpio, sin
+          modificaciones. Pesa menos cuando el proceso cruza muchos sistemas que no son SAP, como
+          portales de clientes, correos o el sistema de un banco.
+        </p>
+
+        <h3 className={styles.h3}>RPA con un partner</h3>
+        <p className={styles.p}>
+          Un robot de RPA (nosotros trabajamos con{" "}
+          <IntLink href="/rpa">Rocketbot</IntLink>) usa la misma interfaz de SAP, pero corre en un
+          servidor, con usuario propio, registro de cada documento, reintentos y alertas. Además lee
+          correos, PDF y portales en el mismo flujo, y puede sumar IA para extraer datos de documentos
+          o clasificar excepciones. Conviene cuando el proceso es de alto volumen, cruza varios
+          sistemas y nadie del equipo debería estar pendiente del robot.
+        </p>
+
+        <div className={ui.callout("green")}>
+          <div className={ui.calloutTitle("green")}>Regla corta</div>
+          <p className={styles.p}>
+            API o BAPI si existe. Un script si es una carga puntual de una persona. Power Automate o
+            SAP Build si ya tienes esa plataforma y el flujo es simple. RPA cuando el proceso es del
+            área, corre todos los días y toca SAP junto con otros sistemas. Si tu caso no calza claro
+            en ninguno, revisa{" "}
+            <IntLink href="/blog/como-integrar-rpa-con-tu-erp-sap-finnegans-y-otros">
+              cómo integrar RPA con tu ERP
+            </IntLink>{" "}
+            o escríbenos y lo vemos juntos.
           </p>
         </div>
       </section>
