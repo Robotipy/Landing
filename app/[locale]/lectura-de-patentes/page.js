@@ -145,6 +145,29 @@ export default async function LecturaDePatentesPage({ params }) {
           ),
         },
         {
+          h2: "Control de acceso vehicular: tag, cámara LPR o análisis de video",
+          body: (
+            <>
+              <p>
+                Para abrir una barrera hay dos caminos. El <strong>tag</strong>{" "}
+                (un adhesivo UHF en el parabrisas) es simple de leer, pero solo
+                sirve para los vehículos que lo tienen y hay que darlo de alta y
+                de baja. La <strong>cámara LPR</strong> lee la patente sin poner
+                nada en el auto; marcas como Hikvision, Dahua y ZKTeco venden
+                modelos con esa función, y su lectura depende de la luz, el
+                ángulo y el estado de la placa.
+              </p>
+              <p>
+                Ninguno de los dos evita que un segundo auto pase pegado al que
+                tenía permiso, y ninguno dice quién maneja. Por eso el análisis
+                de video sirve también si ya tienes control de acceso: comparas
+                lo que registró la barrera con las patentes que de verdad
+                pasaron por la cámara.
+              </p>
+            </>
+          ),
+        },
+        {
           h2: "Cuándo necesitas otra cosa",
           body: (
             <>
