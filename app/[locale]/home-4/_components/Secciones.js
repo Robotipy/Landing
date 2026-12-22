@@ -21,7 +21,7 @@ export function Declaracion() {
   ];
   const pillars = [
     { label: "Quiénes somos", text: "Equipo, historia y alianzas.", href: "/about" },
-    { label: "Qué hacemos", text: "Análisis de video, agentes de IA, software y robots.", href: "#que-hacemos", anchor: true },
+    { label: "Qué hacemos", text: "Análisis de video, agentes de IA, software y automatización.", href: "#que-hacemos", anchor: true },
     { label: "Hablemos", text: "La primera reunión no tiene costo.", href: "/contact-us" },
   ];
   return (
@@ -38,7 +38,7 @@ export function Declaracion() {
             Tus cámaras y tus conversaciones, trabajando con IA.
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600 sm:text-xl">
-            Analizamos el video que ya grabas y construimos agentes de IA que atienden y venden. También hacemos software a medida y robots. Desde{" "}
+            Analizamos el video que ya grabas y construimos agentes de IA que atienden y venden. También hacemos software a medida y automatización con Rocketbot, de quien somos Platinum Partner. Desde{" "}
             {facts.founded}, con clientes en {facts.clientCountriesText}.
           </p>
           <dl className="mt-12 grid max-w-xl grid-cols-3 gap-4 border-t border-slate-200 pt-8 sm:gap-6">
