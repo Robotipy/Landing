@@ -90,7 +90,11 @@ export const chatbotFaqs = [
   },
   {
     q: "¿Qué acceso tiene el agente a los datos de mi empresa?",
-    a: "Solo consulta las fuentes que tu empresa autoriza, con permisos acotados a lo que necesita responder. Antes de partir revisamos contigo qué proveedores de IA procesan la información y en qué condiciones.",
+    a: "Solo consulta las fuentes que tu empresa autoriza, con permisos acotados a lo que necesita responder. Las conversaciones se transmiten cifradas.",
+  },
+  {
+    q: "¿Usan los datos de mi empresa para entrenar modelos de IA?",
+    a: "No. Trabajamos con servicios de IA de pago por API, como Claude y Gemini, y con la exclusión de entrenamiento activada donde el proveedor la exige. Tu información se usa para responder y no para entrenar sus modelos.",
   },
 ];
 
