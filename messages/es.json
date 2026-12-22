@@ -338,6 +338,10 @@
       "capacitacion": {
         "title": "Capacita a tu equipo en automatización e IA",
         "subtitle": "Agenda una reunión gratuita de 30 minutos: vemos qué necesita tu equipo y armamos un programa a la medida, sin compromiso."
+      },
+      "videoanalisis": {
+        "title": "Tus cámaras convertidas en conteos y reportes",
+        "subtitle": "Agenda una demo gratuita de 30 minutos: vemos tu video o tu cámara, te decimos qué se puede medir y cuánto cuesta, sin compromiso."
       }
     },
     "chooser": {
@@ -353,8 +357,8 @@
           "desc": "Sistemas, integraciones y plataformas hechos para tu operación."
         },
         "chatbot": {
-          "title": "Chatbots con IA",
-          "desc": "Atención a clientes 24/7, sin filas ni esperas."
+          "title": "Agentes de IA",
+          "desc": "Agentes que atienden, venden y agendan con la información de tu empresa."
         },
         "capacitacion": {
           "title": "Capacitación",
@@ -363,10 +367,19 @@
         "otro": {
           "title": "Otro / No estoy seguro",
           "desc": "Cuéntanos tu caso y te orientamos sin compromiso."
+        },
+        "videoanalisis": {
+          "title": "Análisis de video con IA",
+          "desc": "Conteo de vehículos y personas, patentes y uso de casco, sobre el video que ya grabas."
         }
       }
     },
-    "stickyCta": "Agenda tu diagnóstico gratis"
+    "stickyCta": "Agenda tu diagnóstico gratis",
+    "stepsVideo": {
+      "step1": "Déjanos tus datos y elige en el calendario el horario que te acomode.",
+      "step2": "Trae un video de tu cámara, dron o celular: en 30 minutos vemos qué se puede medir.",
+      "step3": "Recibes el costo por hora de video y los pasos para partir."
+    }
   },
   "clientForm": {
     "getInTouch": "Agenda tu diagnóstico gratis",
@@ -426,9 +439,10 @@
       "placeholder": "Selecciona una opción",
       "rpa": "Automatización de procesos (RPA)",
       "software": "Software a medida",
-      "chatbot": "Chatbots con IA",
+      "chatbot": "Agentes de IA",
       "capacitacion": "Capacitación",
-      "otro": "Otro / no estoy seguro"
+      "otro": "Otro / no estoy seguro",
+      "videoanalisis": "Análisis de video (YOAO)"
     },
     "whatsapp": {
       "divider": "o si prefieres",
@@ -591,8 +605,9 @@
   "productsAnalysis": {
     "hero": {
       "title": "Análisis de video con inteligencia artificial",
-      "subtitle": "Extrae insights automatizados de tus grabaciones. Detecta patrones, genera reportes y toma decisiones basadas en datos visuales.",
-      "ctaText": "Acceder a Analysis"
+      "subtitle": "Sube el video de tu cámara, dron o celular y recibe conteos, clasificación y reportes en Excel o PDF. Sin instalar equipos.",
+      "ctaText": "Probar con mi video",
+      "ctaSecondaryText": "Agendar una demo"
     },
     "features": {
       "heading": "Convierte video en datos accionables",
@@ -622,7 +637,7 @@
     "cta": {
       "title": "Descubre lo que tus videos pueden contarte",
       "subtitle": "Análisis de video potenciado por inteligencia artificial.",
-      "ctaText": "Acceder a Analysis"
+      "ctaText": "Agendar una demo"
     }
   },
   "productsProjects": {
@@ -905,8 +920,8 @@
     "defaultDescriptionShort": "Automatización de procesos (RPA), Chatbots con IA y desarrollo de software a medida. Soluciones profesionales para optimizar procesos y reducir costos empresariales.",
     "pages": {
       "home": {
-        "title": "Automatización RPA, IA y Software a Medida | Robotipy",
-        "description": "Automatización RPA con Rocketbot, agentes de IA y desarrollo de software a medida para empresas en Latinoamérica. Reduce costos, errores y tiempos con ROI medible."
+        "title": "Análisis de Video con IA y Agentes de IA para Empresas | Robotipy",
+        "description": "Análisis de video con IA sobre las cámaras que ya tienes, agentes de IA que atienden y venden, software a medida y automatización RPA con Rocketbot."
       },
       "rpa": {
         "title": "RPA con Rocketbot - Automatización de Procesos | Robotipy",

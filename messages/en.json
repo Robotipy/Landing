@@ -338,6 +338,10 @@
       "capacitacion": {
         "title": "Train your team in automation and AI",
         "subtitle": "Book a free 30-minute call: we assess what your team needs and build a tailored program, no commitment."
+      },
+      "videoanalisis": {
+        "title": "Your cameras turned into counts and reports",
+        "subtitle": "Book a free 30-minute demo: we look at your video or camera, tell you what can be measured and what it costs, no commitment."
       }
     },
     "chooser": {
@@ -353,8 +357,8 @@
           "desc": "Systems, integrations and platforms built for your operation."
         },
         "chatbot": {
-          "title": "AI chatbots",
-          "desc": "Customer service 24/7, no queues and no waiting."
+          "title": "AI agents",
+          "desc": "Agents that support, sell and book using your company's information."
         },
         "capacitacion": {
           "title": "Training",
@@ -363,10 +367,19 @@
         "otro": {
           "title": "Other / Not sure yet",
           "desc": "Tell us your case and we will point you in the right direction."
+        },
+        "videoanalisis": {
+          "title": "AI video analysis",
+          "desc": "Vehicle and people counting, license plates and hard hat use, on the video you already record."
         }
       }
     },
-    "stickyCta": "Book your free diagnostic"
+    "stickyCta": "Book your free diagnostic",
+    "stepsVideo": {
+      "step1": "Leave your details and pick the time that works for you.",
+      "step2": "Bring a video from your camera, drone or phone: in 30 minutes we see what can be measured.",
+      "step3": "You get the cost per hour of video and the steps to start."
+    }
   },
   "clientForm": {
     "getInTouch": "Book your free diagnostic",
@@ -426,9 +439,10 @@
       "placeholder": "Select an option",
       "rpa": "Process automation (RPA)",
       "software": "Custom software",
-      "chatbot": "AI chatbots",
+      "chatbot": "AI agents",
       "capacitacion": "Training",
-      "otro": "Other / not sure yet"
+      "otro": "Other / not sure yet",
+      "videoanalisis": "Video analysis (YOAO)"
     },
     "whatsapp": {
       "divider": "or if you prefer",
@@ -591,8 +605,9 @@
   "productsAnalysis": {
     "hero": {
       "title": "Video analysis powered by artificial intelligence",
-      "subtitle": "Extract automated insights from your recordings. Detect patterns, generate reports, and make decisions based on visual data.",
-      "ctaText": "Go to Analysis"
+      "subtitle": "Upload the video from your camera, drone or phone and get counts, classification and Excel or PDF reports. No equipment to install.",
+      "ctaText": "Try it with my video",
+      "ctaSecondaryText": "Book a demo"
     },
     "features": {
       "heading": "Turn video into actionable data",
@@ -622,7 +637,7 @@
     "cta": {
       "title": "Discover what your videos can tell you",
       "subtitle": "Video analysis powered by artificial intelligence.",
-      "ctaText": "Go to Analysis"
+      "ctaText": "Book a demo"
     }
   },
   "productsProjects": {
@@ -905,8 +920,8 @@
     "defaultDescriptionShort": "Process automation (RPA), AI Chatbots and custom software development. Professional solutions to optimize processes and reduce business costs.",
     "pages": {
       "home": {
-        "title": "RPA Automation, AI and Custom Software | Robotipy",
-        "description": "RPA automation with Rocketbot, AI agents and custom software development for enterprises in Latin America. Cut costs, errors and cycle times with measurable ROI."
+        "title": "AI Video Analysis and AI Agents for Business | Robotipy",
+        "description": "AI video analysis on the cameras you already have, AI agents that support and sell, custom software and RPA automation with Rocketbot."
       },
       "rpa": {
         "title": "RPA with Rocketbot - Process Automation | Robotipy",

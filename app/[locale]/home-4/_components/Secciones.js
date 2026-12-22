@@ -21,7 +21,7 @@ export function Declaracion() {
   ];
   const pillars = [
     { label: "Quiénes somos", text: "Equipo, historia y alianzas.", href: "/about" },
-    { label: "Qué hacemos", text: "Robots, agentes de IA, software y capacitación.", href: "#que-hacemos", anchor: true },
+    { label: "Qué hacemos", text: "Análisis de video, agentes de IA, software y robots.", href: "#que-hacemos", anchor: true },
     { label: "Hablemos", text: "La primera reunión no tiene costo.", href: "/contact-us" },
   ];
   return (
@@ -35,10 +35,10 @@ export function Declaracion() {
         <div className="lg:col-span-6">
           <div className="h-1 w-16 bg-[#039695]" />
           <h2 className="mt-8 text-4xl font-light leading-tight text-[#00182B] sm:text-5xl lg:text-6xl">
-            Automatizamos todos tus procesos.
+            Tus cámaras y tus conversaciones, trabajando con IA.
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600 sm:text-xl">
-            Robots, agentes de IA y software a medida para que tu equipo deje las tareas repetitivas. Desde{" "}
+            Analizamos el video que ya grabas y construimos agentes de IA que atienden y venden. También hacemos software a medida y robots. Desde{" "}
             {facts.founded}, con clientes en {facts.clientCountriesText}.
           </p>
           <dl className="mt-12 grid max-w-xl grid-cols-3 gap-4 border-t border-slate-200 pt-8 sm:gap-6">

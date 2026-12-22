@@ -11,7 +11,7 @@ const path = "/lectura-de-patentes";
 const siteOrigin = `https://www.${config.domainName.replace(/^www\./, "")}`;
 
 const contactHref = `/contact-us?${new URLSearchParams({
-  servicio: "software",
+  servicio: "videoanalisis",
   origen: "lectura-patentes",
   additionalInfo: "Me interesa la lectura de patentes en video.",
 })}`;

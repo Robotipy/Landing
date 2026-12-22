@@ -8,31 +8,13 @@ const DURATION = 7000;
 
 const SLIDES = [
   {
-    key: "promet",
-    kicker: { cat: "Caso de éxito", name: "Promet", sub: "Grupo Cintac" },
-    title: "Así automatizamos el censo diario de sus hoteles",
-    text: "Un robot cruza housekeeping, recepción y reservas todos los días. Lo que tomaba horas hoy toma 10 minutos para los tres hoteles.",
-    cta: { label: "Ver el video", href: "https://www.youtube.com/watch?v=hWDNOALF8tY", external: true, youtube: true },
+    key: "yoao",
+    kicker: { cat: "Analítica de video", name: "YOAO" },
+    title: "Tus cámaras convertidas en datos",
+    text: "Conteo de vehículos y personas, zonas y alertas con YOAO, sobre las cámaras que ya tienes.",
+    cta: { label: "Ver YOAO", href: "/analysis" },
     full: true,
-    video: "/home-4/promet-hotel-loop.mp4",
-    image: "/home-4/promet-hotel-loop.jpg",
-  },
-  {
-    key: "desayuno",
-    kicker: { cat: "Evento", name: "Desayuno presencial", sub: "Rocketbot x Robotipy" },
-    title: "Cierra el mes sin desvelos",
-    text: "Agentes de IA que concilian por tu equipo. Un desayuno ejecutivo sobre IA en finanzas.",
-    detail: "23 diciembre · 9:00 AM · Las Condes, Santiago",
-    cta: { label: "Reserva tu cupo", href: "https://luma.com/zd7vbhja", external: true },
-    media: "desayuno",
-  },
-  {
-    key: "evaluador",
-    kicker: { cat: "Herramienta gratuita", name: "Evaluador", sub: "de automatización" },
-    title: "¿Qué proceso conviene automatizar primero?",
-    text: "Responde unas preguntas sobre tu proceso y descubre qué potencial de automatización tiene.",
-    cta: { label: "Evaluar mi proceso", href: "/evaluador-automatizacion" },
-    media: "evaluador",
+    image: "/home-assets/yoao-dron.jpg",
   },
   {
     key: "agentes",
@@ -45,13 +27,31 @@ const SLIDES = [
     alt: "Panel de conversaciones de Melon Help",
   },
   {
-    key: "yoao",
-    kicker: { cat: "Analítica de video", name: "YOAO" },
-    title: "Tus cámaras convertidas en datos",
-    text: "Conteo de vehículos y personas, zonas y alertas con YOAO, sobre las cámaras que ya tienes.",
-    cta: { label: "Ver YOAO", href: "/analysis" },
+    key: "desayuno",
+    kicker: { cat: "Evento", name: "Desayuno presencial", sub: "Rocketbot x Robotipy" },
+    title: "Cierra el mes sin desvelos",
+    text: "Agentes de IA que concilian por tu equipo. Un desayuno ejecutivo sobre IA en finanzas.",
+    detail: "23 diciembre · 9:00 AM · Las Condes, Santiago",
+    cta: { label: "Reserva tu cupo", href: "https://luma.com/zd7vbhja", external: true },
+    media: "desayuno",
+  },
+  {
+    key: "promet",
+    kicker: { cat: "Caso de éxito", name: "Promet", sub: "Grupo Cintac" },
+    title: "Así automatizamos el censo diario de sus hoteles",
+    text: "Un robot cruza housekeeping, recepción y reservas todos los días. Lo que tomaba horas hoy toma 10 minutos para los tres hoteles.",
+    cta: { label: "Ver el video", href: "https://www.youtube.com/watch?v=hWDNOALF8tY", external: true, youtube: true },
     full: true,
-    image: "/home-assets/yoao-dron.jpg",
+    video: "/home-4/promet-hotel-loop.mp4",
+    image: "/home-4/promet-hotel-loop.jpg",
+  },
+  {
+    key: "evaluador",
+    kicker: { cat: "Herramienta gratuita", name: "Evaluador", sub: "de automatización" },
+    title: "¿Qué proceso conviene automatizar primero?",
+    text: "Responde unas preguntas sobre tu proceso y descubre qué potencial de automatización tiene.",
+    cta: { label: "Evaluar mi proceso", href: "/evaluador-automatizacion" },
+    media: "evaluador",
   },
 ];
 
@@ -252,7 +252,7 @@ export default function HeroCarrusel() {
         );
       })}
 
-      <h1 className="sr-only">Robotipy: automatización, agentes de IA y software a medida</h1>
+      <h1 className="sr-only">Robotipy: análisis de video con IA, agentes de IA, software a medida y automatización</h1>
 
       <div className="absolute inset-x-0 bottom-10 z-20 mx-auto flex w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-3 rounded-full bg-white/20 px-5 py-3 backdrop-blur-md">

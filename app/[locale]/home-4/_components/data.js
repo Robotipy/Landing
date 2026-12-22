@@ -40,10 +40,10 @@ export const MENU = [
       {
         title: "Servicios",
         links: [
-          { label: "Robots de software (RPA)", href: "/automation" },
+          { label: "Visión artificial", href: "/vision-artificial" },
           { label: "Agentes de IA y chatbots", href: "/chatbot" },
           { label: "Software a medida", href: "/desarrollo-software" },
-          { label: "Visión artificial", href: "/vision-artificial" },
+          { label: "Robots de software (RPA)", href: "/automation" },
           { label: "Capacitación", href: "/capacitaciones" },
           { label: "Qué es RPA", href: "/rpa" },
         ],
@@ -64,9 +64,9 @@ export const MENU = [
       {
         title: "Productos",
         links: [
+          { label: "YOAO, analítica de video", href: "/analysis" },
           { label: "Robotipy Projects", href: "/projects" },
           { label: "Robotipy Monitor", href: "/monitor" },
-          { label: "YOAO, analítica de video", href: "/analysis" },
         ],
       },
     ],
@@ -105,13 +105,13 @@ export const MENU = [
 
 export const SERVICES = [
   {
-    title: "Robots de software",
-    text: "Robots que hacen las tareas repetitivas sobre los sistemas que ya usas: ERP, portales, correo y planillas. Los construimos con Rocketbot, de quien somos Platinum Partner.",
-    href: "/automation",
-    image: "/home-4/bot-censo-flujo.jpg",
-    w: 1650,
-    h: 840,
-    alt: "Robot que cruza el sistema de reservas, housekeeping y recepción",
+    title: "Visión artificial",
+    text: "Tus cámaras convertidas en datos, en vivo o grabado: conteo de vehículos y personas, filas, seguridad y control de calidad. Para estudios y mediciones usamos YOAO, nuestra plataforma de analítica de video.",
+    href: "/vision-artificial",
+    image: "/home-assets/yoao-dron.jpg",
+    w: 1642,
+    h: 923,
+    alt: "Toma de dron con vehículos detectados por YOAO",
   },
   {
     title: "Agentes de IA",
@@ -134,13 +134,13 @@ export const SERVICES = [
     alt: "Tablero de Robotipy Projects",
   },
   {
-    title: "Visión artificial",
-    text: "Tus cámaras convertidas en datos, en vivo o grabado: conteo de vehículos y personas, filas, seguridad y control de calidad. Para estudios y mediciones usamos YOAO, nuestra plataforma de analítica de video.",
-    href: "/vision-artificial",
-    image: "/home-assets/yoao-dron.jpg",
-    w: 1642,
-    h: 923,
-    alt: "Toma de dron con vehículos detectados por YOAO",
+    title: "Robots de software",
+    text: "Robots que hacen las tareas repetitivas sobre los sistemas que ya usas: ERP, portales, correo y planillas. Los construimos con Rocketbot, de quien somos Platinum Partner.",
+    href: "/automation",
+    image: "/home-4/bot-censo-flujo.jpg",
+    w: 1650,
+    h: 840,
+    alt: "Robot que cruza el sistema de reservas, housekeeping y recepción",
   },
   {
     title: "Capacitación",

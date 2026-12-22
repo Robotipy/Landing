@@ -11,9 +11,16 @@ const featureKeys = ["detection", "insights", "processing", "integration"];
 // Sección para empresas (solo en español, donde está casi todo el tráfico
 // orgánico): usos con su guía, precio y un contacto medible por `origen`.
 const contactHref = `/contact-us?${new URLSearchParams({
-  servicio: "software",
+  servicio: "videoanalisis",
   origen: "analysis",
   additionalInfo: "Me interesa analizar video de mi empresa con YOAO.",
+})}`;
+
+// El registro guarda este origen en YOAO (acquisitionSource).
+const signupHref = `https://analysis.robotipy.dev/signup?${new URLSearchParams({
+  utm_source: "robotipy.com",
+  utm_medium: "analysis",
+  utm_campaign: "yoao",
 })}`;
 
 const businessUses = [
@@ -57,7 +64,9 @@ export default function AnalysisPage() {
           title={t("hero.title")}
           subtitle={t("hero.subtitle")}
           ctaText={t("hero.ctaText")}
-          ctaLink="https://analysis.robotipy.dev"
+          ctaLink={signupHref}
+          ctaSecondaryText={t("hero.ctaSecondaryText")}
+          ctaSecondaryLink={contactHref}
         />
 
         <section className="py-16 lg:py-24">
@@ -183,7 +192,7 @@ export default function AnalysisPage() {
           title={t("cta.title")}
           subtitle={t("cta.subtitle")}
           ctaText={t("cta.ctaText")}
-          ctaLink="https://analysis.robotipy.dev"
+          ctaLink={contactHref}
         />
       </main>
       <Footer />

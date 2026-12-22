@@ -22,14 +22,15 @@ function MinimalHeader() {
 }
 
 // Cómo se elige qué versión de venta mostrar:
-//   1) ?servicio=automatizacion|software|chatbot|capacitacion|otro (elección
+//   1) ?servicio=videoanalisis|automatizacion|software|chatbot|capacitacion|otro (elección
 //      del visitante o link de campaña)
 //   2) fbclid presente (tráfico de Meta Ads sin parámetro): automatización,
 //      porque las campañas activas hoy venden automatización
 //   3) sin nada: primero se pregunta "¿Qué te interesa?" (selector de servicios)
-const SERVICE_VARIANTS = ["automatizacion", "software", "chatbot", "capacitacion"];
-const CHOOSER_OPTIONS = ["automatizacion", "software", "chatbot", "capacitacion", "otro"];
+const SERVICE_VARIANTS = ["videoanalisis", "chatbot", "software", "automatizacion", "capacitacion"];
+const CHOOSER_OPTIONS = ["videoanalisis", "chatbot", "software", "automatizacion", "capacitacion", "otro"];
 const VARIANT_TO_INTEREST = {
+  videoanalisis: "videoanalisis",
   automatizacion: "rpa",
   software: "software",
   chatbot: "chatbot",
@@ -54,7 +55,7 @@ function ServiceChooser({ onPick }) {
             type="button"
             onClick={() => onPick(key)}
             className={`text-left rounded-xl border border-cyan-800/30 bg-cyan-950/40 px-6 py-5 hover:border-teal-400 hover:bg-cyan-900/40 transition-colors focus:outline-none focus:ring-2 focus:ring-teal-500 ${
-              key === "otro" ? "md:col-span-2" : ""
+              ""
             }`}
           >
             <p className="font-semibold text-white">{t(`chooser.cards.${key}.title`)}</p>
@@ -111,9 +112,16 @@ export default function ContactUsContent({ query }) {
     interest: VARIANT_TO_INTEREST[servicioParam] || VARIANT_TO_INTEREST[variant] || "",
   };
 
+  // Los ahorros de tiempo y digitación son de RPA: en videoanálisis no aplican.
+  const isVideo = variant === "videoanalisis";
+  const stepsKey = isVideo ? "stepsVideo" : "steps";
   const stats = [
-    { value: t("stats.timeValue"), label: t("stats.timeLabel") },
-    { value: t("stats.errorsValue"), label: t("stats.errorsLabel") },
+    ...(isVideo
+      ? []
+      : [
+          { value: t("stats.timeValue"), label: t("stats.timeLabel") },
+          { value: t("stats.errorsValue"), label: t("stats.errorsLabel") },
+        ]),
     { value: t("stats.projectsValue"), label: t("stats.projectsLabel") },
     { value: t("stats.countriesValue"), label: t("stats.countriesLabel") },
   ];
@@ -141,7 +149,7 @@ export default function ContactUsContent({ query }) {
                 </div>
 
                 {/* Banda de credibilidad: resultados reales antes del form */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-3xl">
+                <div className={`grid grid-cols-2 gap-4 w-full ${isVideo ? "max-w-md" : "max-w-3xl md:grid-cols-4"}`}>
                   {stats.map((s) => (
                     <div
                       key={s.label}
@@ -170,7 +178,7 @@ export default function ContactUsContent({ query }) {
                       <span className="flex-none w-7 h-7 rounded-full bg-teal-500 text-white text-sm font-bold flex items-center justify-center">
                         {n}
                       </span>
-                      <p className="text-sm text-cyan-200">{t(`steps.step${n}`)}</p>
+                      <p className="text-sm text-cyan-200">{t(`${stepsKey}.step${n}`)}</p>
                     </div>
                   ))}
                 </div>

@@ -338,6 +338,10 @@
       "capacitacion": {
         "title": "Capacite sua equipe em automação e IA",
         "subtitle": "Agende uma reunião gratuita de 30 minutos: vemos o que sua equipe precisa e montamos um programa sob medida, sem compromisso."
+      },
+      "videoanalisis": {
+        "title": "Suas câmeras transformadas em contagens e relatórios",
+        "subtitle": "Agende uma demo gratuita de 30 minutos: vemos seu vídeo ou sua câmera, dizemos o que dá para medir e quanto custa, sem compromisso."
       }
     },
     "chooser": {
@@ -353,8 +357,8 @@
           "desc": "Sistemas, integrações e plataformas feitos para sua operação."
         },
         "chatbot": {
-          "title": "Chatbots com IA",
-          "desc": "Atendimento ao cliente 24/7, sem filas e sem espera."
+          "title": "Agentes de IA",
+          "desc": "Agentes que atendem, vendem e agendam com as informações da sua empresa."
         },
         "capacitacion": {
           "title": "Treinamento",
@@ -363,10 +367,19 @@
         "otro": {
           "title": "Outro / Ainda não sei",
           "desc": "Conte seu caso e orientamos sem compromisso."
+        },
+        "videoanalisis": {
+          "title": "Análise de vídeo com IA",
+          "desc": "Contagem de veículos e pessoas, placas e uso de capacete, no vídeo que você já grava."
         }
       }
     },
-    "stickyCta": "Agende seu diagnóstico grátis"
+    "stickyCta": "Agende seu diagnóstico grátis",
+    "stepsVideo": {
+      "step1": "Deixe seus dados e escolha no calendário o horário que preferir.",
+      "step2": "Traga um vídeo da sua câmera, drone ou celular: em 30 minutos vemos o que dá para medir.",
+      "step3": "Você recebe o custo por hora de vídeo e os passos para começar."
+    }
   },
   "clientForm": {
     "getInTouch": "Agende seu diagnóstico grátis",
@@ -426,9 +439,10 @@
       "placeholder": "Selecione uma opção",
       "rpa": "Automação de processos (RPA)",
       "software": "Software sob medida",
-      "chatbot": "Chatbots com IA",
+      "chatbot": "Agentes de IA",
       "capacitacion": "Treinamento",
-      "otro": "Outro / ainda não sei"
+      "otro": "Outro / ainda não sei",
+      "videoanalisis": "Análise de vídeo (YOAO)"
     },
     "whatsapp": {
       "divider": "ou se preferir",
@@ -591,8 +605,9 @@
   "productsAnalysis": {
     "hero": {
       "title": "Análise de vídeo com inteligência artificial",
-      "subtitle": "Extraia insights automatizados das suas gravações. Detecte padrões, gere relatórios e tome decisões baseadas em dados visuais.",
-      "ctaText": "Acessar o Analysis"
+      "subtitle": "Envie o vídeo da sua câmera, drone ou celular e receba contagens, classificação e relatórios em Excel ou PDF. Sem instalar equipamentos.",
+      "ctaText": "Testar com meu vídeo",
+      "ctaSecondaryText": "Agendar uma demo"
     },
     "features": {
       "heading": "Transforme vídeo em dados acionáveis",
@@ -622,7 +637,7 @@
     "cta": {
       "title": "Descubra o que seus vídeos podem contar",
       "subtitle": "Análise de vídeo potencializada por inteligência artificial.",
-      "ctaText": "Acessar o Analysis"
+      "ctaText": "Agendar uma demo"
     }
   },
   "productsProjects": {
@@ -905,8 +920,8 @@
     "defaultDescriptionShort": "Automação de processos (RPA), Chatbots com IA e desenvolvimento de software sob medida. Soluções profissionais para otimizar processos e reduzir custos.",
     "pages": {
       "home": {
-        "title": "Automação RPA, IA e Software Sob Medida | Robotipy",
-        "description": "Automação RPA com Rocketbot, agentes de IA e desenvolvimento de software sob medida para empresas na América Latina. Reduza custos, erros e tempos com ROI mensurável."
+        "title": "Análise de Vídeo com IA e Agentes de IA para Empresas | Robotipy",
+        "description": "Análise de vídeo com IA nas câmeras que você já tem, agentes de IA que atendem e vendem, software sob medida e automação RPA com Rocketbot."
       },
       "rpa": {
         "title": "RPA com Rocketbot - Automação de Processos | Robotipy",

@@ -21,7 +21,7 @@ export const alternates = (locale) => ({
 });
 
 const contactHref = (origen, additionalInfo) =>
-  `/contact-us?${new URLSearchParams({ servicio: "software", origen, additionalInfo })}`;
+  `/contact-us?${new URLSearchParams({ servicio: "videoanalisis", origen, additionalInfo })}`;
 
 const es = {
   locale: "es",
