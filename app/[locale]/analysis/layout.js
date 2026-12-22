@@ -4,7 +4,7 @@ const META = {
   es: {
     title: "Análisis de Video con Inteligencia Artificial | Robotipy Analysis",
     description:
-      "Extrae insights automatizados de tus grabaciones con IA. Análisis de video inteligente para empresas.",
+      "Sube el video de tu cámara, dron o celular y recibe conteos y reportes en Excel o PDF. Para empresas, a USD 7 por hora de video y sin instalar equipos.",
   },
   en: {
     title: "Video Analysis with Artificial Intelligence | Robotipy Analysis",
