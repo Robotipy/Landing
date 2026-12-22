@@ -7,7 +7,7 @@ import ButtonMain from "@/components/ButtonMain";
 
 // Plantilla de las páginas de servicio de software por intención y país
 // (desarrollo-software/chile, desarrollo-software/argentina, integracion-erp,
-// automatizacion-de-procesos, lectura-de-patentes).
+// automatizacion-de-procesos, lectura-de-patentes) y de agentes de IA (chatbot).
 // Las FAQ y el JSON-LD salen del mismo array `faqs`.
 const linkCls = "text-accent hover:underline";
 
@@ -60,9 +60,11 @@ const SoftwareServicePage = ({
           ))}
         </nav>
 
-        <div className="mb-4 font-display text-xs font-semibold uppercase tracking-[0.14em] text-accent">
-          {kicker}
-        </div>
+        {kicker && (
+          <div className="mb-4 font-display text-xs font-semibold uppercase tracking-[0.14em] text-accent">
+            {kicker}
+          </div>
+        )}
         <h1 className="mb-6 font-display text-[clamp(30px,4.5vw,46px)] font-extrabold leading-[1.08] tracking-[-0.02em]">
           {title}
         </h1>

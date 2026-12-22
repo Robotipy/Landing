@@ -256,6 +256,9 @@ export const post = {
         <h2 className={styles.h2}>Lecturas relacionadas</h2>
         <ul className={styles.ul}>
           <li className={styles.li}>
+            <IntLink href="/es/chatbot">Agentes de IA para empresas</IntLink>
+          </li>
+          <li className={styles.li}>
             <IntLink href="/blog/idp-procesamiento-inteligente-de-documentos">
               IDP: procesamiento inteligente de documentos
             </IntLink>

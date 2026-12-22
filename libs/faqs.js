@@ -69,32 +69,28 @@ export const automationFaqs = [
 
 export const chatbotFaqs = [
   {
-    q: "¿Qué tan seguros están los datos en un chatbot de Robotipy?",
-    a: "Las conversaciones se transmiten cifradas y el chatbot solo consulta las fuentes de información que tu empresa autoriza. Los accesos a sistemas internos se configuran con permisos acotados a lo que el chatbot necesita responder.",
+    q: "¿Qué diferencia hay entre un chatbot y un agente de IA?",
+    a: "Un chatbot tradicional sigue un menú o respuestas escritas de antemano. Un agente de IA entiende la pregunta en lenguaje natural, busca la información en tus documentos o sistemas y puede ejecutar acciones autorizadas, como registrar un reclamo o derivar a una persona.",
   },
   {
-    q: "¿Los datos de mi empresa se usan para entrenar la IA del chatbot?",
-    a: "No. Los modelos que usamos están alojados en Azure, y la información de tu empresa se usa para que el chatbot responda, no para entrenar esos modelos.",
+    q: "¿Cuánto cuesta un agente de IA para una empresa?",
+    a: "Depende de cuántos sistemas consulta, si ejecuta acciones o solo responde y cuántas conversaciones atiende al mes. El diagnóstico inicial no se cobra, y la propuesta separa la construcción, la plataforma y el consumo mensual.",
   },
   {
-    q: "¿Qué fuentes de información puede consultar un chatbot con IA?",
-    a: "Un chatbot con IA de Robotipy puede consultar documentos PDF, bases de datos, tickets de soporte y sitios web, entre otras fuentes, además de sistemas como un ERP o un CRM cuando se integran.",
-  },
-  {
-    q: "¿Qué pasa si el chatbot no conoce la respuesta?",
-    a: "El chatbot deriva la conversación a una persona de tu equipo cuando la consulta es compleja o no tiene información suficiente para responder, para que el cliente siempre reciba ayuda.",
-  },
-  {
-    q: "¿Con qué sistemas se integra un chatbot de Robotipy?",
-    a: "Con ERP como SAP, Oracle y Microsoft Dynamics, con plataformas CRM y con plataformas de comercio electrónico, para que el chatbot responda con datos reales de tu empresa en vez de respuestas fijas.",
-  },
-  {
-    q: "¿Cuánto demora implementar un chatbot con IA?",
+    q: "¿Cuánto demora implementar un agente de IA?",
     a: "Típicamente de 2 a 4 semanas desde el descubrimiento inicial hasta el lanzamiento. El plazo depende sobre todo de cuántas fuentes de información y cuántos sistemas hay que integrar.",
   },
   {
-    q: "¿Se pueden personalizar las respuestas de un chatbot con IA?",
-    a: "Sí. El chatbot se configura con los datos y la terminología de tu empresa para que responda con precisión y con el tono de tu marca.",
+    q: "¿Qué pasa si el agente no conoce la respuesta?",
+    a: "Deriva la conversación a una persona de tu equipo cuando la consulta es compleja o no tiene información suficiente para responder, para que el cliente siempre reciba ayuda.",
+  },
+  {
+    q: "¿Con qué sistemas se integra?",
+    a: "Con ERP como SAP, Oracle y Microsoft Dynamics, con plataformas CRM y con plataformas de comercio electrónico. También puede consultar documentos PDF, bases de datos, tickets de soporte y sitios web.",
+  },
+  {
+    q: "¿Qué acceso tiene el agente a los datos de mi empresa?",
+    a: "Solo consulta las fuentes que tu empresa autoriza, con permisos acotados a lo que necesita responder. Antes de partir revisamos contigo qué proveedores de IA procesan la información y en qué condiciones.",
   },
 ];
 

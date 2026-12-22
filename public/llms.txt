@@ -9,7 +9,7 @@
 
 ## Servicios
 - RPA: https://www.robotipy.com/es/rpa
-- Chatbots: https://www.robotipy.com/es/chatbot
+- Agentes de IA para empresas: https://www.robotipy.com/es/chatbot
 - Automatizacion de procesos: https://www.robotipy.com/es/automation
 - Desarrollo de software: https://www.robotipy.com/es/desarrollo-software
 - Capacitaciones: https://www.robotipy.com/es/capacitaciones
