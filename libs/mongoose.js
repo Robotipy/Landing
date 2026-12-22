@@ -15,10 +15,7 @@ const connectMongo = async () => {
   }
 
   try {
-    return await mongoose.connect(process.env.MONGODB_URI, {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
-    });
+    return await mongoose.connect(process.env.MONGODB_URI);
   } catch (e) {
     console.error("Mongoose Client Error: " + e.message);
     return null;
