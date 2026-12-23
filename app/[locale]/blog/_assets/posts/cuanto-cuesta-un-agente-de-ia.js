@@ -175,8 +175,8 @@ export const post = {
           <strong className={styles.strong}>USD 2.000 y 12.000</strong> de
           construcción. Uno conectado al ERP o al CRM parte cerca de{" "}
           <strong className={styles.strong}>USD 8.000</strong> y puede pasar de
-          USD 40.000. A eso se suma un costo mensual que casi siempre queda en
-          letra chica.
+          USD 40.000. A eso se suma un costo mensual, que conviene pedir por
+          separado.
         </p>
         <p className={styles.p}>
           Abajo están las cifras con su fuente, el cálculo del consumo mensual y
@@ -231,8 +231,8 @@ export const post = {
         <h2 className={styles.h2}>2. El consumo mensual: WhatsApp y el modelo de IA</h2>
         <h3 className={styles.h3}>Lo que cobra WhatsApp</h3>
         <p className={styles.p}>
-          Muchas guías todavía dicen que responder dentro de las 24 horas es
-          gratis. Eso cambió el 1 de octubre de 2026. Según la{" "}
+          Hasta septiembre de 2026, responder a un cliente dentro de las 24
+          horas no se cobraba. Eso cambió el 1 de octubre. Según la{" "}
           <ExtLink href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing">
             documentación de Meta
           </ExtLink>
