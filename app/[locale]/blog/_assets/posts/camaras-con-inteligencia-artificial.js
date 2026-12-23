@@ -12,10 +12,16 @@ const IntLink = ({ href, children }) => (
   </Link>
 );
 
+const ExtLink = ({ href, children }) => (
+  <a href={href} className={linkCls} target="_blank" rel="noopener noreferrer">
+    {children}
+  </a>
+);
+
 const faqs = [
   {
     q: "¿Cuánto cuesta una cámara con inteligencia artificial?",
-    a: "Varía mucho según la marca, la resolución y las funciones de analítica, y suele costar bastante más que una cámara equivalente sin analítica. Más que el precio por cámara, conviene calcular el costo total: equipos, instalación, licencias y el tiempo de quien va a revisar los resultados.",
+    a: "En Chile hay cámaras IP con detección de personas y vehículos desde unos $95.000 por unidad. Un sistema instalado para una empresa con analítica de IA parte cerca de $3.500.000, según un integrador local. Al precio del equipo hay que sumar instalación, licencias y el tiempo de quien revisa los resultados.",
   },
   {
     q: "¿La IA reemplaza a quien mira las cámaras?",
@@ -42,14 +48,38 @@ const caminos = [
   ["Análisis del video grabado", "Subes el video y recibes datos", "Estudios, mediciones y reportes de gestión", "No da alertas en el momento"],
 ];
 
+const precios = [
+  {
+    que: "Una cámara IP de 4 MP con IA",
+    precio: "$95.000 en oferta, $118.000 normal",
+    incluye: "Solo el equipo. Detecta personas y vehículos, cruce de línea y merodeo",
+    fuente: "Foston",
+    url: "https://foston.cl/producto/5236/",
+  },
+  {
+    que: "Agregar analítica a 8 a 16 cámaras",
+    precio: "$1.500.000 a $4.000.000",
+    incluye: "La analítica de video, sin el monitoreo mensual. Muchas veces se aprovechan las cámaras actuales",
+    fuente: "Vigías Seguridad",
+    url: "https://www.vigiaseguridad.cl/blog/cctv-inteligencia-artificial-chile-costo-beneficios",
+  },
+  {
+    que: "Sistema para empresa con analítica de IA",
+    precio: "Desde $3.500.000",
+    incluye: "Sistema básico con IA. Sin IA, el mismo integrador parte en $1.500.000",
+    fuente: "Branner",
+    url: "https://brannerchile.cl/instalacion-de-camaras-de-seguridad/",
+  },
+];
+
 const slug = "camaras-con-inteligencia-artificial";
 
 export const post = {
   slug,
   locale: "es",
-  title: "Cámaras con IA: ¿comprar nuevas o agregar inteligencia artificial a las que ya tienes?",
+  title: "Cámaras con IA para empresas: precios en Chile y cuándo no comprar",
   description:
-    "Tres formas de sumar inteligencia artificial a la videovigilancia de una empresa: cámaras nuevas con IA, un grabador con IA o analizar el video grabado. Cuándo conviene cada una y cómo decidir.",
+    "Cuánto cuestan las cámaras con inteligencia artificial en Chile y cuándo conviene comprar nuevas, sumar un grabador con IA o analizar el video que ya grabas.",
   keywords: [
     "cámaras con inteligencia artificial",
     "cámaras con ia para negocios",
@@ -62,6 +92,7 @@ export const post = {
   ],
   author: authors.find((author) => author.slug === authorSlugs.DaniloToro),
   publishedAt: "2026-11-17",
+  updatedAt: "2026-12-23",
   image: {
     src: thumbnail,
     urlRelative: "/blog/camaras-con-inteligencia-artificial/header.jpeg",
@@ -117,6 +148,52 @@ export const post = {
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section className="space-y-3">
+        <h2 className={styles.h2}>Cuánto cuestan las cámaras con IA en Chile</h2>
+        <p className={styles.p}>
+          Son precios publicados que revisamos el 23 de diciembre de 2026, en
+          pesos chilenos. Las páginas no siempre dicen si incluyen IVA, así que
+          confírmalo al cotizar.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[640px] text-sm">
+            <thead>
+              <tr>
+                <th className={ui.th}>Qué compras</th>
+                <th className={ui.th}>Precio</th>
+                <th className={ui.th}>Qué incluye</th>
+                <th className={ui.th}>Fuente</th>
+              </tr>
+            </thead>
+            <tbody>
+              {precios.map((p) => (
+                <tr key={p.que}>
+                  <td className={`${ui.td} font-semibold text-white`}>{p.que}</td>
+                  <td className={ui.td}>{p.precio}</td>
+                  <td className={ui.td}>{p.incluye}</td>
+                  <td className={ui.td}>
+                    <ExtLink href={p.url}>{p.fuente}</ExtLink>
+                  </td>
+                </tr>
+              ))}
+              <tr>
+                <td className={`${ui.td} font-semibold text-white`}>Analizar video ya grabado</td>
+                <td className={ui.td}>USD 7 por hora de video</td>
+                <td className={ui.td}>Conteos y reportes, sin comprar equipos. No da alertas en el momento</td>
+                <td className={ui.td}>
+                  <IntLink href="/analysis">YOAO, de Robotipy</IntLink>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className={styles.p}>
+          La cámara barata y el sistema instalado no se comparan entre sí: el
+          segundo suma grabador, cableado y configuración. Pide que la
+          cotización separe equipos, instalación, licencias y monitoreo mensual.
+        </p>
       </section>
 
       <section className="space-y-3">
