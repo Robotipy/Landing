@@ -2,12 +2,16 @@ import Image from "next/image";
 import { setRequestLocale } from "next-intl/server";
 import SoftwareServicePage, { PageLink, buildServiceJsonLd } from "@/components/SoftwareServicePage";
 import { chatbotFaqs } from "@/libs/faqs";
+import PostLink from "../blog/_assets/components/PostLink";
 import config from "@/config";
 import melonDemo from "@/public/home-assets/melon-demo.jpg";
 
 // La metadata vive en ./layout.js. La página existe solo en español: el
 // middleware redirige /en y /pt.
 const path = "/chatbot";
+
+// Revalida para activar el enlace a la guía de precios el día que se publica.
+export const revalidate = 3600;
 const siteOrigin = `https://www.${config.domainName.replace(/^www\./, "")}`;
 
 const contactHref = `/contact-us?${new URLSearchParams({
@@ -158,6 +162,13 @@ export default async function AgentesIaPage({ params }) {
                 proyectos de{" "}
                 <PageLink href="/desarrollo-software">software a medida</PageLink>{" "}
                 parten en USD 10.000.
+              </p>
+              <p>
+                Reunimos precios publicados en Chile y Argentina en{" "}
+                <PostLink slug="cuanto-cuesta-un-agente-de-ia">
+                  cuánto cuesta un agente de IA
+                </PostLink>
+                .
               </p>
             </>
           ),
