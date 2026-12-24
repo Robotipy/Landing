@@ -12,6 +12,12 @@ const IntLink = ({ href, children }) => (
   </Link>
 );
 
+const ExtLink = ({ href, children }) => (
+  <a href={href} className={linkCls} target="_blank" rel="noopener noreferrer">
+    {children}
+  </a>
+);
+
 const faqs = [
   {
     q: "¿Tengo que cambiar mis cámaras Hikvision o Dahua para hacer analítica?",
@@ -145,6 +151,31 @@ export const post = {
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section className="space-y-3">
+        <h2 className={styles.h2}>Contar personas con una cámara Hikvision o Dahua</h2>
+        <p className={styles.p}>
+          Las dos marcas tienen cámaras de doble lente hechas para contar
+          personas desde arriba de una puerta. En Chile, el 24 de diciembre de
+          2026, la Dahua IPC-HDW8441XP-3D se publicaba en{" "}
+          <ExtLink href="https://www.megacenter.cl/camara-ip-4mp-conteo-de-personas-wizmind-dahua">
+            $751.174 con IVA
+          </ExtLink>{" "}
+          y la Hikvision DS-2CD6825G0/C-IVS en{" "}
+          <ExtLink href="https://videovision.cl/products/camara-ip-exterior-conteo-ds-2cd6825g0-c-ivs-hikvision">
+            USD 907 con IVA
+          </ExtLink>
+          , esta última agotada. Convienen para un conteo permanente en un
+          acceso.
+        </p>
+        <p className={styles.p}>
+          Si ya tienes cámaras comunes de estas marcas y quieres un dato puntual,
+          como los peaks de una semana o la espera en cajas, puedes analizar esa
+          grabación. En{" "}
+          <PostLink slug="contador-de-personas">contador de personas para tienda: precios y opciones</PostLink>{" "}
+          comparamos ambos caminos con sus costos.
+        </p>
       </section>
 
       <section className="space-y-3">
