@@ -79,6 +79,10 @@ const ui = {
 
 const slug = "lectura-de-patentes-chile";
 
+// El registro guarda este origen en YOAO (acquisitionSource).
+const signupUrl =
+  "https://analysis.robotipy.dev/signup?utm_source=robotipy.com&utm_medium=blog&utm_campaign=patentes";
+
 export const post = {
   slug,
   locale: "es",
@@ -107,13 +111,13 @@ export const post = {
   },
   faq: faqs,
   cta: {
-    titulo: "¿Quieres registrar los vehículos que entran a tu recinto?",
+    titulo: "Prueba si tu cámara sirve para leer patentes",
     texto:
-      "Cuéntanos dónde está el acceso y qué necesitas saber. Revisamos si tu cámara sirve para leer patentes y te proponemos cómo medirlo.",
-    botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=software&origen=blog-patentes&additionalInfo=Me+interesa+la+lectura+de+patentes.",
-    linkLabel: "Visión artificial para empresas e instituciones",
-    linkUrl: "/vision-artificial",
+      "Sube a YOAO un video corto de tu acceso y revisa qué patentes alcanza a leer. Cada empresa tiene 10 minutos de análisis gratis, una sola vez. Después cuesta USD 7 por hora de video.",
+    botonLabel: "Probar con mi video",
+    botonUrl: signupUrl,
+    linkLabel: "Prefiero que lo revisen conmigo",
+    linkUrl: "/contact-us?servicio=videoanalisis&origen=blog-patentes&additionalInfo=Me+interesa+la+lectura+de+patentes.",
   },
   content: (
     <>
@@ -300,6 +304,14 @@ export const post = {
           sistema completo, a USD 7 por hora de video. Abrir barreras o enviar
           alertas en el momento requiere procesar en vivo, y eso lo hacemos como
           proyecto a medida.
+        </p>
+        <p className={styles.p}>
+          Antes de comprar o pagar algo, puedes{" "}
+          <a href={signupUrl} className={linkCls} target="_blank" rel="noopener noreferrer">
+            probar gratis con hasta 10 minutos de tu propio video
+          </a>
+          . Usa un tramo de día y otro de noche, para ver si la luz de tu acceso
+          alcanza.
         </p>
         <p className={styles.p}>
           Si estás evaluando qué comprar, lee también{" "}
