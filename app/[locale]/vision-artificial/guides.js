@@ -4,6 +4,12 @@ import { isPageLive } from "@/libs/schedule";
 // Guías de compra del blog. Las programadas aparecen el día que se publican.
 const guides = [
   {
+    slug: "control-de-estacionamiento-con-camaras",
+    title: "Control de estacionamiento con visión artificial",
+    description:
+      "Barrera, patentes, sensor por plaza o video: qué mide cada opción, cuánto cuesta y cómo calcular la ocupación.",
+  },
+  {
     slug: "como-elegir-empresa-de-vision-artificial",
     title: "Cómo elegir una empresa de visión artificial",
     description:

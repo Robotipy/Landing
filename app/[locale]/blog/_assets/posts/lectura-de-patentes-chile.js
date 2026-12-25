@@ -224,7 +224,7 @@ export const post = {
       <section className="space-y-3">
         <h2 className={styles.h2}>Para qué se usa</h2>
         <ul className={styles.ul}>
-          <li className={styles.li}><strong className={styles.strong}>Estacionamientos:</strong> medir cuánto dura cada estadía y cuántas veces rota cada cupo.</li>
+          <li className={styles.li}><strong className={styles.strong}>Estacionamientos:</strong> medir cuánto dura cada estadía y cuántas veces rota cada cupo. Comparamos barrera, sensores y video en <PostLink slug="control-de-estacionamiento-con-camaras">control de estacionamiento con visión artificial</PostLink>.</li>
           <li className={styles.li}><strong className={styles.strong}>Patios logísticos:</strong> registrar a qué hora entra y sale cada camión y cuánto esperó.</li>
           <li className={styles.li}><strong className={styles.strong}>Condominios y empresas:</strong> llevar un registro de accesos sin anotar a mano.</li>
           <li className={styles.li}><strong className={styles.strong}>Municipios:</strong> controlar los accesos a recintos municipales, como un vertedero o un parque.</li>
