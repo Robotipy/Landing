@@ -43,7 +43,7 @@ export default function AgTechPage() {
             <div className="px-8 max-w-7xl mx-auto">
                 <div className="flex flex-col text-center w-full mb-12">
                     <h1 className="sm:text-5xl text-4xl font-extrabold title-font mb-4 text-base-content">
-                        Revolución AgTech
+                        Desarrollo de software agropecuario a medida
                     </h1>
                     <p className="lg:w-2/3 mx-auto leading-relaxed text-base text-base-content/80">
                         Llevamos la agricultura de precisión a tu campo. Integramos software a medida, sensores y automatización para enfrentar la crisis hídrica y mejorar la rentabilidad.

@@ -103,6 +103,12 @@ export const post = {
           Escalar automatizaciones a múltiples unidades de negocio requiere planificación. <a href="/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> te ayuda a gestionar recursos, timelines y clientes en un solo lugar.
         </p>
       </section>
+
+      <section className="space-y-3">
+        <p className={styles.p}>
+          Para integrar producción, exportación y finanzas en un mismo sistema, revisa nuestro servicio de <a href="/es/industries/agtech" className="text-cyan-400 hover:underline font-semibold">desarrollo de software agropecuario</a>.
+        </p>
+      </section>
     </>
   ),
 };

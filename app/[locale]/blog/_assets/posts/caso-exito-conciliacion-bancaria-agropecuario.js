@@ -118,6 +118,12 @@ export const post = {
           Coordinar proyectos multi-entidad como este es más fácil con las herramientas correctas. Descubre <a href="/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> para gestionar tus proyectos de automatización.
         </p>
       </section>
+
+      <section className="space-y-3">
+        <p className={styles.p}>
+          Si tu grupo necesita algo más que conciliar bancos, mira cómo trabajamos el <a href="/es/industries/agtech" className="text-cyan-400 hover:underline font-semibold">desarrollo de software agropecuario</a>, desde el riego hasta la trazabilidad.
+        </p>
+      </section>
     </>
   ),
 };

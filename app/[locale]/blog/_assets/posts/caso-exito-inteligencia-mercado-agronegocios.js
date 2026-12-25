@@ -105,6 +105,12 @@ export const post = {
           El bot no reemplazó al analista, le dio la materia prima para que haga su trabajo real: pensar.
         </p>
       </section>
+
+      <section className="space-y-3">
+        <p className={styles.p}>
+          ¿Quieres esos datos dentro de una herramienta propia? Revisa nuestro servicio de <a href="/es/industries/agtech" className="text-cyan-400 hover:underline font-semibold">desarrollo de software agropecuario</a>.
+        </p>
+      </section>
     </>
   ),
 };
