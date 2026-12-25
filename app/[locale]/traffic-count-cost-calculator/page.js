@@ -49,6 +49,30 @@ const benchmarkSource = {
   href: "https://www.aptocoiner.com/blog/traffic-study-cost/",
 };
 
+const systemCosts = [
+  {
+    option: "Permanent AI signal control with cameras",
+    cost: "USD 115,810 per intersection, plus USD 10,050 a year",
+    note: "Vendor estimate for a pilot in Maricopa County, Arizona. It changes signal timing in real time, so it does far more than count.",
+    source: "US DOT, ITS Deployment Evaluation",
+    href: "https://www.itskrs.its.dot.gov/2026-sc00586",
+  },
+  {
+    option: "Commissioned traffic study",
+    cost: "USD 1,500 to 3,500 per intersection",
+    note: "Range given in 2024 by UrbanLogiq, a company that sells an alternative to these studies.",
+    source: "Government Technology",
+    href: "https://www.govtech.com/biz/can-ai-help-agencies-save-money-on-traffic-studies",
+  },
+  {
+    option: "AI analysis of recorded video",
+    cost: "USD 84 for one intersection, 12 hours",
+    note: "YOAO at USD 7 per hour with one fixed camera. Recording the video is not included.",
+    source: "YOAO",
+    href: null,
+  },
+];
+
 const relatedLinks = [
   {
     href: "/how-to-do-a-traffic-count",
@@ -140,6 +164,52 @@ export default function TrafficCountCostCalculatorPage() {
             four hours of video cost USD 28 with YOAO, and a 12-hour count costs USD 84. Video
             analysis costs the same per hour whatever the count length, so the gap grows with every
             hour you add.
+          </p>
+
+          <h2 className="text-2xl lg:text-3xl font-bold text-white mt-12 mb-4">
+            What an AI traffic camera system costs per intersection
+          </h2>
+          <p className="text-white/80 leading-relaxed mb-6">
+            It depends on whether you need equipment working all year or the numbers for one study.
+            Published figures are far apart because they pay for different things:
+          </p>
+          <div className="overflow-x-auto">
+            <table className="table w-full text-white/80">
+              <thead>
+                <tr className="text-white border-white/10">
+                  <th>Option</th>
+                  <th>Published cost</th>
+                  <th>What it covers</th>
+                </tr>
+              </thead>
+              <tbody>
+                {systemCosts.map((s) => (
+                  <tr key={s.option} className="border-white/10">
+                    <td className="font-semibold text-white">{s.option}</td>
+                    <td>{s.cost}</td>
+                    <td>
+                      {s.note}{" "}
+                      {s.href && (
+                        <a
+                          href={s.href}
+                          target="_blank"
+                          rel="noopener nofollow"
+                          className="link link-accent"
+                        >
+                          {s.source}
+                        </a>
+                      )}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-white/80 leading-relaxed mt-6">
+            Permanent hardware makes sense when signals have to react to traffic or you need counts
+            every day. Paying by the hour stops being cheap at that point: one camera running around
+            the clock is about 720 hours a month, or USD 5,040. For a study of a few days, recorded
+            video avoids buying and installing anything.
           </p>
 
           <h2 className="text-2xl lg:text-3xl font-bold text-white mt-12 mb-4">

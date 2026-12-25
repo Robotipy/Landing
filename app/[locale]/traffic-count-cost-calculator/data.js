@@ -65,6 +65,10 @@ export const faqs = [
     a: "It is the sum of every counter's hours in the field plus the office time to clean up the data and build the report. Industry guides put a turning movement count at one intersection, with a 2-hour AM and a 2-hour PM peak, at USD 250 to 450, and a 12-hour count at USD 500 to 900. With YOAO you pay USD 7 per hour of video analyzed, with no fixed fee, and you only need to record.",
   },
   {
+    q: "How much does an AI traffic camera analytics system cost per intersection?",
+    a: "For a permanent system, a vendor estimate published by the US DOT for AI signal control in Maricopa County, Arizona, was USD 115,810 per intersection plus USD 10,050 a year. If you only need counts for a study, analyzing recorded video costs USD 7 per hour with YOAO, so 12 hours at one intersection cost USD 84, not including the recording.",
+  },
+  {
     q: "What video works for a traffic count?",
     a: "Video from a fixed camera, a drone or a phone, in MP4, MOV, AVI or MKV. You mark the approaches and the movements to count on a frame of the video, with no coding. High-altitude drone video and live streams cost USD 14 per hour.",
   },
