@@ -69,9 +69,11 @@ import { post as comoElegirEmpresaDeVisionArtificial } from "./posts/como-elegir
 import { post as controlDeEstacionamientoConCamaras } from "./posts/control-de-estacionamiento-con-camaras.js";
 import { post as comoAutomatizarFacturasArca } from "./posts/como-automatizar-facturas-arca.js";
 import { post as cuantoCuestaUnAgenteDeIa } from "./posts/cuanto-cuesta-un-agente-de-ia.js";
+import { post as agenteDeIaParaWhatsappBusiness } from "./posts/agente-de-ia-para-whatsapp-business.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
+  agenteDeIaParaWhatsappBusiness,
   controlDeEstacionamientoConCamaras,
   cuantoCuestaUnSoftwareAMedida,
   cuantoCuestaUnAgenteDeIa,

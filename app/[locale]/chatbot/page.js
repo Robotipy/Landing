@@ -170,6 +170,13 @@ export default async function AgentesIaPage({ params }) {
                 </PostLink>
                 .
               </p>
+              <p>
+                Si todavía comparas alternativas para WhatsApp, revisa{" "}
+                <PostLink slug="agente-de-ia-para-whatsapp-business">
+                  el agente de Meta, una plataforma, n8n o un agente a medida
+                </PostLink>
+                .
+              </p>
             </>
           ),
         },
