@@ -280,6 +280,10 @@ const es = {
       a: "Con YOAO subes el video y tienes resultados el mismo día. Un proyecto a medida parte con un piloto sobre videos grabados de 2 a 4 semanas, y la implementación en terreno, con cámaras, integración y marcha blanca, toma 2 a 4 meses según la cantidad de puntos de captura.",
     },
     {
+      q: "¿Qué plataforma de análisis de video con IA sirve para una planta industrial?",
+      a: "Depende de si necesitas un dato o una alerta. Para medir algo con video ya grabado, como uso de casco en un turno, tránsito de grúas, tiempos de carga en un andén o conteo de camiones, sirve una plataforma donde subes el video y recibes el resultado: en YOAO cuesta USD 7 por hora de video y no exige instalar equipos. Para avisar en el momento, por ejemplo cuando alguien entra a una zona restringida, hace falta un proyecto con análisis en vivo conectado a tus cámaras. Y para inspeccionar producto en la línea se necesita cámara industrial con iluminación controlada. Pide siempre una prueba con tus propios videos antes de contratar.",
+    },
+    {
       q: "¿Pueden analizar el video de mis cámaras en vivo?",
       a: "Sí, como proyecto a medida. Conectamos tus cámaras para procesar el video mientras se graba y enviar alertas en el momento, por ejemplo cuando alguien entra sin casco a una zona o cuando una fila supera un largo definido. El análisis en vivo se cotiza aparte, porque procesa video de forma continua. Si lo que necesitas es un estudio o una medición, YOAO trabaja sobre video grabado y entrega resultados el mismo día.",
     },
