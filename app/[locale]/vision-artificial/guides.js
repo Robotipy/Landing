@@ -4,6 +4,12 @@ import { isPageLive } from "@/libs/schedule";
 // Guías de compra del blog. Las programadas aparecen el día que se publican.
 const guides = [
   {
+    slug: "analisis-de-video-con-drones",
+    title: "Análisis de video con drones e IA",
+    description:
+      "Aforos, giros en rotondas y estacionamientos desde una toma de dron: qué entrega, cuánto cuesta y qué permisos pide el vuelo.",
+  },
+  {
     slug: "control-de-estacionamiento-con-camaras",
     title: "Control de estacionamiento con visión artificial",
     description:

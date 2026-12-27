@@ -70,9 +70,11 @@ import { post as controlDeEstacionamientoConCamaras } from "./posts/control-de-e
 import { post as comoAutomatizarFacturasArca } from "./posts/como-automatizar-facturas-arca.js";
 import { post as cuantoCuestaUnAgenteDeIa } from "./posts/cuanto-cuesta-un-agente-de-ia.js";
 import { post as agenteDeIaParaWhatsappBusiness } from "./posts/agente-de-ia-para-whatsapp-business.js";
+import { post as analisisDeVideoConDrones } from "./posts/analisis-de-video-con-drones.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
+  analisisDeVideoConDrones,
   agenteDeIaParaWhatsappBusiness,
   controlDeEstacionamientoConCamaras,
   cuantoCuestaUnSoftwareAMedida,
