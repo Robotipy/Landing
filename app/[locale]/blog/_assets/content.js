@@ -71,9 +71,11 @@ import { post as comoAutomatizarFacturasArca } from "./posts/como-automatizar-fa
 import { post as cuantoCuestaUnAgenteDeIa } from "./posts/cuanto-cuesta-un-agente-de-ia.js";
 import { post as agenteDeIaParaWhatsappBusiness } from "./posts/agente-de-ia-para-whatsapp-business.js";
 import { post as analisisDeVideoConDrones } from "./posts/analisis-de-video-con-drones.js";
+import { post as agenteDeIaParaSap } from "./posts/agente-de-ia-para-sap.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
+  agenteDeIaParaSap,
   analisisDeVideoConDrones,
   agenteDeIaParaWhatsappBusiness,
   controlDeEstacionamientoConCamaras,

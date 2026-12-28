@@ -177,6 +177,13 @@ export default async function AgentesIaPage({ params }) {
                 </PostLink>
                 .
               </p>
+              <p>
+                Y si tu ERP es SAP, lee antes{" "}
+                <PostLink slug="agente-de-ia-para-sap">
+                  qué permite SAP y cuatro formas de tener un agente de IA
+                </PostLink>
+                .
+              </p>
             </>
           ),
         },
