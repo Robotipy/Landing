@@ -33,6 +33,10 @@ const faqs = [
     a: "Solo registra lo que calza con reglas acordadas de antemano. Marca como conciliados los movimientos que tienen un calce único por monto, referencia, fecha, RUT o CUIT, y contabiliza partidas repetitivas, como comisiones e impuestos bancarios, según reglas que aprueba contabilidad. Los movimientos ambiguos o sin contraparte quedan como excepción para que los revise una persona, con el motivo anotado y un registro de cada acción del robot.",
   },
   {
+    q: "¿Qué software de conciliación bancaria hay en Chile?",
+    a: "Tres opciones con conexión a bancos y al SII son Chipax, desde UF 2 más IVA al mes, Clay, desde UF 3 más IVA al mes, y Buk Finanzas, que se cotiza (precios publicados al 28 de diciembre de 2026). Sirven sobre todo si trabajas fuera de un ERP o con uno que ya integran. Si el resultado debe quedar contabilizado en un ERP que no alcanzan, o un banco no está en su lista, se evalúa un robot o una integración.",
+  },
+  {
     q: "¿Cuánto cuesta automatizar la conciliación bancaria con Robotipy?",
     a: "El desarrollo de un proyecto RPA en Robotipy cuesta en promedio USD 6.000 (2026) e incluye un mes de trabajo y la marcha blanca. La licencia de Rocketbot, de USD 2.640, solo se cobra si la empresa no tiene una propia, y el soporte mensual es opcional desde USD 300. En una conciliación, el precio depende de cuántos bancos participan, del canal que use cada uno y de la complejidad de las reglas de calce. El diagnóstico inicial no se cobra.",
   },
@@ -150,6 +154,27 @@ const ventas = [
   },
 ];
 
+const softwareChile = [
+  {
+    nombre: "Chipax",
+    precio: "Desde UF 2 más IVA al mes con pago anual (plan Emprende, 1 cuenta corriente)",
+    conecta: "SII y bancos. Integraciones publicadas con Bsale, Buk y Talana, más una API",
+    ojo: "Es un espejo del SII y del banco: lo que cambias en Chipax no vuelve a ellos",
+  },
+  {
+    nombre: "Clay",
+    precio: "Desde UF 3 más IVA al mes (plan Pyme)",
+    conecta: "SII, 10 bancos chilenos, Mercado Pago y Transbank. No cobra extra por cada RUT",
+    ojo: "Para llevar lo conciliado a tu ERP o a SAP se usa su API, con el consultor de tu ERP",
+  },
+  {
+    nombre: "Buk Finanzas",
+    precio: "No publica precio, se cotiza",
+    conecta: "SII, 5 bancos y ERP como Softland, SAP Business One, NetSuite, Dynamics, Defontana y Odoo",
+    ojo: "No reemplaza la contabilidad. Pide ver en la demo la integración con tu ERP",
+  },
+];
+
 const ExtLink = ({ href, children }) => (
   <a href={href} className={linkCls} target="_blank" rel="noopener noreferrer">
     {children}
@@ -173,7 +198,7 @@ export const post = {
   locale: "es",
   title: "Cómo automatizar la conciliación bancaria en Chile y Argentina",
   description:
-    "Cómo un robot cruza cartolas, extractos y liquidaciones de tarjetas (Getnet, Mercado Pago, Transbank) con SAP, Defontana o Finnegans, y deja solo las excepciones.",
+    "Software de conciliación (Chipax, Clay, Buk) o un robot: precios, cuándo sirve cada uno y cómo cruzar cartolas y ventas de Getnet o Transbank con tu ERP.",
   keywords: [
     "automatizar conciliación bancaria",
     "conciliación bancaria automática Chile",
@@ -182,6 +207,7 @@ export const post = {
     "automatizar cartolas bancarias",
     "RPA conciliación bancaria ERP",
     "conciliación de tarjetas Getnet ERP",
+    "software de conciliación bancaria Chile",
   ],
   categories: [
     categories.find((category) => category.slug === categorySlugs.fintech),
@@ -189,7 +215,7 @@ export const post = {
   ],
   author: authors.find((author) => author.slug === authorSlugs.DaniloToro),
   publishedAt: "2026-10-09",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-28",
   image: {
     src: thumbnail,
     urlRelative: "/blog/como-automatizar-la-conciliacion-bancaria/header.jpeg",
@@ -201,7 +227,7 @@ export const post = {
     texto:
       "Cuéntanos cuántos bancos, cuentas y movimientos manejas, y te decimos qué canal conviene para cada banco y si el robot se paga.",
     botonLabel: "Evaluar mi conciliación",
-    botonUrl: "/contact-us",
+    botonUrl: "/contact-us?servicio=automatizacion&origen=blog-conciliacion",
     linkLabel: "Cuánto cuesta automatizar un proceso",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },
@@ -555,6 +581,70 @@ export const post = {
             caso de cartolas y factoring en viticultura
           </IntLink>
           .
+        </p>
+      </section>
+
+      <section className="space-y-3" id="software-de-conciliacion-chile">
+        <h2 className={styles.h2}>
+          ¿Software de conciliación bancaria o un robot? Opciones en Chile
+        </h2>
+        <p className={styles.p}>
+          Si llevas las finanzas fuera de un ERP o tu ERP es uno que estos
+          productos ya integran, parte por un software por suscripción. Cuesta
+          una fracción de un proyecto y se activa sin desarrollo. El robot
+          conviene cuando el asiento tiene que quedar escrito en un ERP que el
+          software no alcanza, cuando un banco no está en su lista o cuando el
+          calce depende de reglas propias de tu negocio.
+        </p>
+        <div className="overflow-x-auto">
+          <table className={ui.table}>
+            <thead>
+              <tr>
+                <th className={ui.th}>Software</th>
+                <th className={ui.th}>Precio publicado</th>
+                <th className={ui.th}>Con qué se conecta</th>
+                <th className={ui.th}>Qué revisar</th>
+              </tr>
+            </thead>
+            <tbody>
+              {softwareChile.map((o) => (
+                <tr key={o.nombre}>
+                  <td className={`${ui.td} font-semibold text-white`}>
+                    {o.nombre}
+                  </td>
+                  <td className={ui.td}>{o.precio}</td>
+                  <td className={ui.td}>{o.conecta}</td>
+                  <td className={ui.td}>{o.ojo}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className={styles.p}>
+          Los datos salen de los sitios de{" "}
+          <ExtLink href="https://www.chipax.com/precios">Chipax</ExtLink>,{" "}
+          <ExtLink href="https://www.clay.cl/precios">Clay</ExtLink> y{" "}
+          <ExtLink href="https://www.buk.cl/precios">Buk</ExtLink>, revisados el
+          28 de diciembre de 2026. Robotipy no vende ninguno de los tres.
+          Confirma los bancos y el precio con cada proveedor, porque cambian.
+        </p>
+        <h3 className={styles.h3}>
+          Si facturas por proyecto y te llegan depósitos sin identificar
+        </h3>
+        <p className={styles.p}>
+          Es lo habitual en consultoras y empresas de servicios: el cliente paga
+          un avance, junta dos facturas en una transferencia o deposita desde
+          otro RUT. Antes de elegir un producto, pide que te muestren tres cosas
+          con tus propias cartolas: si propone el calce por RUT y monto contra
+          las facturas emitidas en el SII, si acepta un depósito que paga varias
+          facturas o una parte de una, y si puedes guardar el centro de costo o
+          el proyecto. El último punto decide si el cierre queda listo o si
+          alguien tiene que rehacerlo en una planilla.
+        </p>
+        <p className={styles.p}>
+          Ningún producto adivina un depósito sin referencia. Pedir el número de
+          factura en la glosa de la transferencia reduce más pendientes que
+          cambiar de herramienta.
         </p>
       </section>
 
