@@ -4,7 +4,7 @@ import { useMemo } from "react";
 import { useTranslations } from "next-intl";
 import { usePathname, useRouter } from "next/navigation";
 import Image from "next/image";
-import ClientForm from "@/components/ClientForm";
+import ClientForm, { trackGa4 } from "@/components/ClientForm";
 import config from "@/config";
 import logo from "@/app/icon.png";
 
@@ -95,6 +95,8 @@ export default function ContactUsContent({ query }) {
   const showChooser = !submitted && !fromAds && !CHOOSER_OPTIONS.includes(servicioParam);
 
   const pickService = (key) => {
+    // Mide si la visita se va antes de elegir o ya con el formulario a la vista.
+    trackGa4("contact_service_pick", { interest: key });
     const params = new URLSearchParams(searchParams.toString());
     params.set("servicio", key);
     router.replace(`${pathname}?${params.toString()}`, { scroll: false });

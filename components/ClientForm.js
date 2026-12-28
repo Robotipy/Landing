@@ -49,7 +49,7 @@ function trackGoogleAdsLead(email, phone) {
  *  evento clave que cuenta leads; contact_form_step mide en qué paso se cae
  *  la gente. Si gtag aún no cargó, se encola en dataLayer. */
 const GA4_ID = "G-BL178EBQYH";
-function trackGa4(eventName, params = {}) {
+export function trackGa4(eventName, params = {}) {
   if (typeof window === "undefined") return;
   window.dataLayer = window.dataLayer || [];
   if (typeof window.gtag !== "function") {
@@ -82,6 +82,9 @@ const ClientForm = ({ extraStyle, initialValues = {} }) => {
   const t = useTranslations("clientForm");
   const searchParams = useSearchParams();
   const showInvestmentField = searchParams?.get("sd") === "true";
+  // ?origen= identifica la página del sitio que trajo la visita (blog-patentes,
+  // agentes-ia, etc.). Viaja en el correo del lead y en generate_lead.
+  const origen = (searchParams?.get("origen") || "").slice(0, 80);
 
   const [formData, setFormData] = useState({
     name: initialValues.name || "",
@@ -205,6 +208,7 @@ const ClientForm = ({ extraStyle, initialValues = {} }) => {
       website: normalizedWebsite,
       interest: interestLabel,
       eventId,
+      origen,
       attribution: getAttribution(),
     };
 
@@ -216,6 +220,7 @@ const ClientForm = ({ extraStyle, initialValues = {} }) => {
         trackGa4("generate_lead", {
           lead_source: "contact_form",
           interest: formData.interest || "sin_elegir",
+          origen: origen || "sin_origen",
           value: 1,
           currency: "CLP",
           transport_type: "beacon",

@@ -66,6 +66,7 @@ export async function POST(req) {
             <p><strong>Información Adicional:</strong> ${escapeHtml(body.additionalInfo) || 'No proporcionado'}</p>
             ${canInvestText ? `<p><strong>Capacidad de Inversión (desde USD 10.000):</strong> ${canInvestText}</p>` : ''}
             <p><strong>Origen:</strong> ${escapeHtml(origenText)}</p>
+            ${body.origen ? `<p><strong>Página de origen:</strong> ${escapeHtml(String(body.origen).slice(0, 80))}</p>` : ''}
             ${primerToque ? `<p><strong>Primer contacto:</strong> ${escapeHtml(primerToque)}</p>` : ''}
             <p><strong>Fecha:</strong> ${new Date().toLocaleString('es-CL', { timeZone: 'America/Santiago' })}</p>
           </div>
