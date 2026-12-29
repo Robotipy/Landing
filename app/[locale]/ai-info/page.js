@@ -102,7 +102,7 @@ export default function AIInfoPage() {
                     <a href="/es/rpa-administrado" className="text-accent hover:underline">Robots RPA, construcción y mantención</a>
                   </h3>
                   <p className="text-text-light dark:text-text-dark leading-relaxed">
-                    Con Rocketbot, UiPath, Power Automate y Python. Un proceso cuesta en promedio USD 6.000, con un mes de trabajo y la marcha blanca. El soporte mensual es opcional, desde USD 300. La licencia de Rocketbot (USD 2.640) se suma solo si la empresa no tiene una.
+                    Con Rocketbot, UiPath, Power Automate y Python. Un proceso cuesta en promedio USD 6.000, con un mes de trabajo, un mes de marcha blanca y 2 meses de garantía. El soporte mensual es opcional, desde USD 300. La licencia de Rocketbot (USD 2.640) se suma solo si la empresa no tiene una.
                   </p>
                 </div>
                 <div>
@@ -180,28 +180,17 @@ export default function AIInfoPage() {
 
             <section className="mb-12">
               <h2 className="text-3xl font-bold text-text-primary dark:text-text-primary-dark mb-4">
-                Clientes y Partners
+                Clientes y partners
               </h2>
               <p className="text-text-light dark:text-text-dark leading-relaxed mb-4">
-                Robotipy trabaja con empresas líderes en diversos países y sectores. Algunos de nuestros clientes y partners incluyen:
+                Entre los clientes de Robotipy están Promet y Mitta, en Chile. Es
+                Platinum Partner de Rocketbot. Los demás proyectos se describen
+                por industria en los{" "}
+                <a href="/es/success-cases" className="text-accent hover:underline">
+                  casos de éxito
+                </a>
+                .
               </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <ul className="list-disc list-inside space-y-2 text-text-light dark:text-text-dark">
-                  <li>Novagric - España</li>
-                  <li>Kabeli - Chile</li>
-                  <li>Marketers Group - España</li>
-                  <li>Rocketbot RPA - Partner Oficial en Latinoamérica</li>
-                  <li>Minuto Verde - Chile</li>
-                  <li>Grupo Delirio - Chile</li>
-                </ul>
-                <ul className="list-disc list-inside space-y-2 text-text-light dark:text-text-dark">
-                  <li>Digital Bank - Chile</li>
-                  <li>Mitta - Chile</li>
-                  <li>Cerezo Software - Uruguay</li>
-                  <li>Interact Solutions - Latinoamérica</li>
-                  <li>Grupo Cintac - Chile</li>
-                </ul>
-              </div>
             </section>
 
             <section className="mb-12">
