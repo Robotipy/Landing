@@ -107,9 +107,6 @@ const santiago = [
 
 const slug = "control-de-estacionamiento-con-camaras";
 
-const signupUrl =
-  "https://analysis.robotipy.dev/signup?utm_source=robotipy.com&utm_medium=blog&utm_campaign=estacionamientos";
-
 export const post = {
   slug,
   locale: "es",
@@ -136,13 +133,13 @@ export const post = {
   },
   faq: faqs,
   cta: {
-    titulo: "Prueba con un video de tu estacionamiento",
+    titulo: "¿Quieres medir la ocupación de tu estacionamiento?",
     texto:
-      "Sube a YOAO unos minutos grabados desde un punto alto y revisa qué autos detecta. Cada empresa tiene 10 minutos de análisis gratis, una sola vez. Después cuesta USD 7 por hora de video.",
-    botonLabel: "Probar con mi video",
-    botonUrl: signupUrl,
-    linkLabel: "Prefiero que lo revisen conmigo",
-    linkUrl: "/contact-us?servicio=videoanalisis&origen=blog-estacionamientos&additionalInfo=Quiero+medir+la+ocupaci%C3%B3n+de+un+estacionamiento.",
+      "Cuéntanos cuántas plazas tienes y qué cámaras hay. En una reunión de 30 minutos, sin costo, revisamos un video tuyo y te decimos qué se puede medir. El análisis cuesta USD 7 por hora de video.",
+    botonLabel: "Revisar mi caso",
+    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-estacionamientos&additionalInfo=Quiero+medir+la+ocupaci%C3%B3n+de+un+estacionamiento.",
+    linkLabel: "Visión artificial para empresas",
+    linkUrl: "/vision-artificial",
   },
   content: (
     <>

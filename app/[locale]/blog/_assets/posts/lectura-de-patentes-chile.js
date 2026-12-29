@@ -79,9 +79,8 @@ const ui = {
 
 const slug = "lectura-de-patentes-chile";
 
-// El registro guarda este origen en YOAO (acquisitionSource).
-const signupUrl =
-  "https://analysis.robotipy.dev/signup?utm_source=robotipy.com&utm_medium=blog&utm_campaign=patentes";
+const contactUrl =
+  "/contact-us?servicio=videoanalisis&origen=blog-patentes&additionalInfo=Me+interesa+la+lectura+de+patentes.";
 
 export const post = {
   slug,
@@ -111,13 +110,13 @@ export const post = {
   },
   faq: faqs,
   cta: {
-    titulo: "Prueba si tu cámara sirve para leer patentes",
+    titulo: "¿Tu cámara sirve para leer patentes?",
     texto:
-      "Sube a YOAO un video corto de tu acceso y revisa qué patentes alcanza a leer. Cada empresa tiene 10 minutos de análisis gratis, una sola vez. Después cuesta USD 7 por hora de video.",
-    botonLabel: "Probar con mi video",
-    botonUrl: signupUrl,
-    linkLabel: "Prefiero que lo revisen conmigo",
-    linkUrl: "/contact-us?servicio=videoanalisis&origen=blog-patentes&additionalInfo=Me+interesa+la+lectura+de+patentes.",
+      "Cuéntanos dónde está tu acceso y qué cámara tienes. En una reunión de 30 minutos, sin costo, revisamos un video tuyo y te decimos si alcanza o qué habría que cambiar. El análisis cuesta USD 7 por hora de video.",
+    botonLabel: "Revisar mi caso",
+    botonUrl: contactUrl,
+    linkLabel: "Sistema de lectura de patentes",
+    linkUrl: "/lectura-de-patentes",
   },
   content: (
     <>
@@ -306,12 +305,11 @@ export const post = {
           proyecto a medida.
         </p>
         <p className={styles.p}>
-          Antes de comprar o pagar algo, puedes{" "}
-          <a href={signupUrl} className={linkCls} target="_blank" rel="noopener noreferrer">
-            probar gratis con hasta 10 minutos de tu propio video
-          </a>
-          . Usa un tramo de día y otro de noche, para ver si la luz de tu acceso
-          alcanza.
+          Antes de comprar o pagar algo,{" "}
+          <IntLink href={contactUrl}>
+            pídenos que revisemos un video de tu acceso
+          </IntLink>
+          . Trae un tramo de día y otro de noche, para ver si la luz alcanza.
         </p>
         <p className={styles.p}>
           Si estás evaluando qué comprar, lee también{" "}
