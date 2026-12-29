@@ -27,6 +27,10 @@ const faqs = [
     a: "Las más evaluadas son Rocketbot, que cobra por automatizaciones en paralelo y no por robot (plan Entry de USD 7.990 al año con 5 en paralelo); Microsoft Power Automate, con robots desatendidos a USD 150 por robot al mes en pago anual; y herramientas de código abierto como Robot Framework, con licencia gratis pero orquestación y soporte a tu cargo. Para procesos entre aplicaciones con API, n8n o Make pueden bastar sin RPA.",
   },
   {
+    q: "Quiero dejar UiPath, pero no tengo equipo para hacer los robots. ¿Quién me ayuda?",
+    a: "Una empresa que construya los robots y se quede a cargo de mantenerlos. En Robotipy lo hacemos con Rocketbot, UiPath y Power Automate en Chile y Argentina: cada proceso cuesta en promedio USD 6.000 y el soporte mensual, opcional, parte en USD 300. Antes de migrar conviene un inventario de los robots actuales, porque algunos salen más baratos si se mantienen donde están.",
+  },
+  {
     q: "¿Puedo migrar mis robots de UiPath a Rocketbot?",
     a: "No hay una conversión automática entre las dos plataformas: los flujos se reconstruyen. Lo que sí se reutiliza es el trabajo de análisis, la documentación del proceso, las reglas de negocio y los casos de prueba. Conviene migrar primero un proceso de volumen medio y medir el resultado antes de mover el resto.",
   },
@@ -116,7 +120,7 @@ export const post = {
     texto:
       "Revisamos sin costo tu proceso y te decimos qué herramienta conviene, cuánto costaría y si de verdad justifica automatizarlo.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/contact-us?servicio=automatizacion&origen=blog-rocketbot-uipath",
     linkLabel: "Cuánto cuesta automatizar un proceso",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },
@@ -364,6 +368,34 @@ export const post = {
             por qué elegir Rocketbot
           </IntLink>{" "}
           explicamos sus diferencias técnicas con más calma.
+        </p>
+      </section>
+
+      <section id="sin-equipo" className="space-y-3 scroll-mt-24">
+        <h2 className={styles.h2}>
+          Si no tienes equipo para hacer los robots
+        </h2>
+        <p className={styles.p}>
+          Entonces la licencia es la segunda decisión. La primera es quién los
+          construye y quién responde cuando fallan. Una plataforma gratuita sale
+          cara si nadie en tu empresa puede arreglarla un lunes a las ocho.
+        </p>
+        <p className={styles.p}>
+          Pide a cada proveedor dos números separados: cuánto cuesta construir o
+          migrar cada proceso y cuánto se paga al mes por monitorearlo y
+          ajustarlo. Con nosotros, construir cuesta en promedio USD 6.000 por
+          proceso y el soporte parte en USD 300 al mes. Un presupuesto de USD 500
+          mensuales alcanza para operar algunos robots, pero no para pagar
+          además la migración.
+        </p>
+        <p className={styles.p}>
+          Trabajamos con Rocketbot, UiPath y Power Automate, así que se puede
+          mantener lo que ya funciona y mover solo lo que se paga. El detalle de
+          qué incluye está en{" "}
+          <IntLink href="/rpa-administrado">
+            hacemos y mantenemos los robots de tu empresa
+          </IntLink>
+          .
         </p>
       </section>
 

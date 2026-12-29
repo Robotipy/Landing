@@ -240,6 +240,10 @@ const RocketbotChilePage = () => {
             <Link href="/blog/rocketbot-vs-uipath" className="text-accent hover:underline">
               Rocketbot vs UiPath: precios, soporte y cuándo elegir cada una
             </Link>
+            . Y si no tienes equipo para desarrollar,{" "}
+            <Link href="/rpa-administrado" className="text-accent hover:underline">
+              hacemos y mantenemos los robots por ti
+            </Link>
             .
           </p>
         </section>

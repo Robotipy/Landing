@@ -26,6 +26,12 @@ const scheduledRpaLinks = [
 // El blog solo existe en español.
 const esRpaLinks = [
   {
+    href: "/rpa-administrado",
+    title: "Hacemos y mantenemos tus robots",
+    description:
+      "Para empresas sin equipo propio: construcción, monitoreo y ajustes, con lo que se paga una vez y lo que se paga al mes.",
+  },
+  {
     href: "/blog/rocketbot-vs-uipath",
     title: "Rocketbot vs UiPath: cuál elegir",
     description:
