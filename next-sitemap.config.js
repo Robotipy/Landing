@@ -23,6 +23,7 @@ const esOnlyPrefixes = [
   "/portafolio",
   "/preguntas-frecuentes",
   "/privacy-policy",
+  "/rpa-administrado",
   "/services",
   "/success-cases",
   "/tos",
@@ -67,6 +68,7 @@ module.exports = {
     "/*/integracion-erp",
     "/*/automatizacion-de-procesos",
     "/*/lectura-de-patentes",
+    "/*/implementar-ia-en-tu-empresa",
     "/api/*",
     // Propuestas de rediseño: noindex y fuera del sitemap.
     "/*/home-*",

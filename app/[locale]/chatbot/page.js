@@ -64,6 +64,9 @@ export default async function AgentesIaPage({ params }) {
             información y las reglas de tu empresa.
           </p>
           <p>
+            Si recibes más mensajes de los que tu equipo alcanza a responder, o
+            tus clientes preguntan por pedidos, stock o deudas que están en tu
+            sistema, lo diseñamos, lo conectamos y lo mantenemos por ti.
             Trabajamos con empresas de Chile y Argentina, desde el primer piloto
             hasta la operación diaria.
           </p>
@@ -103,9 +106,11 @@ export default async function AgentesIaPage({ params }) {
             <p>
               Tu equipo pregunta en lenguaje natural por el stock de un producto,
               el estado de un pedido o el gasto de un área, y el agente lo busca
-              en el sistema con los permisos que le diste. Cuando el ERP no
-              tiene una API disponible, un robot saca los datos y el agente
-              trabaja sobre ellos. Lo explicamos en{" "}
+              en el sistema con los permisos que le diste. Ya hemos
+              automatizado procesos sobre SAP, Finnegans, Defontana y AS400, y
+              esa experiencia es la que usamos para conectar el agente. Cuando
+              el ERP no tiene una API disponible, un robot saca los datos y el
+              agente trabaja sobre ellos. Lo explicamos en{" "}
               <PageLink href="/blog/agentes-de-ia-y-rpa-como-se-combinan">
                 cómo se combinan los agentes de IA y RPA
               </PageLink>

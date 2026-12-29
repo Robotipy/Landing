@@ -6,9 +6,9 @@ export async function generateMetadata() {
     locale: "es",
     availableLocales: ["es"],
     ogLocale: "es_LA",
-    title: `Agentes de IA para empresas: WhatsApp, ERP y CRM | ${config.appName}`,
+    title: `Empresa de agentes de IA y chatbots para WhatsApp y ERP | ${config.appName}`,
     description:
-      "Creamos agentes de IA que atienden por WhatsApp, consultan tu ERP o CRM y derivan a una persona cuando corresponde. Para empresas en Chile y Argentina.",
+      "Creamos agentes de IA para empresas de Chile y Argentina: responden a tus clientes por WhatsApp con datos de tu ERP o CRM y pasan a una persona cuando corresponde.",
     canonicalUrlRelative: "/chatbot",
   });
 }

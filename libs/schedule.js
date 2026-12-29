@@ -16,6 +16,7 @@ export const scheduledPages = [
   { path: "/integracion-erp", publishedAt: "2026-12-22" },
   { path: "/lectura-de-patentes", publishedAt: "2026-12-24" },
   { path: "/automatizacion-de-procesos", publishedAt: "2026-12-31" },
+  { path: "/implementar-ia-en-tu-empresa", publishedAt: "2027-01-04" },
   { path: "/desarrollo-software/argentina", publishedAt: "2027-01-05" },
 ];
 

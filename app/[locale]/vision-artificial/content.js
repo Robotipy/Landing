@@ -28,7 +28,7 @@ const es = {
   ogLocale: "es_LA",
   title: "Visión artificial para empresas en Chile | Robotipy",
   description:
-    "Visión artificial para contar vehículos y personas, medir filas y estacionamientos, verificar EPP y leer patentes con tus cámaras o un dron. Proyectos a medida.",
+    "Empresa de visión artificial: contamos personas y vehículos, medimos filas, revisamos EPP y leemos patentes con las cámaras que ya tienes. Desde USD 7 por hora de video.",
   keywords: [
     "visión artificial para empresas",
     "empresa de visión artificial Chile",
@@ -40,8 +40,7 @@ const es = {
     "conteo vehicular con cámaras",
   ],
   areaServed: ["Chile", "Argentina", "Perú", "México", "Colombia"],
-  // El formulario no guarda "origen", pero sí precarga additionalInfo: así el
-  // lead llega diciendo de qué página viene.
+  // El origen llega al correo del lead y a GA4 (generate_lead).
   contactHref: contactHref("vision-artificial", "Me interesa un proyecto de visión artificial."),
   liveContactHref: contactHref(
     "vision-artificial-en-vivo",
@@ -51,7 +50,7 @@ const es = {
   breadcrumb: "Visión artificial",
   h1: "Visión artificial para empresas",
   subtitle:
-    "Convertimos el video de tus cámaras, en vivo o grabado, en conteos, tiempos y alertas. Desarrollamos el modelo para tu proceso y conectamos los resultados con tus sistemas.",
+    "Contamos personas y vehículos, medimos tiempos y detectamos riesgos con las cámaras que ya tienes. Partimos con tu video grabado y, si necesitas alertas en vivo, lo desarrollamos y lo conectamos con tus sistemas.",
   cta: "Agenda una reunión",
   secondaryCta: { text: "Calcula el costo", href: "/calculadora-vision-artificial" },
   heroVideo: {

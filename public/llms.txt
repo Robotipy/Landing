@@ -1,6 +1,6 @@
 # Robotipy
 
-> Robotipy ofrece servicios de automatizacion de procesos (RPA), chatbots con IA y desarrollo de software a medida para empresas en Latinoamerica.
+> Robotipy construye agentes de IA, soluciones de vision artificial, robots RPA y software a medida para empresas de Chile y Argentina. Tambien se hace cargo de mantener lo que construye. Mas de 80 proyectos.
 
 ## Sitio principal
 - https://www.robotipy.com/es
@@ -8,8 +8,10 @@
 - https://www.robotipy.com/pt
 
 ## Servicios
+- Agentes de IA y chatbots para empresas (WhatsApp, ERP, CRM): https://www.robotipy.com/es/chatbot
+- Robots RPA hechos y mantenidos por Robotipy, para empresas sin equipo propio: https://www.robotipy.com/es/rpa-administrado
 - RPA: https://www.robotipy.com/es/rpa
-- Agentes de IA para empresas: https://www.robotipy.com/es/chatbot
+- Que resuelve Robotipy y cuanto cobra: https://www.robotipy.com/es/ai-info
 - Automatizacion de procesos: https://www.robotipy.com/es/automation
 - Desarrollo de software: https://www.robotipy.com/es/desarrollo-software
 - Capacitaciones: https://www.robotipy.com/es/capacitaciones
