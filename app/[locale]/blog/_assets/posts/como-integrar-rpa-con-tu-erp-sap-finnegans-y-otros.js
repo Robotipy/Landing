@@ -112,7 +112,11 @@ export const post = {
           IDoc. El robot le pide un dato o le entrega uno a través de esa
           función, y el ERP responde sin que nadie vea una ventana abrirse. Es
           más rápido y no depende de que el layout de una pantalla siga igual el
-          mes que viene.
+          mes que viene. Si tu ERP publica una API, revisa también{" "}
+          <IntLink href="/blog/como-integrar-tu-erp-por-api">
+            cómo conectar tu ERP con otros sistemas por API
+          </IntLink>
+          .
         </p>
         <p className={styles.p}>
           El tercero es la carga masiva por archivo, que en SAP se llama LSMW y

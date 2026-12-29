@@ -162,7 +162,12 @@ export default async function IntegracionErpPage({ params }) {
                   la API de Defontana
                 </PageLink>{" "}
                 cubre ventas, compras e inventario, pero no publica servicios de
-                conciliación bancaria.
+                conciliación bancaria. Los pasos, los errores típicos y qué hacer
+                si tu ERP no tiene API están en{" "}
+                <PageLink href="/blog/como-integrar-tu-erp-por-api">
+                  cómo integrar tu ERP por API
+                </PageLink>
+                .
               </p>
               <p>
                 Cuando la API no alcanza, un robot opera el ERP por su interfaz
