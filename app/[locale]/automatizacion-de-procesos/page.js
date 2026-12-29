@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "¿Cuánto cuesta automatizar un proceso?",
-    a: "El desarrollo de un proyecto RPA en Robotipy cuesta en promedio USD 6.000 (2026) e incluye un mes de trabajo y la marcha blanca. La licencia de Rocketbot, de USD 2.640, solo se cobra si tu empresa no tiene una, y el soporte mensual es opcional desde USD 300.",
+    a: "El desarrollo de un proyecto RPA en Robotipy cuesta en promedio USD 6.000 (2026) e incluye un mes de trabajo, un mes de marcha blanca y 2 meses de garantía. La licencia de Rocketbot, de USD 2.640, solo se cobra si tu empresa no tiene una, y el soporte mensual es opcional desde USD 300.",
   },
   {
     q: "¿Hay que cambiar el ERP o los sistemas que ya usamos?",

@@ -12,7 +12,7 @@ export const rpaFaqs = [
   },
   {
     q: "¿Cuánto cuesta un proyecto de RPA con Robotipy?",
-    a: "Un proyecto de RPA con Robotipy cuesta en promedio USD 6.000 e incluye un mes de trabajo y la marcha blanca. Si tu empresa no tiene licencia de Rocketbot, se suma una licencia de USD 2.640. El soporte mensual es opcional y parte en USD 300, y el diagnóstico inicial no se cobra.",
+    a: "Un proyecto de RPA con Robotipy cuesta en promedio USD 6.000 e incluye un mes de trabajo, un mes de marcha blanca y 2 meses de garantía. Si tu empresa no tiene licencia de Rocketbot, se suma una licencia de USD 2.640. El soporte mensual es opcional y parte en USD 300, y el diagnóstico inicial no se cobra.",
   },
   {
     q: "¿Cuánto demora implementar un robot RPA?",
@@ -55,7 +55,7 @@ export const automationFaqs = [
   },
   {
     q: "¿Cuánto cuesta automatizar un proceso con Robotipy?",
-    a: "El desarrollo de un proyecto de RPA cuesta en promedio USD 6.000, con un mes de trabajo y la marcha blanca incluidos. La licencia de Rocketbot (USD 2.640) solo se suma si tu empresa no tiene una, y el soporte mensual es opcional desde USD 300.",
+    a: "El desarrollo de un proyecto de RPA cuesta en promedio USD 6.000, con un mes de trabajo, un mes de marcha blanca y 2 meses de garantía incluidos. La licencia de Rocketbot (USD 2.640) solo se suma si tu empresa no tiene una, y el soporte mensual es opcional desde USD 300.",
   },
   {
     q: "¿Se necesita un equipo de TI interno para mantener los robots?",
@@ -211,7 +211,7 @@ export const faqHub = [
     faqs: [
       {
         q: "¿Cuánto cuesta automatizar un proceso con RPA en Chile?",
-        a: "En Robotipy, un proyecto de RPA cuesta en promedio USD 6.000 e incluye un mes de trabajo y la marcha blanca. El precio final depende de cuántos sistemas toca el robot, cuántas excepciones tiene el proceso y qué tan documentado está.",
+        a: "En Robotipy, un proyecto de RPA cuesta en promedio USD 6.000 e incluye un mes de trabajo, un mes de marcha blanca y 2 meses de garantía. El precio final depende de cuántos sistemas toca el robot, cuántas excepciones tiene el proceso y qué tan documentado está.",
         link: { href: "/blog/cuanto-cuesta-automatizar-un-proceso", label: "Cómo se arma el precio" },
       },
       {

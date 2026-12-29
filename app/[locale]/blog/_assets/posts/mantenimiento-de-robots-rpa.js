@@ -208,7 +208,8 @@ export const post = {
           que ya existía antes de construirlo, un formato de proveedor que
           estaba en los datos históricos, una excepción que el analista
           mencionó en una reunión, la causa es un análisis incompleto de
-          nuestro lado y se corrige sin cobrar. Buena parte de lo que se
+          nuestro lado y se corrige sin cobrar. En Robotipy eso rige durante el
+          mes de marcha blanca y los 2 meses de garantía que siguen. Buena parte de lo que se
           factura como soporte en esta industria es deuda de discovery del
           proveedor, y al cliente le llega indistinguible del resto, porque en
           su bandeja todo entra como "el robot tenía un error".

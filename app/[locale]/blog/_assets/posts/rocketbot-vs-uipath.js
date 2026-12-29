@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "Quiero dejar UiPath, pero no tengo equipo para hacer los robots. ¿Quién me ayuda?",
-    a: "Una empresa que construya los robots y se quede a cargo de mantenerlos. En Robotipy lo hacemos con Rocketbot, UiPath y Power Automate en Chile y Argentina: cada proceso cuesta en promedio USD 6.000 y el soporte mensual, opcional, parte en USD 300. Antes de migrar conviene un inventario de los robots actuales, porque algunos salen más baratos si se mantienen donde están.",
+    a: "Una empresa que construya los robots y se quede a cargo de mantenerlos. En Robotipy lo hacemos con Rocketbot, UiPath y Power Automate en Chile y Argentina: cada proceso cuesta en promedio USD 6.000, con un mes de marcha blanca y 2 meses de garantía, y el soporte mensual, opcional, parte en USD 300. Antes de migrar conviene un inventario de los robots actuales, porque algunos salen más baratos si se mantienen donde están.",
   },
   {
     q: "¿Puedo migrar mis robots de UiPath a Rocketbot?",
@@ -384,7 +384,8 @@ export const post = {
           Pide a cada proveedor dos números separados: cuánto cuesta construir o
           migrar cada proceso y cuánto se paga al mes por monitorearlo y
           ajustarlo. Con nosotros, construir cuesta en promedio USD 6.000 por
-          proceso y el soporte parte en USD 300 al mes. Un presupuesto de USD 500
+          proceso, con un mes de marcha blanca y 2 meses de garantía, y el soporte
+          parte en USD 300 al mes. Un presupuesto de USD 500
           mensuales alcanza para operar algunos robots, pero no para pagar
           además la migración.
         </p>

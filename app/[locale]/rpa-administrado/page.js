@@ -15,11 +15,15 @@ const contactHref = `/contact-us?${new URLSearchParams({
 const faqs = [
   {
     q: "No tenemos equipo para hacer los robots. ¿Pueden encargarse de todo?",
-    a: "Sí. Revisamos el proceso contigo, lo documentamos, construimos el robot, lo acompañamos en la marcha blanca y, si contratas el soporte, seguimos a cargo del monitoreo y los ajustes. De tu lado necesitamos a alguien que conozca el proceso y resuelva las excepciones.",
+    a: "Sí. Revisamos el proceso contigo, lo documentamos, construimos el robot, lo acompañamos un mes en marcha blanca, respondemos por él con 2 meses de garantía y, si contratas el soporte, seguimos a cargo del monitoreo y los ajustes. De tu lado necesitamos a alguien que conozca el proceso y resuelva las excepciones.",
   },
   {
     q: "¿Cuánto cuesta que una empresa externa haga y mantenga los robots?",
-    a: "Son dos costos. Construir un proceso cuesta en promedio USD 6.000, con un mes de trabajo y la marcha blanca incluidos. El soporte mensual es opcional, parte en USD 300 y sube según cuántos robots hay y qué tan crítico es el proceso. La licencia se suma solo si no tienes una.",
+    a: "Son dos costos. Construir un proceso cuesta en promedio USD 6.000, con un mes de trabajo, un mes de marcha blanca y 2 meses de garantía incluidos. El soporte mensual es opcional, parte en USD 300 y sube según cuántos robots hay y qué tan crítico es el proceso. La licencia se suma solo si no tienes una.",
+  },
+  {
+    q: "¿Qué garantía tienen los robots?",
+    a: "Un mes de marcha blanca, con el robot trabajando sobre datos reales, y después 2 meses de garantía. En ese plazo corregimos sin cobrar los errores del robot y los casos que ya existían y no quedaron bien levantados. Los cambios del entorno, como un portal que se rediseña, y las reglas nuevas no son garantía: los cubre el soporte mensual o se cotizan aparte.",
   },
   {
     q: "Ya tenemos robots en UiPath. ¿Pueden mantenerlos o hay que migrarlos?",
@@ -85,7 +89,7 @@ export async function generateMetadata() {
     ogLocale: "es_LA",
     title: "Empresa que hace y mantiene tus robots RPA | Robotipy",
     description:
-      "¿No tienes equipo para hacer los robots? Los construimos, monitoreamos y ajustamos por ti, con Rocketbot, UiPath o Power Automate. Soporte desde USD 300 al mes.",
+      "¿No tienes equipo para hacer los robots? Los construimos y mantenemos por ti. Un mes de marcha blanca, 2 de garantía y soporte desde USD 300 al mes.",
     canonicalUrlRelative: path,
   });
 }
@@ -131,8 +135,12 @@ export default async function RpaAdministradoPage({ params }) {
                 AS400, Excel, el correo o el portal de un banco.
               </li>
               <li>
-                <strong>Marcha blanca:</strong> el robot corre con datos reales y
-                lo ajustamos antes de darlo por entregado.
+                <strong>Marcha blanca de un mes:</strong> el robot corre con datos
+                reales y lo ajustamos antes de darlo por entregado.
+              </li>
+              <li>
+                <strong>Garantía de 2 meses:</strong> si aparece un error del
+                robot o un caso que no levantamos bien, lo corregimos sin cobrar.
               </li>
               <li>
                 <strong>Monitoreo:</strong> vemos cada ejecución y recibimos el
@@ -177,7 +185,7 @@ export default async function RpaAdministradoPage({ params }) {
                   </thead>
                   <tbody>
                     <tr className="border-b border-white/10 align-top">
-                      <td className="py-3 pr-4">Construir un proceso, con marcha blanca</td>
+                      <td className="py-3 pr-4">Construir un proceso, con un mes de marcha blanca y 2 de garantía</td>
                       <td className="py-3 pr-4">Una vez por proceso</td>
                       <td className="py-3">USD 6.000 en promedio</td>
                     </tr>
