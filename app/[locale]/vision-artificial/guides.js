@@ -4,6 +4,12 @@ import { isPageLive } from "@/libs/schedule";
 // Guías de compra del blog. Las programadas aparecen el día que se publican.
 const guides = [
   {
+    slug: "camaras-con-ia-para-restaurantes",
+    title: "Cámaras con IA para restaurantes",
+    description:
+      "Entradas, filas y espera con las cámaras que ya tienes: qué se puede medir, cuánto cuesta y qué límites hay con el personal.",
+  },
+  {
     slug: "analisis-de-video-con-drones",
     title: "Análisis de video con drones e IA",
     description:

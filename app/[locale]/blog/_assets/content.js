@@ -72,9 +72,11 @@ import { post as cuantoCuestaUnAgenteDeIa } from "./posts/cuanto-cuesta-un-agent
 import { post as agenteDeIaParaWhatsappBusiness } from "./posts/agente-de-ia-para-whatsapp-business.js";
 import { post as analisisDeVideoConDrones } from "./posts/analisis-de-video-con-drones.js";
 import { post as agenteDeIaParaSap } from "./posts/agente-de-ia-para-sap.js";
+import { post as camarasConIaParaRestaurantes } from "./posts/camaras-con-ia-para-restaurantes.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
+  camarasConIaParaRestaurantes,
   agenteDeIaParaSap,
   analisisDeVideoConDrones,
   agenteDeIaParaWhatsappBusiness,
