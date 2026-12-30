@@ -7,6 +7,7 @@ import ReadingProgress from "../_assets/components/ReadingProgress";
 import ArticleShare from "../_assets/components/ArticleShare";
 import StickyCta from "../_assets/components/StickyCta";
 import ArticleCta from "../_assets/components/ArticleCta";
+import { stickyContactHref, withContactParams } from "../_assets/contactHref";
 import logo from "@/app/icon.png";
 import { getSEOTags } from "@/libs/seo";
 import config from "@/config";
@@ -219,7 +220,7 @@ export default async function Article({ params }) {
       )}
 
       <ReadingProgress />
-      <StickyCta />
+      <StickyCta href={stickyContactHref(article)} />
 
       <article className="relative mx-auto max-w-[880px] px-6 pt-8">
         {/* TOP BAR: VOLVER + COMPARTIR */}
@@ -372,7 +373,7 @@ export default async function Article({ params }) {
 
       {/* CTA DE CIERRE ÚNICO Y CONTEXTUAL */}
       <div className="mx-auto max-w-[880px] px-6 pb-[72px]">
-        <ArticleCta {...(article.cta || DEFAULT_CTA)} />
+        <ArticleCta {...withContactParams(article.cta || DEFAULT_CTA, article)} />
       </div>
     </div>
   );

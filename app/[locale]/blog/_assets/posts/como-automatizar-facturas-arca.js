@@ -338,7 +338,7 @@ export const post = {
             cierre contable mensual
           </IntLink>
           . Si quieres revisar tu caso,{" "}
-          <IntLink href="/contact-us">escríbenos</IntLink>.
+          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-como-automatizar-facturas-arca">escríbenos</IntLink>.
         </p>
       </section>
 

@@ -450,7 +450,7 @@ export const post = {
           <IntLink href="/desarrollo-software/chile">Chile</IntLink> y{" "}
           <IntLink href="/desarrollo-software/argentina">Argentina</IntLink>.
           Si estás comparando propuestas,{" "}
-          <IntLink href="/contact-us">escríbenos</IntLink> y te enviamos la
+          <IntLink href="/contact-us?servicio=software&origen=blog-como-elegir-una-consultora-de-software">escríbenos</IntLink> y te enviamos la
           nuestra para que la pongas en la misma tabla que las demás.
         </p>
       </section>

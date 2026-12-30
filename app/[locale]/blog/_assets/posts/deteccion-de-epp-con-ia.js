@@ -75,7 +75,7 @@ export const post = {
     texto:
       "Envíanos una muestra de las cámaras de tu faena o planta. Te mostramos el cumplimiento de casco por hora y los casos que lo bajan.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=software&origen=blog-epp&additionalInfo=Me+interesa+medir+el+uso+de+EPP+con+video.",
+    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-epp&additionalInfo=Me+interesa+medir+el+uso+de+EPP+con+video.",
     linkLabel: "Visión artificial para empresas e instituciones",
     linkUrl: "/vision-artificial",
   },

@@ -267,7 +267,7 @@ export const post = {
         <p className={styles.p}>
           ¿Tienes un proceso que hoy vive atado a tu ERP y no sabes por dónde
           conviene automatizarlo?{" "}
-          <IntLink href="/contact-us">Escríbenos</IntLink> y lo evaluamos
+          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-como-integrar-rpa-con-tu-erp-sap-finnegans-y-otros">Escríbenos</IntLink> y lo evaluamos
           juntos. Si todavía estás decidiendo qué automatizar primero, te sirve{" "}
           <IntLink href="/blog/que-procesos-de-sap-se-pueden-automatizar-con-rpa">
             qué procesos de SAP se pueden automatizar con RPA

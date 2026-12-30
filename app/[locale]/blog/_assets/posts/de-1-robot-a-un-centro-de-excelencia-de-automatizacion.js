@@ -336,7 +336,7 @@ export const post = {
             cuánto cuesta automatizar un proceso
           </IntLink>
           . Si quieres revisar tu caso con nosotros,{" "}
-          <IntLink href="/contact-us">escríbenos</IntLink>.
+          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-de-1-robot-a-un-centro-de-excelencia-de-automatizacion">escríbenos</IntLink>.
         </p>
       </section>
     </>

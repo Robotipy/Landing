@@ -898,7 +898,7 @@ export const post = {
         <p className={styles.p}>
           Este framework no es teórico: es exactamente lo que usamos en Robotipy cuando un cliente
           nos contacta. Le hacemos estas 5 preguntas en la{" "}
-          <IntLink href="/contact-us">primera reunión de diagnóstico</IntLink>{" "}
+          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-rpa-vs-ia-agentica">primera reunión de diagnóstico</IntLink>{" "}
           y con las respuestas ya sabemos qué tecnología (o combinación) recomendarle. El 70% de los
           proyectos que implementamos hoy terminan usando algún grado de modelo híbrido, porque la
           realidad de las empresas rara vez cabe en una sola categoría.

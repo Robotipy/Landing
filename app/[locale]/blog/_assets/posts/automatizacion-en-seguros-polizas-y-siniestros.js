@@ -303,7 +303,7 @@ export const post = {
           Si tu aseguradora o agencia ya sabe dónde pierde más tiempo entre
           pólizas y siniestros, el orden para automatizar depende del tamaño de
           la cartera y del canal por donde entran los reclamos.{" "}
-          <IntLink href="/contact-us">Escríbenos</IntLink> con esos dos datos y
+          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-automatizacion-en-seguros-polizas-y-siniestros">Escríbenos</IntLink> con esos dos datos y
           te decimos qué tramo conviene abordar primero. El método para ordenar
           esa decisión está en{" "}
           <IntLink href="/blog/como-priorizar-que-procesos-automatizar">

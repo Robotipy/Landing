@@ -153,7 +153,7 @@ export const post = {
         <p className={styles.p}>
           Si tienes un proceso repetitivo que hoy se hace a mano, lo evaluamos
           sin compromiso y te decimos si conviene automatizarlo con Rocketbot.{" "}
-          <IntLink href="/contact-us">Habla con nosotros</IntLink> o{" "}
+          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-robotipy-platinum-partner-rocketbot">Habla con nosotros</IntLink> o{" "}
           <IntLink href="/success-cases">mira nuestros casos de éxito</IntLink>.
         </p>
       </section>

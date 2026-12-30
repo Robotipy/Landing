@@ -480,7 +480,7 @@ export const post = {
             desarrollo de software a medida en Chile
           </IntLink>
           . Si quieres revisar tu caso,{" "}
-          <IntLink href="/contact-us">escríbenos</IntLink>.
+          <IntLink href="/contact-us?servicio=software&origen=blog-software-a-medida-o-saas">escríbenos</IntLink>.
         </p>
       </section>
 

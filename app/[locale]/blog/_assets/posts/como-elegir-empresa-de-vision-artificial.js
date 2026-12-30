@@ -112,7 +112,7 @@ export const post = {
     texto:
       "Envíanos un video o fotos del lugar real. Te decimos qué se puede medir, qué cámara pide y si te conviene un desarrollo o algo más simple.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=software&origen=blog-elegir-vision&additionalInfo=Estoy+evaluando+proveedores+de+visi%C3%B3n+artificial.",
+    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-elegir-vision&additionalInfo=Estoy+evaluando+proveedores+de+visi%C3%B3n+artificial.",
     linkLabel: "Calculadora de costo de visión artificial",
     linkUrl: "/calculadora-vision-artificial",
   },

@@ -400,7 +400,7 @@ export const post = {
           (con páginas para{" "}
           <IntLink href="/desarrollo-software/chile">Chile</IntLink> y{" "}
           <IntLink href="/desarrollo-software/argentina">Argentina</IntLink>) o{" "}
-          <IntLink href="/contact-us">escríbenos</IntLink> para partir con el
+          <IntLink href="/contact-us?servicio=software&origen=blog-cuanto-cuesta-un-software-a-medida">escríbenos</IntLink> para partir con el
           descubrimiento.
         </p>
       </section>

@@ -400,7 +400,7 @@ export const post = {
           ERP. Y si nadie puede explicar las reglas del proceso sin decir
           &quot;depende&quot;, hay que ordenarlo antes de automatizarlo. Si
           tienes dudas sobre tu caso,{" "}
-          <IntLink href="/contact-us">escríbenos</IntLink> y lo revisamos.
+          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-como-automatizar-defontana">escríbenos</IntLink> y lo revisamos.
         </p>
       </section>
 

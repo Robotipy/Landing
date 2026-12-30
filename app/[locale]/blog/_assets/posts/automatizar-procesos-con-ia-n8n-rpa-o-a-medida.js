@@ -406,7 +406,7 @@ export const post = {
             cómo priorizar qué procesos automatizar
           </IntLink>
           . Y si quieres revisar tu caso con nosotros,{" "}
-          <IntLink href="/contact-us">escríbenos</IntLink>.
+          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-automatizar-procesos-con-ia-n8n-rpa-o-a-medida">escríbenos</IntLink>.
         </p>
       </section>
 

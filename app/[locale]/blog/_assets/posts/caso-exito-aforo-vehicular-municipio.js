@@ -69,7 +69,7 @@ export const post = {
     texto:
       "Cuéntanos qué intersecciones quieres medir. Revisamos el video que ya tienes o planificamos una toma con dron, y te mostramos el resultado sobre un punto antes de escalar.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=software&origen=blog-caso-municipio&additionalInfo=Me+interesa+un+piloto+de+aforos+con+video+para+un+municipio.",
+    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-caso-municipio&additionalInfo=Me+interesa+un+piloto+de+aforos+con+video+para+un+municipio.",
     linkLabel: "Analítica de video para municipios",
     linkUrl: "/blog/analitica-de-video-para-municipios",
   },

@@ -469,7 +469,7 @@ export const post = {
             cómo elegir una consultora de software
           </PostLink>{" "}
           te puede servir. Para revisar tu caso,{" "}
-          <IntLink href="/contact-us">escríbenos</IntLink>.
+          <IntLink href="/contact-us?servicio=software&origen=blog-como-integrar-tu-erp-por-api">escríbenos</IntLink>.
         </p>
       </section>
 

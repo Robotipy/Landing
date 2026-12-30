@@ -302,7 +302,7 @@ export default function AutomationScorer() {
 
             <div className="mt-8 text-center">
               <Link
-                href="/contact-us"
+                href="/contact-us?servicio=automatizacion&origen=evaluador"
                 className="inline-flex items-center justify-center w-full sm:w-auto min-h-14 px-8 py-3 leading-tight rounded-xl bg-accent hover:bg-accent/90 text-white font-semibold text-lg transition-colors"
                 onClick={() => track("evaluador_cta", { score: result.score })}
               >

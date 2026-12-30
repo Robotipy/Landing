@@ -104,7 +104,7 @@ export const post = {
     texto:
       "Envíanos una muestra de lo que graban tus cámaras y lo que quieres saber. Te decimos si se resuelve con el video que ya tienes o si de verdad hace falta comprar equipos.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=software&origen=blog-camaras-ia&additionalInfo=Estoy+evaluando+c%C3%A1maras+con+inteligencia+artificial.",
+    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-camaras-ia&additionalInfo=Estoy+evaluando+c%C3%A1maras+con+inteligencia+artificial.",
     linkLabel: "Calculadora de costo de visión artificial",
     linkUrl: "/calculadora-vision-artificial",
   },
