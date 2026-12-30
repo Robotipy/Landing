@@ -73,9 +73,11 @@ import { post as agenteDeIaParaWhatsappBusiness } from "./posts/agente-de-ia-par
 import { post as analisisDeVideoConDrones } from "./posts/analisis-de-video-con-drones.js";
 import { post as agenteDeIaParaSap } from "./posts/agente-de-ia-para-sap.js";
 import { post as camarasConIaParaRestaurantes } from "./posts/camaras-con-ia-para-restaurantes.js";
+import { post as iaParaLicitacionesMercadoPublico } from "./posts/ia-para-licitaciones-mercado-publico.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
+  iaParaLicitacionesMercadoPublico,
   camarasConIaParaRestaurantes,
   agenteDeIaParaSap,
   analisisDeVideoConDrones,

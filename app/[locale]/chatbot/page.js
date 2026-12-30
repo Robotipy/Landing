@@ -189,6 +189,14 @@ export default async function AgentesIaPage({ params }) {
                 </PostLink>
                 .
               </p>
+              <p>
+                Para preparar ofertas al Estado, comparamos software, agente
+                propio y reglas de ChileCompra en{" "}
+                <PostLink slug="ia-para-licitaciones-mercado-publico">
+                  IA para licitaciones en Mercado Público
+                </PostLink>
+                .
+              </p>
             </>
           ),
         },
