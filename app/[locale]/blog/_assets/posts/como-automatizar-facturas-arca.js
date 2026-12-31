@@ -27,6 +27,10 @@ const faqs = [
     a: "Según la documentación de ARCA, wsfev1 sirve para comprobantes A, B, C y M sin detalle de ítems; wsmtxca para comprobantes A y B con detalle de ítems; y wsfexv1 para facturas de exportación tipo E. Todos requieren autenticarse antes con el WSAA usando un certificado digital emitido por ARCA.",
   },
   {
+    q: "¿Qué hago si el web service de ARCA está caído y tengo que facturar?",
+    a: "Si emites por web service, la primera opción de contingencia es el CAEA, según la Resolución General 5.785. Es un código que se pide por web service para cada quincena, desde cinco días antes de que empiece, y se usa en puntos de venta habilitados para eso. Después hay que informar los comprobantes emitidos, a más tardar el octavo día corrido posterior al fin de la quincena.",
+  },
+  {
     q: "¿Cómo descargo automáticamente las facturas que me emiten mis proveedores?",
     a: "Los comprobantes electrónicos recibidos se consultan en el servicio Mis Comprobantes del sitio de ARCA, con CUIT y clave fiscal, y se pueden exportar. Un robot RPA puede entrar cada día, descargar el listado, revisarlo y cargarlo en tu ERP o cruzarlo con órdenes de compra y remitos.",
   },
@@ -76,13 +80,15 @@ export const post = {
   locale: "es",
   title: "Cómo automatizar facturas en ARCA (ex AFIP): emisión y comprobantes recibidos",
   description:
-    "Cómo automatizar la emisión de facturas con los web services de ARCA (wsfev1, WSAA y certificado digital) y la descarga de comprobantes recibidos desde Mis Comprobantes, con RPA o por API.",
+    "Cómo automatizar la emisión de facturas con los web services de ARCA, qué hacer si están caídos (CAEA) y cómo descargar los comprobantes recibidos desde Mis Comprobantes, con un robot o por API.",
   keywords: [
     "automatizar facturas arca",
     "automatizar facturas afip",
     "factura electrónica arca web service",
     "wsfev1 arca",
     "mis comprobantes recibidos arca",
+    "web service arca caído",
+    "caea contingencia",
     "automatizar carga de facturas argentina",
   ],
   categories: [
@@ -98,13 +104,13 @@ export const post = {
   },
   faq: faqs,
   cta: {
-    titulo: "¿Tu equipo descarga y carga facturas de ARCA a mano?",
+    titulo: "¿Tu equipo carga facturas de ARCA a mano, o tu sistema se detiene cuando ARCA se cae?",
     texto:
       "Revisamos cómo emites y cómo recibes comprobantes, qué sistemas usas y dónde se va el tiempo. Te decimos qué se integra por API y qué conviene hacer con un robot.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Rocketbot en Argentina",
-    linkUrl: "/rocketbot/argentina",
+    linkUrl: "/es/rocketbot/argentina",
   },
   content: (
     <>
@@ -139,6 +145,11 @@ export const post = {
           <li>
             <a href="#certificado" className="link link-hover">
               El certificado digital, el paso que más demora
+            </a>
+          </li>
+          <li>
+            <a href="#contingencia" className="link link-hover">
+              Si ARCA no responde: el CAEA
             </a>
           </li>
           <li>
@@ -267,8 +278,65 @@ export const post = {
         </div>
       </section>
 
+      <section id="contingencia" className="space-y-3 scroll-mt-24">
+        <h2 className={styles.h2}>4. Si ARCA no responde: el CAEA</h2>
+        <p className={styles.p}>
+          Un sistema que factura solo también tiene que saber qué hacer cuando
+          el web service está caído. Desde el 1 de agosto de 2026 hay una regla
+          nueva: el CAE en línea es la forma normal de emitir y el CAEA, el
+          código que se pide por anticipado, queda{" "}
+          <ExtLink href="https://www.argentina.gob.ar/normativa/nacional/norma-419496/texto">
+            solo para contingencias
+          </ExtLink>
+          . Si emites por web service, es la{" "}
+          <ExtLink href="https://www.boletinoficial.gob.ar/detalleAviso/primera/333886/20251103">
+            primera opción que debes usar
+          </ExtLink>
+          . La fecha original era el 1 de junio y{" "}
+          <ExtLink href="https://www.boletinoficial.gob.ar/detalleAviso/primera/342594/20260529">
+            se postergó
+          </ExtLink>{" "}
+          porque varias cámaras empresariales no alcanzaban a adaptar sus
+          sistemas.
+        </p>
+        <p className={styles.p}>
+          Pregunta a quien mantiene tu facturación si estos cuatro puntos están
+          resueltos:
+        </p>
+        <ul className={styles.ul}>
+          <li className={styles.li}>
+            Pide el CAEA antes de necesitarlo. Hay uno por contribuyente para
+            cada quincena, y se puede solicitar desde cinco días corridos antes
+            de que empiece.
+          </li>
+          <li className={styles.li}>
+            Tiene puntos de venta habilitados para emitir con CAEA, distintos de
+            los que usas a diario.
+          </li>
+          <li className={styles.li}>
+            Informa a ARCA lo que emitió con ese código, y también los puntos de
+            venta que no usó. El plazo termina el octavo día corrido después de
+            cerrar la quincena.
+          </li>
+          <li className={styles.li}>
+            Distingue una caída de un rechazo. El wsfev1 trae un{" "}
+            <ExtLink href="https://servicios1.afip.gov.ar/wsfev1/service.asmx?op=FEDummy">
+              método para verificar si funciona
+            </ExtLink>{" "}
+            (FEDummy). Si responde bien y tu factura no sale, el problema está en
+            los datos o en tu certificado.
+          </li>
+        </ul>
+        <p className={styles.p}>
+          El tercer punto es fácil de olvidar y tiene consecuencias: si no
+          rindes esos comprobantes, ARCA puede dejar de darte el CAEA. Es una
+          tarea quincenal con fecha fija, fácil de dejar en manos de un robot que
+          avise si algo quedó sin informar.
+        </p>
+      </section>
+
       <section id="recibidas" className="space-y-3 scroll-mt-24">
-        <h2 className={styles.h2}>4. Comprobantes recibidos: Mis Comprobantes</h2>
+        <h2 className={styles.h2}>5. Comprobantes recibidos: Mis Comprobantes</h2>
         <p className={styles.p}>
           Las facturas que te emiten tus proveedores también quedan registradas
           en ARCA. Se consultan en el servicio Mis Comprobantes, con CUIT y clave
@@ -318,7 +386,7 @@ export const post = {
       </section>
 
       <section id="api-o-rpa" className="space-y-3 scroll-mt-24">
-        <h2 className={styles.h2}>5. ¿API o robot?</h2>
+        <h2 className={styles.h2}>6. ¿API o robot?</h2>
         <p className={styles.p}>
           La regla que usamos es simple. Lo que ARCA ofrece como web service se
           integra por API: emitir comprobantes es el caso típico. Lo que solo se
@@ -338,7 +406,7 @@ export const post = {
             cierre contable mensual
           </IntLink>
           . Si quieres revisar tu caso,{" "}
-          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-como-automatizar-facturas-arca">escríbenos</IntLink>.
+          <IntLink href="/es/contact-us?servicio=automatizacion&origen=blog-como-automatizar-facturas-arca">escríbenos</IntLink>.
         </p>
       </section>
 
