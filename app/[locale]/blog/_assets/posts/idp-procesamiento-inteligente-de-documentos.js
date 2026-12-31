@@ -70,7 +70,7 @@ export const post = {
     texto:
       "Con el tipo de documento, de dónde vienen y cuántos por mes, se puede estimar en una llamada si el caso cierra y qué tasa de intervención humana es realista.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cuánto cuesta automatizar",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },
@@ -171,7 +171,7 @@ export const post = {
       <section className="space-y-3">
         <h2 className={styles.h2}>Cómo se arma para que el error caro no pase</h2>
         <p className={styles.p}>
-          Nosotros implementamos IDP sobre <IntLink href="/rocketbot">Rocketbot</IntLink>,
+          Nosotros implementamos IDP sobre <IntLink href="/es/rocketbot">Rocketbot</IntLink>,
           del que somos partner, apoyándonos en su capa de IA (AI Studio). En la
           práctica se combinan dos piezas: el OCR y el reconocimiento de imágenes
           para los documentos escaneados, y un modelo de lenguaje (Gemini o el AI Studio de Rocketbot, según el proyecto) que toma el PDF y devuelve los campos estructurados.
@@ -203,7 +203,7 @@ export const post = {
           Y el cuarto: lo que no pasa la validación, o lo que el modelo devuelve
           con baja confianza, no se inventa ni se descarta. Va a una persona con
           el documento y el campo dudoso resaltado, se corrige en segundos y esa
-          corrección queda registrada. Con <IntLink href="/monitor">Robotipy Monitor</IntLink> ese pendiente humano se ve y se mide en producción,
+          corrección queda registrada. Con <IntLink href="/es/monitor">Robotipy Monitor</IntLink> ese pendiente humano se ve y se mide en producción,
           que es como te enteras de qué proveedor o qué tipo de documento te está
           generando el 80% de las revisiones. Suele ser un puñado, y cuando lo
           atiendes puntual, la tasa de intervención baja de golpe.

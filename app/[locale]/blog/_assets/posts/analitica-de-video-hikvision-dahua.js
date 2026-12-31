@@ -82,9 +82,9 @@ export const post = {
     texto:
       "Envíanos una muestra de video de tus cámaras Hikvision, Dahua o de cualquier marca, y te decimos qué se puede medir con ellas.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-hikvision-dahua&additionalInfo=Tengo+c%C3%A1maras+Hikvision+o+Dahua+y+me+interesa+la+anal%C3%ADtica+de+video.",
+    botonUrl: "/es/contact-us?servicio=videoanalisis&origen=blog-hikvision-dahua&additionalInfo=Tengo+c%C3%A1maras+Hikvision+o+Dahua+y+me+interesa+la+anal%C3%ADtica+de+video.",
     linkLabel: "Visión artificial para empresas e instituciones",
-    linkUrl: "/vision-artificial",
+    linkUrl: "/es/vision-artificial",
   },
   content: (
     <>

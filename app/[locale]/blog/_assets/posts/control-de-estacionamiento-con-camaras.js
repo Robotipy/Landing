@@ -137,9 +137,9 @@ export const post = {
     texto:
       "Cuéntanos cuántas plazas tienes y qué cámaras hay. En una reunión de 30 minutos, sin costo, revisamos un video tuyo y te decimos qué se puede medir. El análisis cuesta USD 7 por hora de video.",
     botonLabel: "Revisar mi caso",
-    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-estacionamientos&additionalInfo=Quiero+medir+la+ocupaci%C3%B3n+de+un+estacionamiento.",
+    botonUrl: "/es/contact-us?servicio=videoanalisis&origen=blog-estacionamientos&additionalInfo=Quiero+medir+la+ocupaci%C3%B3n+de+un+estacionamiento.",
     linkLabel: "Visión artificial para empresas",
-    linkUrl: "/vision-artificial",
+    linkUrl: "/es/vision-artificial",
   },
   content: (
     <>

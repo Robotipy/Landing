@@ -74,9 +74,9 @@ export const post = {
     texto:
       "Miramos el proceso sin costo y te decimos si conviene automatizarlo ahora.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Calcula tu ROI",
-    linkUrl: "/roi-calculator",
+    linkUrl: "/es/roi-calculator",
   },
   content: (
     <>
@@ -181,9 +181,11 @@ export const post = {
           La facilidad para justificar el gasto frente al resto del equipo también
           cambia. Una empresa grande tiene margen para financiar un proyecto que
           tarde ocho meses en pagarse solo. Una pyme, casi siempre, necesita{" "}
-          <IntLink href="/roi-calculator">ver el retorno antes</IntLink>, porque el
+          <IntLink href="/es/roi-calculator">ver el retorno antes</IntLink>, porque el
           flujo de caja pesa distinto. Eso no descarta el proyecto: obliga a elegir
-          mejor cuál proceso automatizar primero, uno donde el ahorro sea evidente
+          mejor{" "}
+          <IntLink href="/es/automatizacion-de-procesos">cuál proceso automatizar</IntLink>{" "}
+          primero, uno donde el ahorro sea evidente
           en pocos meses, no uno interesante pero con retorno lento.
         </p>
       </section>

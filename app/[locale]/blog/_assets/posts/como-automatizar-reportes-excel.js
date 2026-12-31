@@ -69,9 +69,9 @@ export const post = {
     texto:
       "Muéstranos el archivo y de dónde vienen los datos. En una llamada de 45 minutos te decimos si conviene y estimamos el retorno.",
     botonLabel: "Agendar diagnóstico",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Calcula tu ROI",
-    linkUrl: "/roi-calculator",
+    linkUrl: "/es/roi-calculator",
   },
   content: (
     <>
@@ -200,7 +200,7 @@ export const post = {
         <h2 className={styles.h2}>Qué herramienta usamos y por qué</h2>
         <p className={styles.p}>
           Construimos la mayoría de nuestras soluciones de reportes sobre{" "}
-          <IntLink href="/rocketbot">Rocketbot</IntLink>. La razón es simple: es
+          <IntLink href="/es/rocketbot">Rocketbot</IntLink>. La razón es simple: es
           la herramienta que, a nuestro criterio, mejor combina las 3B. Es
           buena, es barata y es fácil de operar sin ser desarrollador. Para el
           tipo de cliente con el que trabajamos, esa última parte importa tanto
@@ -212,7 +212,7 @@ export const post = {
           cada ejecución, el estado, los errores con el screenshot del momento
           exacto del fallo, y permite al cliente reiniciar o escalar sin depender
           de que yo esté disponible. Puedes ver cómo funciona en{" "}
-          <IntLink href="/monitor">Robotipy Monitor</IntLink>.
+          <IntLink href="/es/monitor">Robotipy Monitor</IntLink>.
         </p>
         <p className={styles.p}>
           Para los clientes que operan sus propios robots, eso significa que a

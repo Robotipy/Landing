@@ -128,9 +128,9 @@ export const post = {
     texto:
       "El descubrimiento no tiene costo y termina con un presupuesto detallado y un plan de sprints. Con eso decides si avanzar, con nosotros o con otro proveedor.",
     botonLabel: "Pedir presupuesto",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Desarrollo de software a medida",
-    linkUrl: "/desarrollo-software",
+    linkUrl: "/es/desarrollo-software",
   },
   content: (
     <>
@@ -390,17 +390,17 @@ export const post = {
           adaptar uno existente puede costar menos que partir de cero. Para una
           agropecuaria argentina adaptamos Odoo con consignación, facturación y
           stock por lotes. Revisa nuestro servicio de{" "}
-          <IntLink href="/integracion-erp">integración de ERP</IntLink> si ese
+          <IntLink href="/es/integracion-erp">integración de ERP</IntLink> si ese
           es tu caso.
         </p>
         <p className={styles.p}>
           Si después de revisar estas alternativas el desarrollo a medida sigue
           siendo la mejor opción, conoce cómo trabajamos en{" "}
-          <IntLink href="/desarrollo-software">desarrollo de software</IntLink>{" "}
+          <IntLink href="/es/desarrollo-software">desarrollo de software</IntLink>{" "}
           (con páginas para{" "}
-          <IntLink href="/desarrollo-software/chile">Chile</IntLink> y{" "}
-          <IntLink href="/desarrollo-software/argentina">Argentina</IntLink>) o{" "}
-          <IntLink href="/contact-us?servicio=software&origen=blog-cuanto-cuesta-un-software-a-medida">escríbenos</IntLink> para partir con el
+          <IntLink href="/es/desarrollo-software/chile">Chile</IntLink> y{" "}
+          <IntLink href="/es/desarrollo-software/argentina">Argentina</IntLink>) o{" "}
+          <IntLink href="/es/contact-us?servicio=software&origen=blog-cuanto-cuesta-un-software-a-medida">escríbenos</IntLink> para partir con el
           descubrimiento.
         </p>
       </section>

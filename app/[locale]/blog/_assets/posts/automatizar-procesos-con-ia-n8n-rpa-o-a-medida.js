@@ -122,9 +122,9 @@ export const post = {
     texto:
       "Revisamos el proceso, los sistemas que toca y el volumen, y te decimos si basta un flujo en n8n, si necesitas un robot o si conviene construir. La evaluación no tiene costo.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver servicio de RPA",
-    linkUrl: "/rpa",
+    linkUrl: "/es/rpa",
   },
   content: (
     <>
@@ -327,7 +327,7 @@ export const post = {
             software a medida o SaaS
           </PostLink>{" "}
           y nuestro servicio de{" "}
-          <IntLink href="/desarrollo-software">desarrollo de software</IntLink>.
+          <IntLink href="/es/desarrollo-software">desarrollo de software</IntLink>.
         </p>
       </section>
 
@@ -406,7 +406,7 @@ export const post = {
             cómo priorizar qué procesos automatizar
           </IntLink>
           . Y si quieres revisar tu caso con nosotros,{" "}
-          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-automatizar-procesos-con-ia-n8n-rpa-o-a-medida">escríbenos</IntLink>.
+          <IntLink href="/es/contact-us?servicio=automatizacion&origen=blog-automatizar-procesos-con-ia-n8n-rpa-o-a-medida">escríbenos</IntLink>.
         </p>
       </section>
 

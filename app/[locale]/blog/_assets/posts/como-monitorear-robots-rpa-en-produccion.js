@@ -70,9 +70,9 @@ export const post = {
     texto:
       "Revisamos qué mirar en tu caso y cómo dejar el monitoreo armado antes de que el próximo fallo silencioso te salga caro.",
     botonLabel: "Evaluar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Conocer Robotipy Monitor",
-    linkUrl: "/monitor",
+    linkUrl: "/es/monitor",
   },
   content: (
     <>
@@ -203,7 +203,7 @@ export const post = {
       <section className="space-y-3">
         <h2 className={styles.h2}>Dónde entra Robotipy Monitor</h2>
         <p className={styles.p}>
-          <IntLink href="/monitor">Monitor</IntLink> es la herramienta que
+          <IntLink href="/es/monitor">Monitor</IntLink> es la herramienta que
           armamos para no depender de que alguien se acuerde de mirar. Muestra el
           estado de cada worker (si está libre, ocupado o caído), los jobs que se
           ejecutaron con su resultado y su duración, los logs de cada corrida sin

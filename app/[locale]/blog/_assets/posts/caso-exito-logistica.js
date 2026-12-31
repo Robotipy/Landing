@@ -25,9 +25,9 @@ export const post = {
     titulo: "¿Tu operación logística no escala sin sumar personal?",
     texto: "Te mostramos qué automatizar para crecer sin contratar más en temporada alta.",
     botonLabel: "Evaluar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver más casos de éxito",
-    linkUrl: "/success-cases",
+    linkUrl: "/es/success-cases",
   },
   content: (
     <>
@@ -85,7 +85,7 @@ export const post = {
           La automatización no solo redujo costos, sino que habilitó la escalabilidad necesaria para afrontar eventos de alta demanda sin contratar personal temporal excesivo.
         </p>
         <p className={styles.p}>
-          Orquestar múltiples bots requiere gestión profesional de proyectos. Conoce <a href="/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a>, diseñado para consultoras que gestionan automatizaciones en producción.
+          Orquestar múltiples bots requiere gestión profesional de proyectos. Conoce <a href="/es/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a>, diseñado para consultoras que gestionan automatizaciones en producción.
         </p>
       </section>
     </>

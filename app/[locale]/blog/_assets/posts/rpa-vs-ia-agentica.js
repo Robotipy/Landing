@@ -52,7 +52,7 @@ const faqsJsx = [
       No en el corto plazo. Claude computer use es impresionante para tareas puntuales y de bajo
       volumen, pero todavía no puede reemplazar la velocidad, precisión y escalabilidad de un bot de
       RPA para procesos críticos de alto volumen. Lo que sí está haciendo es{" "}
-      <IntLink href="/capacitaciones">democratizar la automatización</IntLink>: ahora cualquier
+      <IntLink href="/es/capacitaciones">democratizar la automatización</IntLink>: ahora cualquier
       persona sin conocimientos técnicos puede automatizar tareas simples. Eso es revolucionario,
       pero diferente a &quot;matar&quot; al RPA.
     </>
@@ -65,7 +65,7 @@ const faqsJsx = [
       Trabajamos con ambos. Nuestros proyectos más recientes combinan bots de RPA con agentes de IA
       para lograr lo mejor de ambos mundos: la precisión y velocidad del RPA con la inteligencia y
       adaptabilidad de la IA. Puedes ver ejemplos concretos en nuestros{" "}
-      <IntLink href="/casos-exito/servicios-tecnicos">casos de éxito</IntLink>.
+      <IntLink href="/es/casos-exito/servicios-tecnicos">casos de éxito</IntLink>.
     </>
   ),
 ];
@@ -182,9 +182,9 @@ export const post = {
     texto:
       "Analizamos tus procesos y te decimos la mejor tecnología para cada uno, sin venderte algo que no necesitas.",
     botonLabel: "Agenda tu evaluación gratuita",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Calcula tu ROI",
-    linkUrl: "/roi-calculator",
+    linkUrl: "/es/roi-calculator",
   },
   content: (
     <>
@@ -217,7 +217,7 @@ export const post = {
           </strong>
           , de cuándo te conviene un agente IA, cuándo te conviene RPA, y cuándo la respuesta
           correcta es usar ambos. Lo escribimos como{" "}
-          <IntLink href="/rpa">empresa que implementa RPA desde hace años</IntLink>{" "}
+          <IntLink href="/es/rpa">empresa que implementa RPA desde hace años</IntLink>{" "}
           y que ahora también trabaja con IA agéntica, y no tenemos interés en que &quot;gane&quot; uno u otro.
         </p>
 
@@ -898,7 +898,7 @@ export const post = {
         <p className={styles.p}>
           Este framework no es teórico: es exactamente lo que usamos en Robotipy cuando un cliente
           nos contacta. Le hacemos estas 5 preguntas en la{" "}
-          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-rpa-vs-ia-agentica">primera reunión de diagnóstico</IntLink>{" "}
+          <IntLink href="/es/contact-us?servicio=automatizacion&origen=blog-rpa-vs-ia-agentica">primera reunión de diagnóstico</IntLink>{" "}
           y con las respuestas ya sabemos qué tecnología (o combinación) recomendarle. El 70% de los
           proyectos que implementamos hoy terminan usando algún grado de modelo híbrido, porque la
           realidad de las empresas rara vez cabe en una sola categoría.
@@ -945,7 +945,7 @@ export const post = {
         </p>
         <ul className={styles.ul}>
           <li className={styles.li}>
-            <Link href="/rpa" className="text-accent underline hover:text-accent/80 visited:text-accent">
+            <Link href="/es/rpa" className="text-accent underline hover:text-accent/80 visited:text-accent">
               Automatización RPA con Rocketbot
             </Link>
             : cómo construimos bots, qué procesos automatizar primero y nuestra metodología de
@@ -959,20 +959,20 @@ export const post = {
             desarrollar, con costos de cada opción.
           </li>
           <li className={styles.li}>
-            <Link href="/chatbot" className="text-accent underline hover:text-accent/80 visited:text-accent">
+            <Link href="/es/chatbot" className="text-accent underline hover:text-accent/80 visited:text-accent">
               Chatbots con IA
             </Link>
             : asistentes conversacionales conectados a tus datos para atención al cliente y equipos
             internos.
           </li>
           <li className={styles.li}>
-            <Link href="/roi-calculator" className="text-accent underline hover:text-accent/80 visited:text-accent">
+            <Link href="/es/roi-calculator" className="text-accent underline hover:text-accent/80 visited:text-accent">
               Calculadora ROI RPA
             </Link>
             : estima ahorros, payback y VPN antes de presentar el caso de negocio.
           </li>
           <li className={styles.li}>
-            <Link href="/success-cases" className="text-accent underline hover:text-accent/80 visited:text-accent">
+            <Link href="/es/success-cases" className="text-accent underline hover:text-accent/80 visited:text-accent">
               Casos de éxito
             </Link>
             : 30+ automatizaciones reales, con métricas concretas de ahorro, en industrias de

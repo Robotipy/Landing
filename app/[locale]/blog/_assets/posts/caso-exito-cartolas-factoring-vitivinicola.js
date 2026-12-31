@@ -24,9 +24,9 @@ export const post = {
     titulo: "¿El factoring te consume tiempo administrativo?",
     texto: "Te decimos si conviene automatizar tu proceso de cesión y cómo hacerlo.",
     botonLabel: "Evaluar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver más casos de éxito",
-    linkUrl: "/success-cases",
+    linkUrl: "/es/success-cases",
   },
   content: (
     <>

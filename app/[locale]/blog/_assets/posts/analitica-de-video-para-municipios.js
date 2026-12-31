@@ -97,9 +97,9 @@ export const post = {
     texto:
       "Cuéntanos qué quieres medir y en qué intersección. Revisamos una muestra de tu video y te decimos qué datos se pueden sacar y con qué precisión.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-municipios&additionalInfo=Me+interesa+la+anal%C3%ADtica+de+video+para+un+municipio.",
+    botonUrl: "/es/contact-us?servicio=videoanalisis&origen=blog-municipios&additionalInfo=Me+interesa+la+anal%C3%ADtica+de+video+para+un+municipio.",
     linkLabel: "Visión artificial para empresas e instituciones",
-    linkUrl: "/vision-artificial",
+    linkUrl: "/es/vision-artificial",
   },
   content: (
     <>

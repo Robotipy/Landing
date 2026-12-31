@@ -25,9 +25,9 @@ export const post = {
     titulo: "¿Quieres que tu equipo tome el control de la automatización?",
     texto: "Transferimos el conocimiento para que escales con un Centro de Excelencia propio.",
     botonLabel: "Conoce nuestros programas",
-    botonUrl: "/capacitaciones",
+    botonUrl: "/es/capacitaciones",
     linkLabel: "Habla con nosotros",
-    linkUrl: "/contact-us",
+    linkUrl: "/es/contact-us",
   },
   content: (
     <>

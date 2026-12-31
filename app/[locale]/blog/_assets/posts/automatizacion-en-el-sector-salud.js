@@ -87,7 +87,7 @@ export const post = {
     texto:
       "Cuéntanos cuántos son y cuántas autorizaciones tramita tu equipo al mes. Con eso vemos en una llamada por qué portal conviene empezar.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo priorizar qué procesos automatizar",
     linkUrl: "/blog/como-priorizar-que-procesos-automatizar",
   },

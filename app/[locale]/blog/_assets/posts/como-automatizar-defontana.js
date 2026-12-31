@@ -137,7 +137,7 @@ export const post = {
     texto:
       "Cuéntanos cuál es y te diremos si es mejor resolverlo por API, con un robot o combinando ambos. El diagnóstico no tiene costo.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo integrar RPA con tu ERP",
     linkUrl: "/blog/como-integrar-rpa-con-tu-erp-sap-finnegans-y-otros",
   },
@@ -298,7 +298,7 @@ export const post = {
           En nuestros proyectos sobre SAP seguimos el mismo criterio: llamadas
           directas donde el sistema las permite y operación por pantalla para
           el resto. Con esa lógica planteamos los proyectos de nuestro{" "}
-          <IntLink href="/rpa">servicio de RPA</IntLink>.
+          <IntLink href="/es/rpa">servicio de RPA</IntLink>.
         </p>
       </section>
 
@@ -400,7 +400,7 @@ export const post = {
           ERP. Y si nadie puede explicar las reglas del proceso sin decir
           &quot;depende&quot;, hay que ordenarlo antes de automatizarlo. Si
           tienes dudas sobre tu caso,{" "}
-          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-como-automatizar-defontana">escríbenos</IntLink> y lo revisamos.
+          <IntLink href="/es/contact-us?servicio=automatizacion&origen=blog-como-automatizar-defontana">escríbenos</IntLink> y lo revisamos.
         </p>
       </section>
 

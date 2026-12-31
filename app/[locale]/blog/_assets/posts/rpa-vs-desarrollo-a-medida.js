@@ -70,7 +70,7 @@ export const post = {
     texto:
       "Lo evaluamos sin costo: miramos el sistema fuente, el volumen y quién lo va a mantener, y te decimos con qué conviene arrancar.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo calculamos el ROI",
     linkUrl: "/blog/como-calcular-el-roi-en-proyectos-rpa",
   },
@@ -137,7 +137,7 @@ export const post = {
           <li className={styles.li}>
             El equipo que va a operar el robot después no tiene perfil de
             desarrollador. Configurar un flujo en{" "}
-            <IntLink href="/rocketbot">Rocketbot</IntLink> lo puede hacer alguien
+            <IntLink href="/es/rocketbot">Rocketbot</IntLink> lo puede hacer alguien
             de operaciones con una capacitación de un par de días. Modificar
             código Python en producción, no.
           </li>

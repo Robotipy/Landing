@@ -70,7 +70,7 @@ export const post = {
     texto:
       "Si tienes un proceso en mente y no sabes si es el correcto para empezar, lo revisamos sin costo. Te decimos si conviene automatizarlo ahora, esperar o resolverlo con algo más simple que un robot.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo documentar un proceso antes de automatizarlo",
     linkUrl: "/blog/como-documentar-un-proceso-antes-de-automatizarlo",
   },

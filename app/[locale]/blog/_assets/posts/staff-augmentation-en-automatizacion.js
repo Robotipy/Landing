@@ -69,7 +69,7 @@ export const post = {
     texto:
       "Cuéntanos cuántos son y quién los mantiene hoy, y revisamos contigo qué modelo te conviene.",
     botonLabel: "Contarnos tu caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "De 1 robot a un Centro de Excelencia",
     linkUrl: "/blog/de-1-robot-a-un-centro-de-excelencia-de-automatizacion",
   },

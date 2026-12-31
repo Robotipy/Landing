@@ -15,7 +15,8 @@ const ArticleCta = ({ titulo, texto, botonLabel, botonUrl, linkLabel, linkUrl })
       </p>
     )}
     <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-      <ButtonMain link={botonUrl} text={botonLabel} type="primary" rounded noblank />
+      {/* ButtonMain agrega el idioma por su cuenta. */}
+      <ButtonMain link={botonUrl.replace(/^\/es(?=\/)/, "")} text={botonLabel} type="primary" rounded noblank />
       {linkLabel && linkUrl && (
         <Link
           href={linkUrl}

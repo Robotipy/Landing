@@ -151,7 +151,7 @@ const HeaderBlog = () => {
         <div className="flex lg:flex-1">
           <Link
             className="flex items-center gap-2 shrink-0 "
-            href="/"
+            href="/es"
             title={`${config.appName} hompage`}
           >
             <Image
@@ -220,7 +220,7 @@ const HeaderBlog = () => {
             <Link
               className="flex items-center gap-2 shrink-0 "
               title={`${config.appName} hompage`}
-              href="/"
+              href="/es"
             >
               <Image
                 src={logo}

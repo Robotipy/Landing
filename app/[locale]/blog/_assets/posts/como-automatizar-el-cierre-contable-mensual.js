@@ -90,7 +90,7 @@ export const post = {
     texto:
       "Escríbenos y lo revisamos tarea por tarea sobre tu calendario real de cierre.",
     botonLabel: "Escríbenos",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo automatizar la conciliación bancaria",
     linkUrl: "/blog/como-automatizar-la-conciliacion-bancaria",
   },
@@ -230,7 +230,7 @@ export const post = {
             El orquestador programa la ejecución. El día 3, el cierre empieza a
             la hora fijada sin que nadie apriete un botón, y eso importa porque
             el cierre depende de que las tareas se ejecuten en orden y a tiempo.
-            En <IntLink href="/monitor">Robotipy Monitor</IntLink> ves si cada ejecución terminó bien, cuánto tardó y qué
+            En <IntLink href="/es/monitor">Robotipy Monitor</IntLink> ves si cada ejecución terminó bien, cuánto tardó y qué
             quedó pendiente de revisión.
           </li>
           <li className={styles.li}>

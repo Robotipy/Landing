@@ -24,9 +24,9 @@ export const post = {
     titulo: "¿Tu conciliación bancaria toma días?",
     texto: "Te mostramos cómo un robot la deja lista para revisar solo las excepciones.",
     botonLabel: "Evaluar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver más casos de éxito",
-    linkUrl: "/success-cases",
+    linkUrl: "/es/success-cases",
   },
   content: (
     <>
@@ -115,7 +115,7 @@ export const post = {
 
       <section className="space-y-3">
         <p className={styles.p}>
-          Coordinar proyectos multi-entidad como este es más fácil con las herramientas correctas. Descubre <a href="/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> para gestionar tus proyectos de automatización.
+          Coordinar proyectos multi-entidad como este es más fácil con las herramientas correctas. Descubre <a href="/es/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> para gestionar tus proyectos de automatización.
         </p>
       </section>
 

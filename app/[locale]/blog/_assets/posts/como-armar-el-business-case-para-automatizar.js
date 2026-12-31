@@ -75,7 +75,7 @@ export const post = {
     texto:
       "Armamos el cálculo con tus datos reales para que no tengas que pedir presupuesto a ciegas.",
     botonLabel: "Calcular mi ROI",
-    botonUrl: "/roi-calculator",
+    botonUrl: "/es/roi-calculator",
     linkLabel: "Cuánto cuesta automatizar un proceso",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },
@@ -137,7 +137,7 @@ export const post = {
         </p>
         <p className={styles.p}>
           La{" "}
-          <IntLink href="/roi-calculator">calculadora de ROI</IntLink> hace esa
+          <IntLink href="/es/roi-calculator">calculadora de ROI</IntLink> hace esa
           misma cuenta con los datos reales de tu empresa, sin que tengas que
           pedir nada por escrito.
         </p>

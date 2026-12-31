@@ -25,9 +25,9 @@ export const post = {
     titulo: "¿Tu empresa está lista para lo que viene?",
     texto: "Te ayudamos a integrar RPA, IA y análisis de datos en una sola estrategia.",
     botonLabel: "Prepara tu empresa",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Calcula tu ROI",
-    linkUrl: "/roi-calculator",
+    linkUrl: "/es/roi-calculator",
   },
   content: (
     <>

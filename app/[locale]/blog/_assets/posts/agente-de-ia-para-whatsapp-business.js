@@ -110,9 +110,9 @@ export const post = {
       "Cuéntanos qué preguntan tus clientes por WhatsApp y en qué sistema está la respuesta. El diagnóstico inicial no se cobra, y si te basta una opción más simple te lo vamos a decir.",
     botonLabel: "Revisar mi caso",
     botonUrl:
-      "/contact-us?servicio=chatbot&origen=blog-agente-whatsapp&additionalInfo=Quiero+un+agente+de+IA+para+el+WhatsApp+de+mi+empresa.",
+      "/es/contact-us?servicio=chatbot&origen=blog-agente-whatsapp&additionalInfo=Quiero+un+agente+de+IA+para+el+WhatsApp+de+mi+empresa.",
     linkLabel: "Agentes de IA para empresas",
-    linkUrl: "/chatbot",
+    linkUrl: "/es/chatbot",
   },
   content: (
     <>
@@ -278,7 +278,7 @@ export const post = {
           el día: si el pedido salió, cuánto stock queda, qué factura está
           vencida. El agente consulta el ERP o el CRM, responde con ese dato y
           deja registro. Cuando el sistema no tiene API, un robot de{" "}
-          <IntLink href="/rpa">RPA</IntLink> saca la información y la deja
+          <IntLink href="/es/rpa">RPA</IntLink> saca la información y la deja
           disponible para el agente.
         </p>
         <p className={styles.p}>
@@ -286,7 +286,7 @@ export const post = {
           informar, como crear un pedido o reagendar una visita. Ahí se define
           qué puede hacer solo y qué necesita la aprobación de una persona. Así
           construimos los{" "}
-          <IntLink href="/chatbot">agentes de IA para empresas</IntLink>.
+          <IntLink href="/es/chatbot">agentes de IA para empresas</IntLink>.
         </p>
       </section>
 

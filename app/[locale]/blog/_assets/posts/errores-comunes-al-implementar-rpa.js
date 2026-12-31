@@ -69,7 +69,7 @@ export const post = {
     texto:
       "Miramos el proceso sin costo y te decimos si está listo para automatizar o qué conviene ordenar antes.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cuánto cuesta automatizar",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },
@@ -163,7 +163,7 @@ export const post = {
         </p>
         <p className={styles.p}>
           En los robots que armamos con{" "}
-          <IntLink href="/rocketbot">Rocketbot</IntLink>, cada paso crítico va
+          <IntLink href="/es/rocketbot">Rocketbot</IntLink>, cada paso crítico va
           envuelto en control de errores. Cuando algo se rompe, el robot registra
           en un log qué estaba haciendo, saca una captura de pantalla del momento
           exacto y avisa a un responsable, en lugar de quedarse colgado en
@@ -175,7 +175,7 @@ export const post = {
           contable pregunta por qué no entraron las facturas. Y a esa altura ya
           no hay forma de agregarle el control de errores hacia atrás. Esa capa de
           monitoreo la resolvemos con{" "}
-          <IntLink href="/monitor">Robotipy Monitor</IntLink>.
+          <IntLink href="/es/monitor">Robotipy Monitor</IntLink>.
         </p>
       </section>
 

@@ -24,9 +24,9 @@ export const post = {
     titulo: "¿Quieres un chatbot que venda y resuelva?",
     texto: "Diseñamos asistentes conectados a tu ERP, CRM y pasarela de pagos.",
     botonLabel: "Descubre nuestras soluciones de chatbot",
-    botonUrl: "/chatbot",
+    botonUrl: "/es/chatbot",
     linkLabel: "Habla con nosotros",
-    linkUrl: "/contact-us",
+    linkUrl: "/es/contact-us",
   },
   content: (
     <>

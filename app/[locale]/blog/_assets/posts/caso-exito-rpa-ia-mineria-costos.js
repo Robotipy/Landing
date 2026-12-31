@@ -24,9 +24,9 @@ export const post = {
     titulo: "¿Quieres reducir costos con RPA e IA?",
     texto: "Evaluamos tu proceso y te decimos dónde está el ahorro real.",
     botonLabel: "Evaluar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver más casos de éxito",
-    linkUrl: "/success-cases",
+    linkUrl: "/es/success-cases",
   },
   content: (
     <>
@@ -111,7 +111,7 @@ export const post = {
 
       <section className="space-y-3">
         <p className={styles.p}>
-          Si gestionas proyectos de automatización como este, conoce <a href="/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a>, nuestra herramienta para gestionar proyectos, recursos y clientes de consultoras de tecnología.
+          Si gestionas proyectos de automatización como este, conoce <a href="/es/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a>, nuestra herramienta para gestionar proyectos, recursos y clientes de consultoras de tecnología.
         </p>
       </section>
     </>

@@ -23,9 +23,9 @@ export const post = {
     titulo: "¿Necesitas inteligencia de mercado sin un equipo grande?",
     texto: "Evaluamos cómo un bot puede darte los datos para decidir en cada reunión.",
     botonLabel: "Evaluar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver más casos de éxito",
-    linkUrl: "/success-cases",
+    linkUrl: "/es/success-cases",
   },
   content: (
     <>

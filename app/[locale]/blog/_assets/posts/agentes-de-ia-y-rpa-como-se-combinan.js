@@ -73,7 +73,7 @@ export const post = {
     texto:
       "Cuéntanos qué dato te llega sin formato fijo y evaluamos si un agente dentro del robot resuelve el cuello de botella o si basta con una regla más simple.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "IDP: procesamiento inteligente de documentos",
     linkUrl: "/blog/idp-procesamiento-inteligente-de-documentos",
   },

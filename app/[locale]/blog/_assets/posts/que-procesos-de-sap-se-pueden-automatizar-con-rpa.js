@@ -45,7 +45,7 @@ const faqsJsx = [
       Puede pasar si una actualización cambia las pantallas que el robot usa. Por eso el
       mantenimiento es parte del proyecto, no un extra. Un robot bien construido aísla esos puntos
       para que el ajuste sea rápido. Acá también ayuda{" "}
-      <IntLink href="/monitor">monitorear los robots en producción</IntLink> para detectar la falla
+      <IntLink href="/es/monitor">monitorear los robots en producción</IntLink> para detectar la falla
       apenas ocurre.
     </>
   ),
@@ -111,9 +111,9 @@ export const post = {
     texto:
       "Escríbenos y lo evaluamos sin compromiso: te decimos si conviene automatizarlo con RPA, por API o una mezcla de las dos.",
     botonLabel: "Evaluar mi proceso de SAP",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo calcular el ROI",
-    linkUrl: "/roi-calculator",
+    linkUrl: "/es/roi-calculator",
   },
   content: (
     <>
@@ -357,7 +357,7 @@ export const post = {
         <h3 className={styles.h3}>RPA con un partner</h3>
         <p className={styles.p}>
           Un robot de RPA (nosotros trabajamos con{" "}
-          <IntLink href="/rpa">Rocketbot</IntLink>) usa la misma interfaz de SAP, pero corre en un
+          <IntLink href="/es/rpa">Rocketbot</IntLink>) usa la misma interfaz de SAP, pero corre en un
           servidor, con usuario propio, registro de cada documento, reintentos y alertas. Además lee
           correos, PDF y portales en el mismo flujo, y puede sumar IA para extraer datos de documentos
           o clasificar excepciones. Conviene cuando el proceso es de alto volumen, cruza varios
@@ -395,7 +395,7 @@ export const post = {
           Por eso recomendamos empezar por un proceso de alto volumen y reglas claras: el primer robot
           tiene que demostrar el caso para que el resto de la organización lo acompañe. Si quieres
           ponerle números a tu caso puntual, puedes usar nuestra{" "}
-          <IntLink href="/roi-calculator">calculadora de ROI de automatización</IntLink> o pedirnos un
+          <IntLink href="/es/roi-calculator">calculadora de ROI de automatización</IntLink> o pedirnos un
           assessment del proceso.
         </p>
       </section>
@@ -412,7 +412,7 @@ export const post = {
         <p className={styles.p}>
           Desde ahí, cada proceso que sumas usa la base que ya armaste. Así es como una empresa pasa de
           un robot suelto a un esquema ordenado de automatización que se{" "}
-          <IntLink href="/monitor">monitorea</IntLink> y se mantiene en el tiempo.
+          <IntLink href="/es/monitor">monitorea</IntLink> y se mantiene en el tiempo.
         </p>
       </section>
 

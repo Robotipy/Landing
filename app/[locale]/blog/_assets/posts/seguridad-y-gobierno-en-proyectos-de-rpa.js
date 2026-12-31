@@ -69,7 +69,7 @@ export const post = {
     texto:
       "Revisamos con qué cuenta entra cada robot, qué permisos tiene y dónde están sus credenciales, antes de que lo pregunte el auditor.",
     botonLabel: "Revisar mis robots",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo monitorear robots en producción",
     linkUrl: "/blog/como-monitorear-robots-rpa-en-produccion",
   },

@@ -68,7 +68,7 @@ export const post = {
     texto:
       "Si no tienes claro si tu proceso justifica un robot, cuéntanos cuál es. Te damos una recomendación concreta y sin costo: automatizarlo, esperar o resolverlo de otra forma.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo priorizar qué procesos automatizar",
     linkUrl: "/blog/como-priorizar-que-procesos-automatizar",
   },

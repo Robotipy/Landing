@@ -69,7 +69,7 @@ export const post = {
     texto:
       "Revisamos sin costo tu proceso para decirte si justifica un proyecto de RPA y qué deberías pedirle a cualquier partner que cotices, incluido Robotipy.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cuánto cuesta automatizar un proceso",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },

@@ -102,9 +102,9 @@ export const post = {
     texto:
       "Con tres datos (cuántas facturas procesas, cuánto tardan y dónde se traban) estimamos el ROI en una llamada.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us?servicio=automatizacion&origen=blog-cuentas-por-pagar&additionalInfo=Quiero+automatizar+mis+cuentas+por+pagar.",
+    botonUrl: "/es/contact-us?servicio=automatizacion&origen=blog-cuentas-por-pagar&additionalInfo=Quiero+automatizar+mis+cuentas+por+pagar.",
     linkLabel: "Calcula tu ROI",
-    linkUrl: "/roi-calculator",
+    linkUrl: "/es/roi-calculator",
   },
   content: (
     <>
@@ -267,7 +267,7 @@ export const post = {
         <h2 className={styles.h2}>Cómo se ve esto con Rocketbot y Robotipy</h2>
         <p className={styles.p}>
           En los proyectos que implementamos sobre{" "}
-          <IntLink href="/rocketbot">Rocketbot</IntLink>, el flujo de cuentas por
+          <IntLink href="/es/rocketbot">Rocketbot</IntLink>, el flujo de cuentas por
           pagar combina tres piezas. Un robot que corre desatendido para
           monitorear correo y descargar facturas. Un módulo de procesamiento de
           documentos que convierte el PDF en datos estructurados aunque el
@@ -277,7 +277,7 @@ export const post = {
         <p className={styles.p}>
           La parte que más tranquiliza a los equipos de finanzas no es la
           velocidad, es el control. Con{" "}
-          <IntLink href="/monitor">Robotipy Monitor</IntLink> puedes ver en
+          <IntLink href="/es/monitor">Robotipy Monitor</IntLink> puedes ver en
           tiempo real cuántas facturas procesó el robot, cuántas pasaron derecho
           y cuántas separó como excepción para revisión humana. Nadie te pide que
           confíes a ciegas: el robot trabaja a la vista, con cada acción

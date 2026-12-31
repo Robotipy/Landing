@@ -66,9 +66,9 @@ export const post = {
     texto:
       "Lo evaluamos sin compromiso y te decimos si conviene automatizarlo con Rocketbot, por API o una mezcla de las dos.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Por qué somos Platinum Partner",
-    linkUrl: "/rocketbot",
+    linkUrl: "/es/rocketbot",
   },
   content: (
     <>
@@ -80,7 +80,7 @@ export const post = {
             certificación del fabricante
           </strong>
           . Esto nos posiciona como uno de los{" "}
-          <IntLink href="/rocketbot">implementadores de Rocketbot</IntLink> con
+          <IntLink href="/es/rocketbot">implementadores de Rocketbot</IntLink> con
           mayor certificación en Chile y Latinoamérica, con más de 80 proyectos
           de automatización en producción en 8 países, incluyendo clientes en
           España. Y hay un detalle que pocos partners pueden igualar:{" "}
@@ -153,8 +153,8 @@ export const post = {
         <p className={styles.p}>
           Si tienes un proceso repetitivo que hoy se hace a mano, lo evaluamos
           sin compromiso y te decimos si conviene automatizarlo con Rocketbot.{" "}
-          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-robotipy-platinum-partner-rocketbot">Habla con nosotros</IntLink> o{" "}
-          <IntLink href="/success-cases">mira nuestros casos de éxito</IntLink>.
+          <IntLink href="/es/contact-us?servicio=automatizacion&origen=blog-robotipy-platinum-partner-rocketbot">Habla con nosotros</IntLink> o{" "}
+          <IntLink href="/es/success-cases">mira nuestros casos de éxito</IntLink>.
         </p>
       </section>
 

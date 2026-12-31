@@ -66,9 +66,9 @@ export const post = {
     titulo: "¿Pagas licencias de RPA que penalizan tu escalabilidad?",
     texto: "Evaluamos tu ecosistema y te mostramos el ahorro de TCO con Rocketbot.",
     botonLabel: "Agenda una evaluación técnica",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Conoce RPA con Rocketbot",
-    linkUrl: "/rpa",
+    linkUrl: "/es/rpa",
   },
   content: (
     <>
@@ -144,15 +144,15 @@ export const post = {
         <h2 className={styles.h2}>¿Quién implementa Rocketbot en Chile?</h2>
         <p className={styles.p}>
           Rocketbot se implementa a través de su red de partners. Robotipy es{" "}
-          <IntLink href="/rocketbot">Platinum Partner de Rocketbot</IntLink>, el
+          <IntLink href="/es/rocketbot">Platinum Partner de Rocketbot</IntLink>, el
           nivel más alto del programa, con más de 80 proyectos de automatización
           en la región. Danilo Toro, nuestro fundador, fue desarrollador de
           Rocketbot durante 6 años, así que conocemos la plataforma por dentro.
         </p>
         <p className={styles.p}>
           Trabajamos con empresas en{" "}
-          <IntLink href="/rocketbot/chile">Chile</IntLink> y{" "}
-          <IntLink href="/rocketbot/argentina">Argentina</IntLink>. Si quieres
+          <IntLink href="/es/rocketbot/chile">Chile</IntLink> y{" "}
+          <IntLink href="/es/rocketbot/argentina">Argentina</IntLink>. Si quieres
           saber qué exige el tier Platinum, lo explicamos en{" "}
           <IntLink href="/blog/robotipy-platinum-partner-rocketbot">
             Robotipy es Platinum Partner de Rocketbot

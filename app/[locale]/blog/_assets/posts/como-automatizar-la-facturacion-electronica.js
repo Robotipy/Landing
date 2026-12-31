@@ -71,7 +71,7 @@ export const post = {
     texto:
       "Con esa cifra y una descripción de cómo los revisas hoy, podemos estimar en una llamada si el caso se justifica.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo automatizar cuentas por pagar",
     linkUrl: "/blog/como-automatizar-cuentas-por-pagar-y-carga-de-facturas",
   },

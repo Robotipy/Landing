@@ -145,7 +145,7 @@ export const post = {
     texto:
       "Agenda un diagnóstico gratuito de 20 minutos y te decimos qué procesos automatizar y cuánto ahorrarías.",
     botonLabel: "Quiero mi diagnóstico gratuito",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver casos de éxito",
     linkUrl: "/blog/category/casos-de-exito",
   },
@@ -418,7 +418,7 @@ export const post = {
               <tr><td className={ui.td}>Carga de pedidos en ERP</td><td className={ui.td}>Operaciones / Logística</td><td className={ui.td}>Eliminación de carga manual diaria</td><td className={ui.td}><span className={ui.badge("green")}>Fácil</span></td></tr>
               <tr><td className={ui.td}>Envío de reportes automáticos</td><td className={ui.td}>Gerencia / Comercial</td><td className={ui.td}>1–3 horas/semana → automático</td><td className={ui.td}><span className={ui.badge("green")}>Fácil</span></td></tr>
               <tr><td className={ui.td}>Seguimiento de envíos y logística</td><td className={ui.td}>Logística</td><td className={ui.td}>Alertas en tiempo real sin intervención</td><td className={ui.td}><span className={ui.badge("orange")}>Moderado</span></td></tr>
-              <tr><td className={ui.td}>Atención de consultas frecuentes (<Link href="/chatbot" className="link link-accent">chatbot</Link>)</td><td className={ui.td}>Atención al cliente</td><td className={ui.td}>80% de consultas resueltas sin humano</td><td className={ui.td}><span className={ui.badge("orange")}>Moderado</span></td></tr>
+              <tr><td className={ui.td}>Atención de consultas frecuentes (<Link href="/es/chatbot" className="link link-accent">chatbot</Link>)</td><td className={ui.td}>Atención al cliente</td><td className={ui.td}>80% de consultas resueltas sin humano</td><td className={ui.td}><span className={ui.badge("orange")}>Moderado</span></td></tr>
               <tr><td className={ui.td}>Procesamiento de solicitudes de seguros</td><td className={ui.td}>Seguros / Salud</td><td className={ui.td}>De días a horas</td><td className={ui.td}><span className={ui.badge("orange")}>Moderado</span></td></tr>
               <tr><td className={ui.td}>Validación de datos entre sistemas</td><td className={ui.td}>TI / Operaciones</td><td className={ui.td}>Eliminación de errores de tipeo</td><td className={ui.td}><span className={ui.badge("green")}>Fácil</span></td></tr>
             </tbody>
@@ -745,24 +745,24 @@ export const post = {
         </p>
         <ul className={styles.ul}>
           <li className={styles.li}>
-            <Link href="/rpa" className="link link-accent">
+            <Link href="/es/rpa" className="link link-accent">
               Automatización RPA con Rocketbot
             </Link>: cómo construimos bots, qué procesos automatizar primero y nuestra metodología
             de implementación.
           </li>
           <li className={styles.li}>
-            <Link href="/chatbot" className="link link-accent">
+            <Link href="/es/chatbot" className="link link-accent">
               Chatbots con IA
             </Link>: asistentes conversacionales conectados a tus datos para atención al cliente y
             equipos internos.
           </li>
           <li className={styles.li}>
-            <Link href="/desarrollo-software" className="link link-accent">
+            <Link href="/es/desarrollo-software" className="link link-accent">
               Desarrollo de software a medida
             </Link>: cuando el proceso necesita un sistema propio en vez de (o además de) un bot.
           </li>
           <li className={styles.li}>
-            <Link href="/roi-calculator" className="link link-accent">
+            <Link href="/es/roi-calculator" className="link link-accent">
               Calculadora ROI RPA
             </Link>: estima ahorros, payback y VPN antes de presentar el caso de negocio.
           </li>

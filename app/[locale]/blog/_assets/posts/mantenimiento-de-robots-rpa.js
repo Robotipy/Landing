@@ -70,7 +70,7 @@ export const post = {
     texto:
       "Revisamos el registro de corridas, identificamos el patrón y te decimos si es correctivo, evolutivo o algo del entorno.",
     botonLabel: "Evaluar mi robot",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo monitorear robots en producción",
     linkUrl: "/blog/como-monitorear-robots-rpa-en-produccion",
   },

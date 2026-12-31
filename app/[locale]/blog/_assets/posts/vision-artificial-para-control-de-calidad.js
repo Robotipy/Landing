@@ -105,9 +105,9 @@ export const post = {
     texto:
       "Envíanos fotos de unidades buenas y con defecto. Te decimos si el caso es viable, qué cámara pide y en qué rango de costo cae.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-control-calidad&additionalInfo=Me+interesa+control+de+calidad+con+visi%C3%B3n+artificial.",
+    botonUrl: "/es/contact-us?servicio=videoanalisis&origen=blog-control-calidad&additionalInfo=Me+interesa+control+de+calidad+con+visi%C3%B3n+artificial.",
     linkLabel: "Calculadora de costo de visión artificial",
-    linkUrl: "/calculadora-vision-artificial",
+    linkUrl: "/es/calculadora-vision-artificial",
   },
   content: (
     <>

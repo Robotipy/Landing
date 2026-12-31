@@ -24,9 +24,9 @@ export const post = {
     titulo: "¿Tienes sistemas que no se hablan entre sí?",
     texto: "Evaluamos si RPA puede conectarlos en semanas, sin tocar las APIs de ninguno.",
     botonLabel: "Evaluar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver más casos de éxito",
-    linkUrl: "/success-cases",
+    linkUrl: "/es/success-cases",
   },
   content: (
     <>
@@ -111,7 +111,7 @@ export const post = {
 
       <section className="space-y-3">
         <p className={styles.p}>
-          Proyectos con integraciones complejas como este requieren visibilidad total del avance. Conoce <a href="/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> para gestionar este tipo de iniciativas de forma profesional.
+          Proyectos con integraciones complejas como este requieren visibilidad total del avance. Conoce <a href="/es/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> para gestionar este tipo de iniciativas de forma profesional.
         </p>
       </section>
     </>

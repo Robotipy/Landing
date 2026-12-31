@@ -141,9 +141,9 @@ export const post = {
       "Cuéntanos qué punto quieres medir. Revisamos una muestra de tu video y te decimos qué datos se pueden sacar y cuánto costaría el estudio completo.",
     botonLabel: "Contactar a Robotipy",
     botonUrl:
-      "/contact-us?servicio=videoanalisis&origen=blog-drones&additionalInfo=Quiero+analizar+video+de+dron.",
+      "/es/contact-us?servicio=videoanalisis&origen=blog-drones&additionalInfo=Quiero+analizar+video+de+dron.",
     linkLabel: "Calcular el costo de un aforo",
-    linkUrl: "/calculadora-aforo-vehicular",
+    linkUrl: "/es/calculadora-aforo-vehicular",
   },
   content: (
     <>

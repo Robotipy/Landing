@@ -120,9 +120,9 @@ export const post = {
     texto:
       "Revisamos tus procesos, tus sistemas actuales y tus integraciones, y te decimos qué conviene construir, qué conviene comprar y qué conviene conectar. El descubrimiento no tiene costo.",
     botonLabel: "Agendar descubrimiento",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Desarrollo de software en Chile",
-    linkUrl: "/desarrollo-software/chile",
+    linkUrl: "/es/desarrollo-software/chile",
   },
   content: (
     <>
@@ -326,7 +326,7 @@ export const post = {
             cuánto cuesta automatizar un proceso
           </IntLink>{" "}
           y puedes estimar el retorno en la{" "}
-          <IntLink href="/roi-calculator">calculadora de ROI</IntLink>.
+          <IntLink href="/es/roi-calculator">calculadora de ROI</IntLink>.
         </p>
       </section>
 
@@ -466,7 +466,7 @@ export const post = {
           <IntLink href="/blog/como-integrar-rpa-con-tu-erp-sap-finnegans-y-otros">
             cómo integrar RPA con tu ERP
           </IntLink>{" "}
-          y nuestro <IntLink href="/rpa">servicio de RPA</IntLink> si ese es tu
+          y nuestro <IntLink href="/es/rpa">servicio de RPA</IntLink> si ese es tu
           caso.
         </p>
         <p className={styles.p}>
@@ -474,13 +474,13 @@ export const post = {
           descubrimiento gratuito que termina con un presupuesto detallado y un
           plan de sprints, diseño UX/UI, desarrollo ágil por sprints, pruebas y
           QA, despliegue y soporte. El detalle está en{" "}
-          <IntLink href="/desarrollo-software">desarrollo de software</IntLink>{" "}
+          <IntLink href="/es/desarrollo-software">desarrollo de software</IntLink>{" "}
           y, para empresas chilenas, en{" "}
-          <IntLink href="/desarrollo-software/chile">
+          <IntLink href="/es/desarrollo-software/chile">
             desarrollo de software a medida en Chile
           </IntLink>
           . Si quieres revisar tu caso,{" "}
-          <IntLink href="/contact-us?servicio=software&origen=blog-software-a-medida-o-saas">escríbenos</IntLink>.
+          <IntLink href="/es/contact-us?servicio=software&origen=blog-software-a-medida-o-saas">escríbenos</IntLink>.
         </p>
       </section>
 

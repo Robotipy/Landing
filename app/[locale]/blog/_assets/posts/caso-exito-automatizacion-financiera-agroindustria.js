@@ -24,9 +24,9 @@ export const post = {
     titulo: "¿Tu agroindustria pierde horas en tareas financieras?",
     texto: "Te mostramos qué procesos automatizar primero y cuánto puedes ahorrar.",
     botonLabel: "Evaluar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Ver más casos de éxito",
-    linkUrl: "/success-cases",
+    linkUrl: "/es/success-cases",
   },
   content: (
     <>
@@ -100,7 +100,7 @@ export const post = {
 
       <section className="space-y-3">
         <p className={styles.p}>
-          Escalar automatizaciones a múltiples unidades de negocio requiere planificación. <a href="/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> te ayuda a gestionar recursos, timelines y clientes en un solo lugar.
+          Escalar automatizaciones a múltiples unidades de negocio requiere planificación. <a href="/es/projects" className="text-cyan-400 hover:underline font-semibold">Robotipy Projects</a> te ayuda a gestionar recursos, timelines y clientes en un solo lugar.
         </p>
       </section>
 

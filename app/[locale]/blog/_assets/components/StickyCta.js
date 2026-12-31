@@ -5,7 +5,7 @@ import Link from "next/link";
 
 // CTA flotante "Agenda una reunión" que aparece al pasar el header, para que la
 // conversión esté siempre a mano sin volver arriba.
-const StickyCta = ({ href = "/contact-us" }) => {
+const StickyCta = ({ href = "/es/contact-us" }) => {
   const [show, setShow] = useState(false);
 
   useEffect(() => {

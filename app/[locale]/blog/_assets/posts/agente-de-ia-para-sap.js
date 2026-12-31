@@ -111,9 +111,9 @@ export const post = {
       "Cuéntanos qué versión de SAP usas y qué le quieres preguntar o pedir. En el diagnóstico, que no se cobra, revisamos si basta con lo que ya trae SAP o si conviene construir algo.",
     botonLabel: "Revisar mi caso",
     botonUrl:
-      "/contact-us?servicio=chatbot&origen=blog-agente-sap&additionalInfo=Quiero+evaluar+un+agente+de+IA+para+SAP.",
+      "/es/contact-us?servicio=chatbot&origen=blog-agente-sap&additionalInfo=Quiero+evaluar+un+agente+de+IA+para+SAP.",
     linkLabel: "Agentes de IA para empresas",
-    linkUrl: "/chatbot",
+    linkUrl: "/es/chatbot",
   },
   content: (
     <>

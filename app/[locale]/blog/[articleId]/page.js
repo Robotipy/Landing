@@ -65,19 +65,19 @@ const EVERGREEN = [
   {
     tag: "Herramienta",
     title: "Calcula el ROI de automatizar",
-    href: "/roi-calculator",
+    href: "/es/roi-calculator",
     meta: "Calculadora interactiva",
   },
   {
     tag: "Casos de éxito",
     title: "Casos reales de automatización",
-    href: "/success-cases",
+    href: "/es/success-cases",
     meta: "Resultados medibles",
   },
   {
     tag: "Robotipy",
     title: "Conoce qué hacemos",
-    href: "/",
+    href: "/es",
     meta: "RPA, IA y software a medida",
   },
 ];
@@ -88,9 +88,9 @@ const DEFAULT_CTA = {
   texto:
     "Cuéntanos tu caso y te decimos por dónde empezar, sin compromiso.",
   botonLabel: "Agenda una reunión",
-  botonUrl: "/contact-us",
+  botonUrl: "/es/contact-us",
   linkLabel: "Calcula tu ROI",
-  linkUrl: "/roi-calculator",
+  linkUrl: "/es/roi-calculator",
 };
 
 export default async function Article({ params }) {

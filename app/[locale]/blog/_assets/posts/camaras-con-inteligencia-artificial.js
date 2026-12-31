@@ -104,9 +104,9 @@ export const post = {
     texto:
       "Envíanos una muestra de lo que graban tus cámaras y lo que quieres saber. Te decimos si se resuelve con el video que ya tienes o si de verdad hace falta comprar equipos.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-camaras-ia&additionalInfo=Estoy+evaluando+c%C3%A1maras+con+inteligencia+artificial.",
+    botonUrl: "/es/contact-us?servicio=videoanalisis&origen=blog-camaras-ia&additionalInfo=Estoy+evaluando+c%C3%A1maras+con+inteligencia+artificial.",
     linkLabel: "Calculadora de costo de visión artificial",
-    linkUrl: "/calculadora-vision-artificial",
+    linkUrl: "/es/calculadora-vision-artificial",
   },
   content: (
     <>
@@ -183,7 +183,7 @@ export const post = {
                 <td className={ui.td}>USD 7 por hora de video</td>
                 <td className={ui.td}>Conteos y reportes, sin comprar equipos. No da alertas en el momento</td>
                 <td className={ui.td}>
-                  <IntLink href="/analysis">YOAO, de Robotipy</IntLink>
+                  <IntLink href="/es/analysis">YOAO, de Robotipy</IntLink>
                 </td>
               </tr>
             </tbody>

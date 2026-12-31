@@ -150,7 +150,7 @@ export const post = {
     texto:
       "Cuéntanos qué proceso quieres automatizar. El diagnóstico inicial no tiene costo y te sirve para comparar nuestra propuesta con las demás.",
     botonLabel: "Pedir diagnóstico",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cuánto cuesta automatizar",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },
@@ -378,14 +378,16 @@ export const post = {
           (Anthropic) y Python. Con esas herramientas hemos automatizado
           procesos sobre SAP, Finnegans, AS400, Defontana y portales bancarios
           de Chile y de Argentina. Los casos publicados están en{" "}
-          <IntLink href="/casos-exito">casos de éxito</IntLink>.
+          <IntLink href="/es/casos-exito">casos de éxito</IntLink>, y en{" "}
+          <IntLink href="/es/automatizacion-de-procesos">nuestro servicio de automatización de procesos</IntLink>{" "}
+          está lo que incluye un proyecto y cuánto cuesta.
         </p>
         <p className={styles.p}>
           El desarrollo cuesta en promedio USD 6.000 e incluye un mes de trabajo
           y la marcha blanca. La licencia de Rocketbot, de USD 2.640, se cobra
           solo si no tienes una propia. El soporte mensual es opcional y cuesta
           desde USD 300. Monitoreamos los robots con{" "}
-          <IntLink href="/monitor">Robotipy Monitor</IntLink>. El diagnóstico
+          <IntLink href="/es/monitor">Robotipy Monitor</IntLink>. El diagnóstico
           inicial no tiene costo. Lo que acordemos sobre código, credenciales y
           datos debería quedar escrito en la propuesta, igual que se lo pedirías
           a cualquier otro proveedor.

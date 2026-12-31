@@ -75,7 +75,7 @@ export const post = {
     texto:
       "Armamos el inventario contigo y te recomendamos un orden, incluidos los procesos que es mejor posponer o dejar fuera.",
     botonLabel: "Evaluar mis procesos",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo calcular el ROI en proyectos RPA",
     linkUrl: "/blog/como-calcular-el-roi-en-proyectos-rpa",
   },

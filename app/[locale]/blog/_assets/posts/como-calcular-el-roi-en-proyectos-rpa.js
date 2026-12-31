@@ -32,9 +32,9 @@ export const post = {
     titulo: "¿Quieres calcular el ROI de tu automatización?",
     texto: "Usa nuestra calculadora y obtén una estimación precisa en menos de 3 minutos.",
     botonLabel: "Calcula tu ROI",
-    botonUrl: "/roi-calculator",
+    botonUrl: "/es/roi-calculator",
     linkLabel: "Habla con nosotros",
-    linkUrl: "/contact-us",
+    linkUrl: "/es/contact-us",
   },
   // The actual content of the article that will be shown under the <h1> title in the article page.
   content: (

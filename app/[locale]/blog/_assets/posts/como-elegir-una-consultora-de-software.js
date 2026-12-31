@@ -119,9 +119,9 @@ export const post = {
     texto:
       "Cuéntanos qué necesitas. Hacemos el descubrimiento sin costo y te entregamos un presupuesto detallado y un plan de sprints que puedes comparar con cualquier otra propuesta.",
     botonLabel: "Conversar mi proyecto",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Desarrollo de software a medida",
-    linkUrl: "/desarrollo-software",
+    linkUrl: "/es/desarrollo-software",
   },
   content: (
     <>
@@ -445,12 +445,12 @@ export const post = {
         </ul>
         <p className={styles.p}>
           Puedes ver el detalle en nuestra página de{" "}
-          <IntLink href="/desarrollo-software">desarrollo de software</IntLink>,
+          <IntLink href="/es/desarrollo-software">desarrollo de software</IntLink>,
           con versiones para{" "}
-          <IntLink href="/desarrollo-software/chile">Chile</IntLink> y{" "}
-          <IntLink href="/desarrollo-software/argentina">Argentina</IntLink>.
+          <IntLink href="/es/desarrollo-software/chile">Chile</IntLink> y{" "}
+          <IntLink href="/es/desarrollo-software/argentina">Argentina</IntLink>.
           Si estás comparando propuestas,{" "}
-          <IntLink href="/contact-us?servicio=software&origen=blog-como-elegir-una-consultora-de-software">escríbenos</IntLink> y te enviamos la
+          <IntLink href="/es/contact-us?servicio=software&origen=blog-como-elegir-una-consultora-de-software">escríbenos</IntLink> y te enviamos la
           nuestra para que la pongas en la misma tabla que las demás.
         </p>
       </section>

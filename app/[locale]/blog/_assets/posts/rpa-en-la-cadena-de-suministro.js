@@ -106,7 +106,7 @@ export const post = {
     texto:
       "Revisamos tus proveedores, tus sistemas y los canales por donde llegan los documentos, y te decimos qué proceso conviene automatizar primero.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Automatizar cuentas por pagar",
     linkUrl: "/blog/como-automatizar-cuentas-por-pagar-y-carga-de-facturas",
   },

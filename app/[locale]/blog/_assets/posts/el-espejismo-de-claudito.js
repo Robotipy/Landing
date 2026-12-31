@@ -69,7 +69,7 @@ export const post = {
     texto:
       "Cuéntanos cómo funciona hoy tu proceso. Lo revisamos sin costo y te decimos qué parte conviene automatizar y con qué tecnología. A veces la recomendación es dejarlo como está.",
     botonLabel: "Hablemos de tu proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cuándo NO conviene automatizar un proceso",
     linkUrl: "/blog/cuando-no-conviene-automatizar-un-proceso",
   },

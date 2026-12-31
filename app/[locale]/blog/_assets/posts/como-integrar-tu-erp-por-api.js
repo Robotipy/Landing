@@ -120,9 +120,9 @@ export const post = {
     texto:
       "Revisamos qué datos se mueven, qué API tienes disponible y dónde conviene un robot. El descubrimiento no tiene costo y termina con un presupuesto y un plan de sprints.",
     botonLabel: "Revisar mi integración",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Integración de ERP",
-    linkUrl: "/integracion-erp",
+    linkUrl: "/es/integracion-erp",
   },
   content: (
     <>
@@ -455,11 +455,11 @@ export const post = {
         </div>
         <p className={styles.p}>
           Nuestro servicio de{" "}
-          <IntLink href="/integracion-erp">integración de ERP</IntLink> cubre
+          <IntLink href="/es/integracion-erp">integración de ERP</IntLink> cubre
           los tres caminos, y los proyectos más grandes van por{" "}
-          <IntLink href="/desarrollo-software">desarrollo de software</IntLink>{" "}
+          <IntLink href="/es/desarrollo-software">desarrollo de software</IntLink>{" "}
           (en Chile, por{" "}
-          <IntLink href="/desarrollo-software/chile">
+          <IntLink href="/es/desarrollo-software/chile">
             desarrollo de software a medida en Chile
           </IntLink>
           ). Partimos con un descubrimiento gratuito que termina con un
@@ -469,7 +469,7 @@ export const post = {
             cómo elegir una consultora de software
           </PostLink>{" "}
           te puede servir. Para revisar tu caso,{" "}
-          <IntLink href="/contact-us?servicio=software&origen=blog-como-integrar-tu-erp-por-api">escríbenos</IntLink>.
+          <IntLink href="/es/contact-us?servicio=software&origen=blog-como-integrar-tu-erp-por-api">escríbenos</IntLink>.
         </p>
       </section>
 

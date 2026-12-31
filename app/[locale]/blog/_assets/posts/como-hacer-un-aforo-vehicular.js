@@ -88,9 +88,9 @@ export const post = {
     texto:
       "Si ya tienes video del punto, o puedes grabarlo con un dron, te devolvemos el conteo por acceso, movimiento y categoría en bloques de 15 minutos.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-aforo&additionalInfo=Me+interesa+automatizar+aforos+vehiculares+con+video.",
+    botonUrl: "/es/contact-us?servicio=videoanalisis&origen=blog-aforo&additionalInfo=Me+interesa+automatizar+aforos+vehiculares+con+video.",
     linkLabel: "Calculadora de costo de aforo vehicular",
-    linkUrl: "/calculadora-aforo-vehicular",
+    linkUrl: "/es/calculadora-aforo-vehicular",
   },
   content: (
     <>

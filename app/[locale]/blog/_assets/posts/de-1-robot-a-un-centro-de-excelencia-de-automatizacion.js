@@ -89,7 +89,7 @@ export const post = {
     texto:
       "Revisamos cuántos robots tienes, cómo están construidos y quién los opera, y te decimos qué conviene ordenar antes de sumar el siguiente.",
     botonLabel: "Revisar mi caso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Seguridad y gobierno en RPA",
     linkUrl: "/blog/seguridad-y-gobierno-en-proyectos-de-rpa",
   },
@@ -336,7 +336,7 @@ export const post = {
             cuánto cuesta automatizar un proceso
           </IntLink>
           . Si quieres revisar tu caso con nosotros,{" "}
-          <IntLink href="/contact-us?servicio=automatizacion&origen=blog-de-1-robot-a-un-centro-de-excelencia-de-automatizacion">escríbenos</IntLink>.
+          <IntLink href="/es/contact-us?servicio=automatizacion&origen=blog-de-1-robot-a-un-centro-de-excelencia-de-automatizacion">escríbenos</IntLink>.
         </p>
       </section>
     </>

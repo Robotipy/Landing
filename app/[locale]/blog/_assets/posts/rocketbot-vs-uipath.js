@@ -120,7 +120,7 @@ export const post = {
     texto:
       "Revisamos sin costo tu proceso y te decimos qué herramienta conviene, cuánto costaría y si de verdad justifica automatizarlo.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us?servicio=automatizacion&origen=blog-rocketbot-uipath",
+    botonUrl: "/es/contact-us?servicio=automatizacion&origen=blog-rocketbot-uipath",
     linkLabel: "Cuánto cuesta automatizar un proceso",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },
@@ -361,8 +361,8 @@ export const post = {
         </ul>
         <p className={styles.p}>
           Si te inclinas por Rocketbot, en{" "}
-          <IntLink href="/rocketbot/chile">Rocketbot en Chile</IntLink> y en{" "}
-          <IntLink href="/rpa">nuestra página de RPA</IntLink> tienes el detalle
+          <IntLink href="/es/rocketbot/chile">Rocketbot en Chile</IntLink> y en{" "}
+          <IntLink href="/es/rpa">nuestra página de RPA</IntLink> tienes el detalle
           de cómo trabajamos, y en{" "}
           <IntLink href="/blog/porque-elegir-rocketbot">
             por qué elegir Rocketbot
@@ -393,7 +393,7 @@ export const post = {
           Trabajamos con Rocketbot, UiPath y Power Automate, así que se puede
           mantener lo que ya funciona y mover solo lo que se paga. El detalle de
           qué incluye está en{" "}
-          <IntLink href="/rpa-administrado">
+          <IntLink href="/es/rpa-administrado">
             hacemos y mantenemos los robots de tu empresa
           </IntLink>
           .

@@ -69,7 +69,7 @@ export const post = {
     titulo: "¿Tienes un proceso relevado y quieres saber si es automatizable?",
     texto: "Escríbenos y lo revisamos: te decimos qué falta capturar antes de escribir una sola línea del robot.",
     botonLabel: "Escríbenos",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Qué procesos de SAP automatizar",
     linkUrl: "/blog/que-procesos-de-sap-se-pueden-automatizar-con-rpa",
   },

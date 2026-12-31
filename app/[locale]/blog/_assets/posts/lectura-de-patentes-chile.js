@@ -80,7 +80,7 @@ const ui = {
 const slug = "lectura-de-patentes-chile";
 
 const contactUrl =
-  "/contact-us?servicio=videoanalisis&origen=blog-patentes&additionalInfo=Me+interesa+la+lectura+de+patentes.";
+  "/es/contact-us?servicio=videoanalisis&origen=blog-patentes&additionalInfo=Me+interesa+la+lectura+de+patentes.";
 
 export const post = {
   slug,
@@ -116,7 +116,7 @@ export const post = {
     botonLabel: "Revisar mi caso",
     botonUrl: contactUrl,
     linkLabel: "Sistema de lectura de patentes",
-    linkUrl: "/lectura-de-patentes",
+    linkUrl: "/es/lectura-de-patentes",
   },
   content: (
     <>

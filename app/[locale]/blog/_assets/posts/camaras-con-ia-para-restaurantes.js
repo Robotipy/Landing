@@ -121,9 +121,9 @@ export const post = {
     texto:
       "Cuéntanos cuántos locales tienes y qué ven tus cámaras. En una reunión de 30 minutos, sin costo, revisamos un video tuyo en hora punta y te decimos qué se puede medir.",
     botonLabel: "Revisar mi caso",
-    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-restaurantes&additionalInfo=Quiero+medir+filas+y+clientes+en+mi+restaurante.",
+    botonUrl: "/es/contact-us?servicio=videoanalisis&origen=blog-restaurantes&additionalInfo=Quiero+medir+filas+y+clientes+en+mi+restaurante.",
     linkLabel: "Visión artificial para empresas",
-    linkUrl: "/vision-artificial",
+    linkUrl: "/es/vision-artificial",
   },
   content: (
     <>

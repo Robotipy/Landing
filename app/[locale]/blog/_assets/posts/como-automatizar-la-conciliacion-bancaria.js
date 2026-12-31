@@ -227,7 +227,7 @@ export const post = {
     texto:
       "Cuéntanos cuántos bancos, cuentas y movimientos manejas, y te decimos qué canal conviene para cada banco y si el robot se paga.",
     botonLabel: "Evaluar mi conciliación",
-    botonUrl: "/contact-us?servicio=automatizacion&origen=blog-conciliacion",
+    botonUrl: "/es/contact-us?servicio=automatizacion&origen=blog-conciliacion",
     linkLabel: "Cuánto cuesta automatizar un proceso",
     linkUrl: "/blog/cuanto-cuesta-automatizar-un-proceso",
   },
@@ -247,7 +247,7 @@ export const post = {
           En Robotipy hemos automatizado procesos sobre portales y cartolas de
           bancos de Chile y de Argentina, y sobre ERP como SAP, Defontana y
           Finnegans, dentro de nuestro servicio de{" "}
-          <IntLink href="/rpa">automatización con RPA</IntLink>. De esos
+          <IntLink href="/es/rpa">automatización con RPA</IntLink>. De esos
           proyectos salen los criterios que usamos para elegir el canal de cada
           banco, manejar el token sin debilitar la seguridad y decidir cuándo
           recomendamos no automatizar.

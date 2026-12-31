@@ -25,9 +25,9 @@ export const post = {
     titulo: "¿Quieres saber qué procesos de tu empresa puedes automatizar?",
     texto: "Identificamos los procesos con mejor retorno y te proponemos por dónde empezar.",
     botonLabel: "Agenda una consultoría gratuita",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Calcula tu ROI",
-    linkUrl: "/roi-calculator",
+    linkUrl: "/es/roi-calculator",
   },
   content: (
     <>

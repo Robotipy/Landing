@@ -117,9 +117,9 @@ export const post = {
     texto:
       "Cuéntanos qué quieres saber: entradas por hora, ocupación o tiempo de espera. Revisamos una muestra de tus cámaras y te decimos qué se puede medir.",
     botonLabel: "Agenda una reunión",
-    botonUrl: "/contact-us?servicio=videoanalisis&origen=blog-contador-personas&additionalInfo=Me+interesa+contar+personas+con+mis+c%C3%A1maras.",
+    botonUrl: "/es/contact-us?servicio=videoanalisis&origen=blog-contador-personas&additionalInfo=Me+interesa+contar+personas+con+mis+c%C3%A1maras.",
     linkLabel: "Visión artificial para empresas e instituciones",
-    linkUrl: "/vision-artificial",
+    linkUrl: "/es/vision-artificial",
   },
   content: (
     <>

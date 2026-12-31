@@ -84,9 +84,9 @@ export const post = {
     texto:
       "Cuéntanos cómo funciona hoy el proceso y en cuánto tiempo te damos un número, no una demo genérica.",
     botonLabel: "Pedir cotización",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Calcula tu ROI",
-    linkUrl: "/roi-calculator",
+    linkUrl: "/es/roi-calculator",
   },
   content: (
     <>
@@ -198,7 +198,7 @@ export const post = {
           confusiones más comunes que vemos: pensar que los USD 2.640 son parte
           fija de cualquier proyecto, cuando en realidad dependen de un solo dato
           puntual, si el cliente ya tiene licencia o no. Si trabajas sobre{" "}
-          <IntLink href="/rocketbot">Rocketbot</IntLink>, ese punto lo resolvemos
+          <IntLink href="/es/rocketbot">Rocketbot</IntLink>, ese punto lo resolvemos
           en la etapa de cotización.
         </p>
       </section>
@@ -260,7 +260,7 @@ export const post = {
           hoy nadie mide pero que existe. Un proceso donde dos personas se pasan
           medio día cada semana suele pagar el proyecto en pocos meses, sin
           contar los errores evitados. Para ponerle números al caso puntual,
-          tenemos una <IntLink href="/roi-calculator">calculadora de ROI</IntLink>{" "}
+          tenemos una <IntLink href="/es/roi-calculator">calculadora de ROI</IntLink>{" "}
           que compara la inversión contra el ahorro estimado antes de firmar nada.
         </p>
       </section>
@@ -274,6 +274,11 @@ export const post = {
           documentación (aunque sea vieja o incompleta). Con eso, en la mayoría
           de los casos podemos dar un rango de precio en la primera llamada, no
           después de tres reuniones de descubrimiento.
+        </p>
+        <p className={styles.p}>
+          Si todavía no tienes claro qué proceso elegir, en{" "}
+          <IntLink href="/es/automatizacion-de-procesos">automatización de procesos en Chile</IntLink>{" "}
+          están los que más automatizamos, con casos por rubro.
         </p>
         <p className={styles.p}>
           Danilo Toro, fundador de Robotipy, cotiza personalmente los proyectos de

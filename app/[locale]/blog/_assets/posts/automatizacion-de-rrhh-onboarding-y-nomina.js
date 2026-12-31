@@ -69,7 +69,7 @@ export const post = {
     texto:
       "Revisamos tus fuentes de novedades y tu software de sueldos, y te decimos qué parte conviene automatizar primero.",
     botonLabel: "Evaluar mi proceso",
-    botonUrl: "/contact-us",
+    botonUrl: "/es/contact-us",
     linkLabel: "Cómo priorizar qué automatizar",
     linkUrl: "/blog/como-priorizar-que-procesos-automatizar",
   },

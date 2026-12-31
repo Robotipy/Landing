@@ -150,9 +150,9 @@ export const post = {
       "Cuéntanos cuántas ofertas preparas al mes, para quién y de dónde sacas la información. Si te basta con uno de los software de esta guía, te lo decimos.",
     botonLabel: "Revisar mi caso",
     botonUrl:
-      "/contact-us?servicio=chatbot&origen=blog-licitaciones&additionalInfo=Quiero+preparar+ofertas+de+licitaciones+con+IA.",
+      "/es/contact-us?servicio=chatbot&origen=blog-licitaciones&additionalInfo=Quiero+preparar+ofertas+de+licitaciones+con+IA.",
     linkLabel: "Agentes de IA para empresas",
-    linkUrl: "/chatbot",
+    linkUrl: "/es/chatbot",
   },
   content: (
     <>

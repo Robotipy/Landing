@@ -5,7 +5,7 @@ import Link from "next/link";
 // Simple contact button - no authentication required
 const ButtonSignin = ({ text = "Contáctanos", extraStyle }) => {
   return (
-    <Link href="/contact-us" className={`btn ${extraStyle ? extraStyle : ""}`}>
+    <Link href="/es/contact-us" className={`btn ${extraStyle ? extraStyle : ""}`}>
       {text}
     </Link>
   );

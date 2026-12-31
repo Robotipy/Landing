@@ -162,9 +162,9 @@ export const post = {
       "Cuéntanos qué consultas recibes y qué sistemas usas. El diagnóstico inicial no se cobra y termina con una propuesta que separa construcción, plataforma y consumo.",
     botonLabel: "Cotizar un agente",
     botonUrl:
-      "/contact-us?servicio=chatbot&origen=blog-costo-agentes&additionalInfo=Quiero+saber+cu%C3%A1nto+cuesta+un+agente+de+IA+para+mi+empresa.",
+      "/es/contact-us?servicio=chatbot&origen=blog-costo-agentes&additionalInfo=Quiero+saber+cu%C3%A1nto+cuesta+un+agente+de+IA+para+mi+empresa.",
     linkLabel: "Agentes de IA para empresas",
-    linkUrl: "/chatbot",
+    linkUrl: "/es/chatbot",
   },
   content: (
     <>
@@ -358,7 +358,7 @@ export const post = {
         </p>
         <p className={styles.p}>
           Si estás en ese caso, revisa cómo construimos{" "}
-          <IntLink href="/chatbot">agentes de IA para empresas</IntLink>, qué
+          <IntLink href="/es/chatbot">agentes de IA para empresas</IntLink>, qué
           decide el agente y qué queda en manos de una persona.
         </p>
       </section>
