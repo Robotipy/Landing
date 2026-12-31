@@ -4,6 +4,12 @@ import { isPageLive } from "@/libs/schedule";
 // Guías de compra del blog. Las programadas aparecen el día que se publican.
 const guides = [
   {
+    slug: "camara-para-conteo-de-vehiculos",
+    title: "Cámara para conteo de vehículos",
+    description:
+      "Autos y camiones que entran a un parque industrial, bodega o centro comercial: seis opciones, costos y cómo probar la precisión.",
+  },
+  {
     slug: "camaras-con-ia-para-restaurantes",
     title: "Cámaras con IA para restaurantes",
     description:
