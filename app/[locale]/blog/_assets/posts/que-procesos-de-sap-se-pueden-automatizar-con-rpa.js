@@ -2,6 +2,7 @@ import Link from "next/link";
 import { categories, categorySlugs } from "../categories.js";
 import { authors, authorSlugs } from "../authors.js";
 import { styles } from "../styles";
+import PostLink from "../components/PostLink";
 import thumbnail from "@/public/blog/que-procesos-de-sap-se-pueden-automatizar-con-rpa/header.jpeg";
 
 const linkCls = "text-accent underline-offset-2 hover:underline";
@@ -10,6 +11,16 @@ const IntLink = ({ href, children }) => (
     {children}
   </Link>
 );
+
+const SERVICE_LAYER =
+  "https://help.sap.com/doc/fc2f5477516c404c8bf9ad1315a17238/10.0/en-US/Working_with_SAP_Business_One_Service_Layer.pdf";
+
+const businessOne = [
+  ["Pedidos de una tienda online o de un CRM con API", "Service Layer, sistema a sistema"],
+  ["Órdenes de compra que se bajan del portal de un cliente", "Un robot las descarga y Service Layer crea el pedido"],
+  ["Versión antigua o sin Service Layer", "Un robot en las pantallas"],
+  ["Carga inicial de datos, una sola vez", "Las herramientas de importación de Business One, con tu partner de SAP"],
+];
 
 // FAQs en texto plano para el JSON-LD FAQPage (lo emite [articleId]/page.js).
 // El texto visible (faqsJsx) debe coincidir palabra por palabra con este array.
@@ -25,6 +36,10 @@ const faqs = [
   {
     q: "¿El robot se rompe cuando actualizamos SAP?",
     a: "Puede pasar si una actualización cambia las pantallas que el robot usa. Por eso el mantenimiento es parte del proyecto, no un extra. Un robot bien construido aísla esos puntos para que el ajuste sea rápido. Acá también ayuda monitorear los robots en producción para detectar la falla apenas ocurre.",
+  },
+  {
+    q: "¿Se puede usar RPA con SAP Business One?",
+    a: "Sí. El robot trabaja en las pantallas de Business One con un usuario propio, igual que en SAP GUI. Antes conviene revisar si tu instalación tiene activo Service Layer, la API de Business One: si lo que necesitas es crear pedidos, clientes o facturas, suele ser más estable entrar por ahí. El robot queda para los portales, los correos y las tareas que la API no cubre.",
   },
   {
     q: "¿Es mejor RPA o una integración por API?",
@@ -51,6 +66,7 @@ const faqsJsx = [
   ),
   null,
   null,
+  null,
 ];
 
 const ui = {
@@ -66,6 +82,9 @@ const ui = {
     `text-xs uppercase tracking-widest font-bold mb-2 ${
       { blue: "text-accent", green: "text-success" }[tone]
     }`,
+
+  th: "bg-primary text-white text-left text-[13px] font-semibold px-4 py-3 border-b border-white/10",
+  td: "px-4 py-3 border-b border-white/10 text-white/90 align-top",
 
   faqItem: "group rounded-xl border border-white/10 bg-white/5 mb-3 overflow-hidden",
   faqQ:
@@ -84,7 +103,7 @@ export const post = {
   locale: "es",
   title: "Qué procesos de SAP se pueden automatizar con RPA",
   description:
-    "Qué procesos de SAP conviene automatizar con RPA, cuáles dejar a una API, cuándo sirve GUI Scripting, Power Automate o SAP Build y cómo calcular el ROI. Con casos reales.",
+    "Qué procesos de SAP conviene automatizar con RPA, cuáles dejar a una API, cuándo sirve GUI Scripting, Power Automate o cuándo sirve GUI Scripting, Power Automate o SAP Build y cómo hacerlo en SAP Business One. Con casos reales. el ROI. Con casos reales.",
   keywords: [
     "automatizar SAP con RPA",
     "procesos de SAP automatizables",
@@ -98,7 +117,7 @@ export const post = {
   ],
   author: authors.find((author) => author.slug === authorSlugs.IvanCabrera),
   publishedAt: "2026-06-27",
-  updatedAt: "2026-12-20",
+  updatedAt: "2027-01-01",
   image: {
     src: thumbnail,
     urlRelative:
@@ -154,6 +173,11 @@ export const post = {
           <li>
             <a href="#procesos" className="link link-hover">
               Los procesos de SAP que más conviene automatizar
+            </a>
+          </li>
+          <li>
+            <a href="#business-one" className="link link-hover">
+              SAP Business One: API o robot
             </a>
           </li>
           <li>
@@ -270,13 +294,50 @@ export const post = {
           (nosotros la mantenemos en una base local) y derivan a una persona lo que no reconocen. Esa
           parte la subestima quien nunca lo construyó.
         </p>
+      </section>
 
-        <h3 className={styles.h3}>Procesos administrativos de SAP Business One</h3>
+      {/* ── BUSINESS ONE ── */}
+      <section id="business-one" className="space-y-4 scroll-mt-24">
+        <h2 className={styles.h2}>SAP Business One: API o robot</h2>
         <p className={styles.p}>
-          No todo es SAP grande. En empresas medianas con SAP Business One automatizamos ciclos
-          completos: ingresar pedidos de varios portales, crear clientes, emitir facturas y boletas, y
-          cerrar la orden de trabajo después del despacho. Un bot de este tipo corriendo varias veces
-          al día se lleva una tarea que antes ocupaba a alguien toda la mañana.
+          En empresas medianas con SAP Business One automatizamos ciclos completos: ingresar pedidos de
+          varios portales, crear clientes, emitir facturas y boletas, y cerrar la orden de trabajo
+          después del despacho. Un bot de este tipo corriendo varias veces al día se lleva una tarea
+          que antes ocupaba a alguien toda la mañana.
+        </p>
+        <p className={styles.p}>
+          Business One tiene una API propia, Service Layer. Según la{" "}
+          <a href={SERVICE_LAYER} className={linkCls} target="_blank" rel="noopener noreferrer">
+            guía oficial de SAP
+          </a>
+          , permite leer y crear objetos como clientes y pedidos de venta, y desde la versión 10.0
+          existe tanto para SAP HANA como para Microsoft SQL Server. Por eso, la primera pregunta para
+          tu partner de SAP es qué versión tienes y si Service Layer está instalado.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[640px] border-collapse my-7 text-[15px] rounded-xl overflow-hidden">
+            <thead>
+              <tr>
+                <th className={ui.th}>Situación en Business One</th>
+                <th className={ui.th}>Qué usar</th>
+              </tr>
+            </thead>
+            <tbody>
+              {businessOne.map(([situacion, camino]) => (
+                <tr key={situacion}>
+                  <td className={`${ui.td} font-semibold`}>{situacion}</td>
+                  <td className={ui.td}>{camino}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className={styles.p}>
+          Si tus pedidos llegan por mensajes o correos, mira también{" "}
+          <PostLink slug="automatizar-pedidos-por-whatsapp-al-erp">
+            cómo automatizar pedidos por WhatsApp y correo
+          </PostLink>
+          .
         </p>
       </section>
 
