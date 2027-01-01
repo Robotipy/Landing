@@ -119,6 +119,31 @@ export default async function AgentesIaPage({ params }) {
           ),
         },
         {
+          h2: "Pedidos que llegan por WhatsApp, correo o PDF",
+          body: (
+            <>
+              <p>
+                Si tus clientes mandan pedidos por mensaje y alguien los digita en
+                el ERP, el agente puede leerlos, buscar el código de cada producto,
+                revisar precio y stock, y dejar la nota de venta lista para
+                aprobar. Las líneas dudosas pasan a un vendedor.
+              </p>
+              <p>
+                En un grupo siderúrgico, un robot lee las órdenes de compra en PDF
+                y crea los pedidos en SAP.{" "}
+                <PageLink href="/blog/caso-exito-automatizacion-ordenes-sap-siderurgia">
+                  Ver el caso
+                </PageLink>
+                . Comparamos productos listos y desarrollo propio en{" "}
+                <PostLink slug="automatizar-pedidos-por-whatsapp-al-erp">
+                  cómo automatizar pedidos por WhatsApp y correo
+                </PostLink>
+                .
+              </p>
+            </>
+          ),
+        },
+        {
           h2: "Qué decide el agente y qué decide una persona",
           body: (
             <>

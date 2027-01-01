@@ -74,11 +74,13 @@ import { post as analisisDeVideoConDrones } from "./posts/analisis-de-video-con-
 import { post as agenteDeIaParaSap } from "./posts/agente-de-ia-para-sap.js";
 import { post as camarasConIaParaRestaurantes } from "./posts/camaras-con-ia-para-restaurantes.js";
 import { post as iaParaLicitacionesMercadoPublico } from "./posts/ia-para-licitaciones-mercado-publico.js";
+import { post as automatizarPedidosPorWhatsappAlErp } from "./posts/automatizar-pedidos-por-whatsapp-al-erp.js";
 import { post as camaraParaConteoDeVehiculos } from "./posts/camara-para-conteo-de-vehiculos.js";
 
 // All the blog articles data display in the /blog/[articleId].js pages.
 const rawArticles = [
   camaraParaConteoDeVehiculos,
+  automatizarPedidosPorWhatsappAlErp,
   iaParaLicitacionesMercadoPublico,
   camarasConIaParaRestaurantes,
   agenteDeIaParaSap,
