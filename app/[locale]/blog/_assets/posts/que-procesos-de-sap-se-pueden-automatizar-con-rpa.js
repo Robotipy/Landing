@@ -103,7 +103,7 @@ export const post = {
   locale: "es",
   title: "Qué procesos de SAP se pueden automatizar con RPA",
   description:
-    "Qué procesos de SAP conviene automatizar con RPA, cuáles dejar a una API, cuándo sirve GUI Scripting, Power Automate o cuándo sirve GUI Scripting, Power Automate o SAP Build y cómo hacerlo en SAP Business One. Con casos reales. el ROI. Con casos reales.",
+    "Qué procesos de SAP conviene automatizar con RPA, cuándo usar una API, Power Automate o SAP Build, y qué cambia en SAP Business One. Con casos reales.",
   keywords: [
     "automatizar SAP con RPA",
     "procesos de SAP automatizables",
